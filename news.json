@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-11-30T02:59:57.282076+00:00",
+  "updated_at": "2026-11-30T22:58:33.505230+00:00",
   "articles": [
     {
       "category": "economia",
       "source": "El País Eco",
-      "title": "No es solo la marea mundial: 12 claves de la victoria de las derechas",
-      "summary": "La derechización en Europa no oculta que a Sánchez tenían que desgastarle los escándalos, las cesiones al independentismo, la crisis de Ceuta o los accidentes de tren",
-      "url": "https://elpais.com/opinion/2026-11-29/no-es-solo-la-marea-mundial-12-claves-de-la-victoria-de-las-derechas.html",
-      "published": "2026-11-29T21:42:17+00:00",
-      "image": "https://imagenes.elpais.com/resizer/v2/6YMN6X7RDJBHPHLD5442SSWKBE.JPG?auth=1cf4364ecf5f14a4a901637c7317336bd39b370fb7d927e633c3dd69dffab526",
+      "title": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
+      "summary": "La Comisión Europea no detalla cuánto dinero detraerá pero dice que España ha incumplido siete compromisos de los 148 a examen",
+      "url": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
+      "published": "2026-11-30T17:09:16+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/G7M3V3XR7FDI7AB4Y5SDI2MV3M.jpeg?auth=36f50bc963f7811103761f63424ea026030185740241be80be7145be949b6464",
       "coverage": 1,
-      "relevance": 19.41,
+      "relevance": 19.22,
+      "sources": [
+        "El País Eco"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "El País Eco",
+      "title": "España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas",
+      "summary": "Los desembolsos de las Administraciones crecen un 52% desde 2018 y supusieron el año pasado el 45,3% del PIB",
+      "url": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
+      "published": "2026-11-30T17:07:10+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/UNWQL5OGS5HRPPVPKPYLPRMHO4.jpg?auth=8ce5fe504324f96f2dc402b18b2f4802a0d7ebf8209114f46676bb942d8a248a",
+      "coverage": 1,
+      "relevance": 19.2,
       "sources": [
         "El País Eco"
       ]
@@ -18,13 +32,13 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "Proyecciones de Goldman Sachs sobre el dólar y el carry trade en Argentina",
+      "title": "Mercados: sube el dólar oficial y baja el riesgo país a 946 puntos en el inicio de la semana",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0g2aTh6VWU3Z29Obm5UeGhoUHVWZGJ2eWIwUlJTR0UzWmZycVRDZWZtbWxRVVFTNnhMVDdad1VRNVQyOE1rX25ZV250ZlNkRERENTZJVTdUbmg1dzQ1M3FjalNJNWxnMGpwZ2E1VDVEamhudmVFX0lobWJmN3JHXzBGbXlDNmlBVmVvcXhDRVJsUHJnUHpGZmhmaG85VTZlSnZnRGlRa1JneTNRYUc5bm53cVI?oc=5",
-      "published": "2026-11-30T00:01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUkdSRnMwUHNlSU5JdHhRWVNtSEtweDQ0OG42NGZmRzBJTmJfbldMMTNPMDY2SVkwRm9XY0ZrdnhjQkVmNmMtdXh2eVhQMFBtWTZUUW9fdFIwSjdqdGdSMUJwdXRvWlBiTkFRMi1DT0UyS3I1QjVOME1VeDZzckZ0d0ozODJ2dFBRYVRhNHBZRHdxNHFmbkRodzZEY2tTTk9nTk5IM2hnbHd5VkxfaUw4UUR4VFZuR29iVjRUeVpSTzc0QlJXQkZuWDhR?oc=5",
+      "published": "2026-11-30T21:24:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.88,
+      "relevance": 18.41,
       "sources": [
         "Google Economía"
       ]
@@ -32,13 +46,13 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "Las crisis económicas que se evitan, ¿a quién le importan?",
+      "title": "Peso mexicano suma su tercer mes con pérdidas frente al dólar ante la debilidad del carry trade",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSTY0SVFYNUZiNVZxWm5rcnRsSlU5SWdzZkMtUUFXS3NkeC1mdUdaMm1xOVZPMFNZb2NCYm9IN3VqRDdKYUZKX3cwVGlJX3ZVQ252NjEzUndCcHZzQnlrWkh1a2c4bDVtN2k2Wk4wdVNERUloVER3ZlprSDZPa015WFhBRHNrRE9tRjBmbVozLWltcFFrMnFIc9IBswFBVV95cUxQWGVYeUdzanBHZkdYRmNxTFMtUVpnT3paZVQxVVdKS1Z6anRLeFhGeE5WNUJyQjBodk9MOTV3eElNd2FEbmNqcE1EMzRRX2lnUXdVTHhoUWQ5YmxwY1hnY1ZDekVEb3prZHNmMWt5VHkxVmVMU1V3RW5UOUxGNXdlelNVUmlpRzlwTEZMTXRSRk5iRmxIMHplSE5YcTJuM0RNUGZ3QS13M19mMWpYbXVLU0E2aw?oc=5",
-      "published": "2026-11-29T22:08:14+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMV9HOFRDRWI1cDlOdXdPaGxTWkpFUmFxM092SXF2VDNSaW5vYXZkYXhOdkpBOFN0OWJUajE2Mko0bVlaUEVSdTNXQzlrLVhFaVltZWtTVktod1AzU25NckJKUEI4b2prTGFpR1lRcS1GTXRyQ08xV280UHFOdEw4ZHZlLWVUeDdL?oc=5",
+      "published": "2026-11-30T21:20:34+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.18,
+      "relevance": 18.39,
       "sources": [
         "Google Economía"
       ]
@@ -46,13 +60,13 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "Redrado critica el plan financiero del Gobierno y advierte sobre la deuda de 2027",
+      "title": "Las 7 medidas que propone Domingo Cavallo para evitar que el temor a una devaluación desaliente la reactivación",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjhHVkRfcmFsSFlOVWotWklrVEVGUEJrOUplbGpKUm1ISDNyTGRYaWxSS3lLYjNhTzJRT21xZVQxRG43cTNVVU1lT0hFMzlubFNWd00tTDNZX0EwMGZIbVpwZjBWVi1HSll2a1BJUWpuLUhIblk5bDNXNk1ScnRubWlBbXk2VkFITjhLcnNqUDFOWHNxb2JyQ2g3ZFVpQTZ3UjFmNnVxQk1NVk9Tc2JqeFFWdmdzQmNUbEVpaVNB?oc=5",
-      "published": "2026-11-29T20:32:14+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdkNHODB5MGlQSHlhWHBHSk5lZm4xeEhHSnJmOWxTUGpBNUtqQUxzazItWURhZ2hKUVQ4dTFBUl9HbzFjcmdoVXZ3VXVsUHdPeF8tRk13N093SGJnaFhWd0NYV0hIN1NxRnp2OGVCMDNfWExjd1dUVHVSY3Fwc1ZOQW10cWduWjNDNk02T3hFYk1jeW9GaU5IS1dqWEVXNEdqSjZRZXJzY2VZaEpaWHA4S3o5VXBvak5yNE5VWXE5VzZUa1ZQcGZ1eGZjcGJuUGU1QWttZ0NMWXFVVzQ2NjdaT0JRc3l6ZmNwSjJPZg?oc=5",
+      "published": "2026-11-30T21:15:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.58,
+      "relevance": 18.35,
       "sources": [
         "Google Economía"
       ]
@@ -60,13 +74,13 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "El Gobierno logró contener la presión cambiaria y busca despejar el escenario electoral de 2027",
+      "title": "Elecciones y dólar: cómo se cubren los inversores y qué riesgos ve el mercado",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdDc3bTNubi1HQzc1WHF2WTMxb0V6TDVlWjUwTFlWWHBlTDlTZVZCZEc4ckJSREtDa0tRWDhKRGlLRTVFZFZ6UDFrUXBfbFlCVUJfcE1hd21HaVhVWUlITnFtV3NJbW95WjNWcGU0SjRZWjJ6S01pX3pOQUVGemdUMzhXUjZWamFja1ZsdFVzc2RvYUkxQ0lxZDltRUhFSDBydThPREJ3SEl3U0V0S2tETGZQOFB3WjZqMmZjbjdhOTlZbTNZZ1ZpLWJR?oc=5",
-      "published": "2026-11-29T17:08:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcE9LRklJSGZGZUJDYmhUWWIzUFdPX01WOVdoYVgyVlVMQVFyd3ppM01XNGpCOUR0aGZCU1VjVDhfRjZISnhkeUVVSjZ3SzJKRjFZd1BERFdfc0o0dFhDak85NXlqNVNSY3VFRkVnbnJkbHpwQmxVZHJ5eThtOXZhazlpSG41ajNrelFMaEN6NmdLTHFfcnZSZ21HWmpwcGtYbGsxaklMRkE5b2ZIWDFLTGZJcEludUU?oc=5",
+      "published": "2026-11-30T20:32:41+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 15.3,
+      "relevance": 18.09,
       "sources": [
         "Google Economía"
       ]
@@ -74,13 +88,13 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "El Gobierno atravesó con éxito el vendaval externo: calmó al dólar y enfrenta el año electoral con energía",
+      "title": "Un guiño de EE.UU. al Gobierno para calmar a los mercados: “Apoyo total”",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbFVIeW5FLS1OejhXVS1OS0xac3JCcXpkVXdRTkw1bF9BeE1kOE8xcXluQXNHWkVhZzF0YkE5emF6ZklvRmt0SkRhc3hLWmMtQXA1UU9XeFFyZGwySS1iSXROMXllYzlOUFJfa2FuWTBQU0RFR0hxdE5uVjlFbmNzZGdPcVN0ejE2UkJJb0VjTFFfUFV0YXBKU3ByM3pncjdiMVRNYXFQaEd2Q0hKclBaZlVVWWdWMjJZMHNCbmltTVVxUDlnRFpaZHY1eUZqQXE4U3ViZDZyR2J5bjMyRXYzMzJ4YXl6Vmp2ZGp6b29FNmZudw?oc=5",
-      "published": "2026-11-29T16:45:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEliUUotWF94X0UtWng2QXhtUGNmaTM4TGh2VU44VVJEc1gxSWp0cHh2VzZMZzM1OUI5X0IzZWhfekkzRDNjX2tianRVY2FRS2k2TmZzbXhDclpOYlJRNWZoZXlHUktjY3JEbExYVXhOaF9iRGFmM184Vy1HZHUxaHVDQlRzRTBJV09aVzVlMk0xdlBIalVhdXppSlRQTVpnTjQ0aEctUDhfS3BfcU1Mb9IBywFBVV95cUxQQmIyOGhpWUszV0sxaUtQMDVPT05MY1FWNmYyUDRDaFhxN0oxRklhaUk4TUM1TlljWWJQZFRrVnB2YWZZLTJ0bEdoTXRwQVp4VkNXdkxNV3lCMTg4Y1V1WU9oVUotMTYzM2o3V1dfN2puWWI1dlNTUmNocEExOGdHeldhZjVnUEhQT0lBakEzbHpqc01HZ0F1clZNN0t4QU1CMlNEM0Nmb3FQYXNtQVQta3FVY1J5aGZudUFqLXVZcWVmUk5fcWVtV3BDRQ?oc=5",
+      "published": "2026-11-30T20:04:44+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 15.16,
+      "relevance": 17.91,
       "sources": [
         "Google Economía"
       ]
@@ -88,83 +102,27 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "Dólar, deuda y caída de la actividad bajo la lupa",
+      "title": "Rodrigo Paz compara el precio variable del diésel con la unificación del dólar y defiende ajustes",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbElGZDFqOV9yTXJVRUt0VEdQQk1na0FYb1dWWjZVNU5fR1NleXhRYkM0TkQwZzIzTXdFZG9FV0NPNWZyVTctYnlLeDc1Y1phMUNGQVpYemhYa25rNDgwbnBHeVQxcWkzMmVORVcyaFNCUDJZR2M3TXhURTNFWmltVDZpOUh3X011ZUxsVG5QWVpfakRjNC12eFdGTFJFQURwOXc?oc=5",
-      "published": "2026-11-29T16:31:50+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaURsVmNQb3pQZ0RfX3JkN1FDMm43ejZPMUhzV0dfdzBRUU9lVjQ0MHQ5S19lT0prUG5TWUVRU0M3aXdCME5wa0R5bXFaZnQzcTREVUVZVlBLeW16NzNxZW1MODRUUEo5X3ZzVUtTRFRLYXpKR3pYa0ExMms4aUI4MHRzdGZoaDltdEwxVlVZTFdWblgwRWZFYjVIQkozRldTQzY0cWp4TUd2cUJwQlMxOW96S0MtWEFVdjNSSWNzbmV1cWVqNmlFdA?oc=5",
+      "published": "2026-11-30T19:01:23+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 15.07,
+      "relevance": 17.52,
       "sources": [
         "Google Economía"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "Dólar calmo y freno a las PASO: el Gobierno superó la turbulencia externa y reenfoca su discurso para 2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLW81RndWUDktaVB5U01BUGlFSno3SlBjWnRrNVpRb1FqZWNqTTBEY2o4LXNxODVXX28wVjlNYzlTN0pRX3lkWHJEOEZHRnRWa1BfdjBrRmtJQ19RUHFwaXVGV0Y3NHlROVppTEFCWFBIUXNkc0ZnUnBscjdBcE95UDhFeFRXR01vMl9oTTVfVzZjcVFhd0VlMXNCOFNtbkZpTWVtWkl5VllYNnZPTmhDTjhJekx6cHJid084OEpRandQeG1JZ05BMXhDTkFpd3I4QjEwaE4wV0Q2bFh1S2dHUVhhMnd0d9IB7gFBVV95cUxOUHlDQXRFN1AtQVlKdEpNcENWa0QzQ0JZVnFBQVRydEtuQ0NEdWw3WUdwUWYyc0luYXY3YUVnTjRJaDBXbDc2X2l2WUVnWFpEUDhReE03LWZUajZIOU04emc3X01lOXhQSl85MExoM3F4TmQ5VWkxaTZWQW5yeFNkUlZpaXFKOFQxRmxrRVhxRUotaEhiSUlNQTR0WU1rRDhvTDFCVkkweEttZ1dOaU91ZmU5ZTA0WG9Ic0J5VUx1d2JHVGRBUE0ydWFlMldzb3ExT09VZy14VW5YOHJoT3hqcjQ3M3JXTTdkWmFDZWRn?oc=5",
-      "published": "2026-11-29T15:23:49+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 14.65,
-      "sources": [
-        "Google Economía"
-      ]
-    },
-    {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "Sor Alba Cediel Castillo: La vida consagrada debe ser un laboratorio de fraternidad",
-      "summary": "A lo largo de tres días, las superioras y superiores generales se congregaron en Sacrofano, en la provincia de Roma, para hallar un camino factible hacia la prosperidad desde cada carisma y congregación religiosa. Las actividades partieron del lema: «Caminar juntos hacia una paz desarmada y...",
-      "url": "https://www.vaticannews.va/es/iglesia/news/2026-11/sor-alba-castillo-la-vida-consagrada-laboratorio-de-fraternidad.html",
-      "published": "2026-11-29T21:24:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/26/2026-11-26-partecipanti-all-assemblea-congiunta-dell-unione-supe/1795687393816.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "coverage": 1,
-      "relevance": 18.7,
-      "sources": [
-        "Vatican News"
-      ]
-    },
-    {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "León XIV anima a los jóvenes a ser misioneros de la amistad",
-      "summary": "Durante su encuentro con los jóvenes de la parroquia de San Carlo da Sezze, en el suroeste de Roma, el Papa recordó cómo, en algunos casos, han sido los propios niños quienes han acercado de nuevo a sus padres a la parroquia. El Pontífice invitó a los jóvenes a participar en la misión que Jesús...",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-san-carlo-sezze-ninos-adolescentes-consejo-pastoral.html",
-      "published": "2026-11-29T20:56:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/29/2026-11-29-visita-pastorale-alla-parrocchia-di-san-carlo-de-sezz/1795966060590.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "coverage": 1,
-      "relevance": 18.53,
-      "sources": [
-        "Vatican News"
-      ]
-    },
-    {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "León XIV a los jóvenes: ayuden a la Iglesia a reconocer las nuevas soledades",
-      "summary": "En la Misa celebrada esta tarde, primer domingo de Adviento, en la parroquia de San Carlo da Sezze, en el sector sur de la diócesis de Roma, que nació junto con un centro juvenil, el Papa pide a las nuevas generaciones que ayuden a la comunidad cristiana «a encontrar lenguajes adecuados para...",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-a-los-jovenes-ayuden-a-la-iglesia.html",
-      "published": "2026-11-29T17:30:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/29/2026-11-29-visita-pastorale-alla-parrocchia-di-san-carlo-de-sezz/1795973258025.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "coverage": 1,
-      "relevance": 17.24,
-      "sources": [
-        "Vatican News"
       ]
     },
     {
       "category": "iglesia",
       "source": "Aleteia",
-      "title": "León XIV exhorta a «permanecer fiel al bien sin aparentar»",
-      "summary": "Animó a todos los fieles, entre ellos muchos jóvenes, a no temer entregar su vida por los demás y a «permanecer fieles al bien sin necesidad de aparentar».Este domingo a última hora de la tarde, el papa estadounidense-peruano realizó una visita pastoral a la parroquia de San Carlo da Sezze, situada...",
-      "url": "https://es.aleteia.org/2026/11/29/leon-xiv-exhorta-a-permanecer-fiel-al-bien-sin-aparentar/",
-      "published": "2026-11-29T18:10:17+00:00",
+      "title": "Aprendizajes de un matrimonio joven en su primer aniversario",
+      "summary": "Antes de casarse, hacían espacio en sus agendas para verse: una película, una cena, una cita. Hoy, un año después del «sí», las noches entre semana se llenan de actividades juntos como cocinar y prepararse para el día siguiente. Lo que parece una pérdida es, para Arely Guzmán y Diego Martín, un...",
+      "url": "https://es.aleteia.org/2026/11/30/aprendizajes-de-un-matrimonio-joven-en-su-primer-aniversario/",
+      "published": "2026-11-30T22:19:31+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.89,
+      "relevance": 19.96,
       "sources": [
         "Aleteia"
       ]
@@ -172,13 +130,27 @@
     {
       "category": "iglesia",
       "source": "Aleteia",
-      "title": "Ángelus: El Adviento «es una ocasión preciosa para no dejar pasar»",
-      "summary": "Este domingo, bajo un cielo despejado, miles de fieles venidos de todo el mundo se congregaron en la Plaza de San Pedro para participar en la oración mariana del Ángelus con el papa León XIV. Al pie del obelisco frente a la Basílica de San Pedro, el árbol y el pesebre aún se estaban acondicionando...",
-      "url": "https://es.aleteia.org/2026/11/29/angelus-el-adviento-es-una-ocasion-preciosa-para-no-dejar-pasar/",
-      "published": "2026-11-29T17:55:25+00:00",
+      "title": "¿Hacer buenas obras?, sí, pero con amor",
+      "summary": "Seguramente nos ha pasado que, cuando se acerca alguna persona a pedir ayuda, llegan a nuestra mente varios pensamientos: ‘»¿De verdad la necesitará?’, ‘está muy joven, puede trabajar’, ‘ tal vez traiga más dinero en el bolsillo que yo'». Y, si en el mejor de los casos, decidimos darle algo al...",
+      "url": "https://es.aleteia.org/2026/11/30/hacer-buenas-obras-si-pero-con-amor/",
+      "published": "2026-11-30T22:09:01+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.8,
+      "relevance": 19.89,
+      "sources": [
+        "Aleteia"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Aleteia",
+      "title": "Pequeños gestos del Adviento: paciencia y amabilidad en lugares públicos",
+      "summary": "Entre el estrés y el cansancio acumulados a medida que se acerca el final del año, la paciencia se pone a veces a prueba en los lugares públicos. En el supermercado o en el transporte público, no faltan motivos para enfadarse: una señora mayor que camina despacio por la acera, alguien que se queda...",
+      "url": "https://es.aleteia.org/2026/11/30/pequenos-gestos-del-adviento-paciencia-y-amabilidad-en-lugares-publicos/",
+      "published": "2026-11-30T19:25:06+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.87,
       "sources": [
         "Aleteia"
       ]
@@ -186,13 +158,13 @@
     {
       "category": "iglesia",
       "source": "Vatican News",
-      "title": "Líbano: en marcha Baladna, el plan europeo para la recuperación del sur",
-      "summary": "Nace un proyecto que prevé, hasta 2030, prestar apoyo a las comunidades del país de Oriente Medio, con el fin de reconstruir oportunidades y ofrecer un futuro. La organización no gubernamental WeWorld, que encabeza un consorcio de cinco entidades europeas, está al frente de la iniciativa.Leer todo",
-      "url": "https://www.vaticannews.va/es/mundo/news/2026-11/libano-en-marcha-baladna-el-plan-europeo-para-la-recuperacion.html",
-      "published": "2026-11-29T15:40:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/03/14/09/1773476211185.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "title": "Tanzania: un coro ecuménico promueve la unidad a través del canto",
+      "summary": "Más de 450 personas asistieron a un concierto que brindó una oportunidad de renovación espiritual, armonía y encuentro entre fieles de diferentes confesiones cristianas. El evento fue organizado por el Flying Family Choir (FFC), un coro ecuménico comprometido con la promoción de la unidad de los...",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2026-11/sisters-project-tanzania-africa-musica-conciertos-musica-tesha.html",
+      "published": "2026-11-30T16:51:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/settembre/26/sp208-foto-copertina.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 16.55,
+      "relevance": 18.5,
       "sources": [
         "Vatican News"
       ]
@@ -200,13 +172,27 @@
     {
       "category": "iglesia",
       "source": "Vatican News",
-      "title": "En la parroquia de San Carlo da Sezze los jóvenes son el motor de la comunidad",
-      "summary": "La visita pastoral del Papa a Acilia, en el primer domingo de Adviento, es sentida como una bendición por los habitantes de la zona, que hace treinta años desearon tanto disponer de un lugar de encuentro para los chicos y las chicas que llegaron a hipotecar sus propias casas para financiarlo. El...",
-      "url": "https://www.vaticannews.va/es/iglesia/news/2026-11/en-la-parroquia-de-san-carlo-da-sezze-los-jovenes-son-el-motor.html",
-      "published": "2026-11-29T14:51:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/27/screenshot-2026-11-27-alle-13-21-02aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "title": "ONU: Las tecnologías digitales agravan el fenómeno de la trata de personas",
+      "summary": "El Informe Mundial 2026 de la Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC) alerta sobre el creciente uso de la inteligencia artificial por parte de organizaciones criminales. Entre 2021 y 2025 se identificaron cerca de 277.000 víctimas de trata. La explotación sexual de niñas...",
+      "url": "https://www.vaticannews.va/es/mundo/news/2026-11/onu-sobre-la-trata-de-personas-tecnologias-digitales-agravan.html",
+      "published": "2026-11-30T16:27:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/03/14/AdobeStock_490370377.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 16.24,
+      "relevance": 18.35,
+      "sources": [
+        "Vatican News"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Vatican News",
+      "title": "Taizé en Polonia, Krajewski: «Haremos lío por la paz»",
+      "summary": "Más de cuatro mil personas ya se han inscrito en la iniciativa que se llevará a cabo en Łódź, del 28 de diciembre de 2026 al 2 de enero de 2027. «Una oportunidad —explica el arzobispo metropolitano a los medios del Vaticano— para orar juntos»Leer todo",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2026-11/jovenes-taize-polonia-krajewski-paz.html",
+      "published": "2026-11-30T16:17:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/settembre/10/taize-lodz-2026-z-logo-lodz-pd.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "coverage": 1,
+      "relevance": 18.29,
       "sources": [
         "Vatican News"
       ]
@@ -214,13 +200,27 @@
     {
       "category": "iglesia",
       "source": "Aleteia",
-      "title": "Sacar las ideas de la cabeza: de la rumiación a la calma",
-      "summary": "«En mi cabeza sonaba mejor». Seguro que has oído esta frase, y cada vez la escucharás más. Dice mucho de cómo funcionan nuestros pensamientos: los que más rumiamos, esos a los que más vueltas damos, suelen quedarse flojos, raquíticos o incluso absurdos en cuanto los decimos en voz alta. Por eso es...",
-      "url": "https://es.aleteia.org/2026/11/29/sacar-las-ideas-de-la-cabeza-de-la-rumiacion-a-la-calma/",
-      "published": "2026-11-29T15:33:00+00:00",
+      "title": "«¡Hola! ¡Soy un sacerdote católico!» una curiosa manera de evangelizar",
+      "summary": "El padre Richard Miserendino, capellán del Ministerio Católico Universitario de la Universidad de Mary Washington, está sentado en una mesa redonda muy desconchada. Aquí se dan conversaciones, tanto serias como informales, entre sorbos de café y la prisa por llegar a clase. Se trata de fe. Si...",
+      "url": "https://es.aleteia.org/2026/11/30/hola-soy-un-sacerdote-catolico-una-curiosa-manera-de-evangelizar/",
+      "published": "2026-11-30T17:44:35+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 15.91,
+      "relevance": 18.24,
+      "sources": [
+        "Aleteia"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Aleteia",
+      "title": "El regalo perfecto del amigo secreto para los católicos",
+      "summary": "Jugar al amigo secreto puede ser todo un riesgo. Siempre existe la posibilidad de recibir otra vela aromática, una taza con alguna frase dudosa o un par de calcetines llamativos que pasarán la próxima década al fondo de un cajón. Sin embargo, un grupo de amigas ideó una alternativa mucho más...",
+      "url": "https://es.aleteia.org/2026/11/30/el-regalo-perfecto-del-amigo-secreto-para-los-catolicos/",
+      "published": "2026-11-30T17:14:32+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.05,
       "sources": [
         "Aleteia"
       ]
@@ -228,13 +228,13 @@
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "España y Francia avanzan en la ingeniería de un gasoducto submarino de 380 kilómetros para transportar hidrógeno",
-      "summary": "El fondo del mar alberga algunas de las infraestructuras que hacen posible nuestro día a día. Por él discurren cables que permiten intercambiar electricidad entre territorios y tuberías que transportan gas natural de un país a otro. Son soluciones de ingeniería que conocemos desde hace décadas,...",
-      "url": "https://www.xataka.com/energia/espana-francia-avanzan-ingenieria-gasoducto-submarino-380-kilometros-para-transportar-hidrogeno",
-      "published": "2026-11-29T20:00:29+00:00",
-      "image": "https://i.blogs.es/e4d3be/audacia-06/1024_2000.jpeg",
+      "title": "La china GAC ha presentado una batería capaz de sobrevivir a la explosión de una granada de mano. Hay vídeo",
+      "summary": "Hay pruebas de seguridad de los coches eléctricos que estamos acostumbrados a ver y otras que difícilmente imaginaríamos fuera de un campo de ensayos. Los fabricantes someten sus baterías a golpes, temperaturas extremas y distintos tipos de daños físicos para comprobar cómo responden cuando algo...",
+      "url": "https://www.xataka.com/movilidad/china-gac-ha-presentado-bateria-capaz-sobrevivir-a-explosion-granada-mano-hay-video",
+      "published": "2026-11-30T22:00:24+00:00",
+      "image": "https://i.blogs.es/098386/gac--1/1024_2000.png",
       "coverage": 1,
-      "relevance": 17.88,
+      "relevance": 20.14,
       "sources": [
         "Xataka"
       ]
@@ -242,13 +242,13 @@
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "En 1913, Argentina tuvo una idea de negocio: repartir semillas de gusanos de seda. Hoy sabemos por qué la industria nunca despegó",
-      "summary": "Corría el año 1913 cuando en la provincia argentina de San Luis tuvieron una idea para generar ingresos extra a las familias rurales: criar gusanos de seda. Así que la Dirección General de Enseñanza Agrícola envió dos onzas de \"semillas\" de gusano (unos 57 gramos) desde Córdoba para que un agrónomo...",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/1913-argentina-tuvo-idea-negocio-repartir-semillas-gusanos-seda-hoy-sabemos-que-industria-nunca-despego",
-      "published": "2026-11-29T19:30:22+00:00",
-      "image": "https://i.blogs.es/224968/jackie-best-xlvcgaxh9nk-unsplash/1024_2000.jpeg",
+      "title": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
+      "summary": "En 2006, Google se propuso competir en un terreno en el que Microsoft llevaba mucho tiempo marcando el ritmo: el de la ofimática. Recuerdo que aquella propuesta de trabajar con documentos desde el navegador, sin instalar nada en el ordenador, despertó tanto mi curiosidad como mis dudas. Hoy resulta...",
+      "url": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
+      "published": "2026-11-30T21:00:25+00:00",
+      "image": "https://i.blogs.es/0f9945/aws-quick-office-featured/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 17.69,
+      "relevance": 19.76,
       "sources": [
         "Xataka"
       ]
@@ -256,13 +256,13 @@
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "Hace 2.800 años, los jinetes nómadas de la estepa siberiana ya consumían cannabis: la prueba estaba en su pelo",
-      "summary": "Hace unos 2.800 años, al sur de Siberia, un grupo de élite de la cultura escita acabó enterrado en el gran túmulo de Tunnug 1. A su alrededor había decenas de caballos y probablemente, también víctimas humanas. Y no solo eso: entre los restos aparecieron más de mil semillas de cannabis...",
-      "url": "https://www.xataka.com/magnet/hace-2-800-anos-jinetes-nomadas-estepa-siberiana-consumian-cannabis-prueba-estaba-su-pelo",
-      "published": "2026-11-29T19:02:19+00:00",
-      "image": "https://i.blogs.es/cc3cb8/fadhil-abhimantra-qgpfkldqkq0-unsplash/1024_2000.jpeg",
+      "title": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
+      "summary": "Si hay una compañía que ha sabido aprovechar el auge de la inteligencia artificial generativa, esa es Nvidia. La firma de Jensen Huang llegó a alcanzar una capitalización bursátil de cinco billones de dólares y ha consolidado su liderazgo en el mercado de los aceleradores que permiten entrenar y...",
+      "url": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
+      "published": "2026-11-30T20:30:23+00:00",
+      "image": "https://i.blogs.es/5397a9/trainium2chip/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 17.51,
+      "relevance": 19.57,
       "sources": [
         "Xataka"
       ]
@@ -270,41 +270,27 @@
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta",
-      "summary": "\"Llevo 40 horas de 'GTA VI' y aún no me he pasado el primer capítulo\". Eso lo comentaba un compañero de 3DJuegos hace unos días y lo entiendo perfectamente. 'GTA VI' no sólo es un juego enorme en extensión, sino que tiene una profundidad a la que no estamos nada acostumbrados. Es la fórmula de 'Red...",
-      "url": "https://www.xataka.com/videojuegos/gta-vi-a-veces-parece-sims-que-gta-eso-me-encanta",
-      "published": "2026-11-29T18:30:24+00:00",
-      "image": "https://i.blogs.es/cee794/grand-theft-auto-vi_20261125230720/1024_2000.jpeg",
+      "title": "Muhammad Zeeshan Ali ha vuelto a Tierra tras culminar la misión que convierte a Pakistán en el primer socio extranjero de China en su estación espacial",
+      "summary": "El primer astronauta profesional paquistaní ya está de vuelta en la Tierra tras su breve misión en la estación espacial china. Ojo, porque durante estos días se ha hablado del primer paquistaní en el espacio, pero eso no es cierto. Es el primero que lo hace de forma profesional. Pero igualmente ha...",
+      "url": "https://www.xataka.com/espacio/primer-astronauta-profesional-pakistan-esta-vuelta-tierra-no-no-primer-paquistani-espacio",
+      "published": "2026-11-30T20:00:24+00:00",
+      "image": "https://i.blogs.es/2f88a1/astronauta-pakistan/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 17.32,
+      "relevance": 19.39,
       "sources": [
         "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Genbeta",
-      "title": "Es uno de los lugares más bonitos de España, pero también uno de los más aislados: hay que bajar más de 750 escalones para entrar",
-      "summary": "En 1863, los presos del antiguo presidio de Santoña construyeron una escalera de 763 peldaños para llegar a un faro situado prácticamente al nivel del mar. El resultado sigue ahí, en los acantilados del Monte Buciero, en Cantabria, aunque desde diciembre de 2025 está prohibido bajar hasta el Faro...",
-      "url": "https://www.genbeta.com/actualidad/uno-lugares-bonitos-espana-tambien-uno-aislados-hay-que-bajar-750-escalones-para-entrar",
-      "published": "2026-11-29T19:00:27+00:00",
-      "image": "https://i.blogs.es/df6148/faro-espana/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 17.2,
-      "sources": [
-        "Genbeta"
       ]
     },
     {
       "category": "tecnologia",
       "source": "Hipertextual",
-      "title": "Las 5 mejores sagas del cine contemporáneo (sin contar a Star Wars)",
-      "summary": "El cine contemporáneo encontró en las sagas y franquicias una verdadera mina de oro. Mucho más en una época complicada en que el incremento exponencial de los costos de producción y promoción hace que cada película sea un riesgo. Por lo que los grandes estudios encuentran en la propiedad...",
-      "url": "https://hipertextual.com/cine-television/las-5-mejores-sagas-del-cine-contemporaneo-sin-contar-a-star-wars/",
-      "published": "2026-11-29T19:00:00+00:00",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Grandes-sagas.jpg?fit=1024%2C819&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "title": "El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8",
+      "summary": "Ya no es un secreto que Motorola trabaja en un nuevo plegable para competir con el iPhone Duo y el Samsung Galaxy Z Fold 8, y que se llamaría Razr Flex. El dispositivo ha protagonizado múltiples filtraciones en el último tiempo, y ahora han salido a la luz las primeras fotos reales que lo tienen...",
+      "url": "https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/",
+      "published": "2026-11-30T20:24:25+00:00",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Motorola-Razr-Flex.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
       "coverage": 1,
-      "relevance": 17.2,
+      "relevance": 19.24,
       "sources": [
         "Hipertextual"
       ]
@@ -312,13 +298,13 @@
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "Comer viendo YouTube o Netflix tiene un efecto secundario inesperado. No hace que comas más en el acto, pero sabotea tu cena",
-      "summary": "Algo que es bastante común a día de hoy es comer mientras se tiene una pantalla delante, ya sea el móvil con un vídeo de YouTube o la tablet con la última serie de Netflix. Sabemos casi por instinto que no es el hábito más saludable, y la verdad es que hay diferentes problemas de fondo muy sonados,...",
-      "url": "https://www.xataka.com/medicina-y-salud/comer-viendo-youtube-netflix-tiene-efecto-secundario-inesperado-no-hace-que-comas-acto-sabotea-tu-cena",
-      "published": "2026-11-29T18:00:26+00:00",
-      "image": "https://i.blogs.es/9a091c/comer-movil-/1024_2000.jpeg",
+      "title": "Tengo 38 años y estoy gordo. El problema es que tengo miedo a dejar de estarlo",
+      "summary": "Hace un momento, justo antes de sentarme a escribir, me he tomado por primera vez en mi vida el telmisartán. En los próximos minutos, la pastilla se descompondrá, se diluirá en la sangre y se unirá a los muchos receptores AT-1 que tengo en las células del cuerpo. Con un poco de suerte y sin nada a...",
+      "url": "https://www.xataka.com/opinion/tengo-38-anos-estoy-gordo-problema-que-tengo-miedo-a-dejar-estarlo",
+      "published": "2026-11-30T19:02:20+00:00",
+      "image": "https://i.blogs.es/39c303/xataka-opinion-un-gordo-sombra-centrada-v2/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 17.13,
+      "relevance": 19.02,
       "sources": [
         "Xataka"
       ]
@@ -326,13 +312,27 @@
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "La IA necesita tanta electricidad que Noruega ha decidido ponerle freno: ni siquiera tener energía barata garantiza poder construir más centros de datos",
-      "summary": "Noruega genera casi toda su electricidad (99%) con fuentes bajas en carbono y es un exportador neto de energía. Y a pesar de eso, ha suspendido temporalmente las nuevas reservas de capacidad de centros de datos al ver superada la de su sistema eléctrico. No se trata de un cierre de los centros...",
-      "url": "https://www.xataka.com/energia/ia-necesita-tanta-electricidad-que-noruega-ha-decidido-ponerle-freno-siquiera-tener-energia-barata-garantiza-poder-construir-centros-datos",
-      "published": "2026-11-29T17:30:27+00:00",
-      "image": "https://i.blogs.es/fedfe6/captura-de-pantalla-2026-11-27-a-las-15.00.02/1024_2000.png",
+      "title": "El Cyber Monday de Leroy Merlín nos deja el envío gratis en miles de productos: chimeneas, armarios, casetas y más",
+      "summary": "El Black Friday ya se ha terminado. Sin embargo, eso no quiere decir que las ofertas y promociones hayan llegado a su fin. Hoy es el Cyber Monday, una fecha que históricamente también ha contado con grandes descuentos y campañas pensadas para facilitar nuestras compras. Leroy Merlín es el claro...",
+      "url": "https://www.xataka.com/seleccion/cyber-monday-leroy-merlin-nos-deja-envio-gratis-miles-productos-chimeneas-armarios-casetas",
+      "published": "2026-11-30T18:46:19+00:00",
+      "image": "https://i.blogs.es/eb1f7c/casa-de-jardin-para-guardar-herramientas/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 16.94,
+      "relevance": 18.92,
+      "sources": [
+        "Xataka"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "El petróleo y el gas explicaron el 85% del repunte de la inflación en España, según Greenpeace",
+      "summary": "La dependencia de los combustibles fósiles va mucho más allá del cambio climático: también puede tener un peso asfixiante en la vida cotidiana. Cuando sube el precio del petróleo, algo muy común en el escenario geopolítico mundial reciente, no solo se encarece la gasolina o llenar el depósito....",
+      "url": "https://www.xataka.com/energia/inflacion-tambien-se-combate-placas-solares-baterias-coches-electricos-coste-oculto-depender-petroleo-gas",
+      "published": "2026-11-30T18:16:18+00:00",
+      "image": "https://i.blogs.es/8b6ae4/microsoft-copilot-eotvdke70vw-unsplash/1024_2000.jpeg",
+      "coverage": 1,
+      "relevance": 18.74,
       "sources": [
         "Xataka"
       ]
@@ -340,13 +340,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Un final para enMARCar, jaleo en la Premier...",
-      "summary": "Así vienen los periódicos deportivos de este lunes 30 de noviembre de 2026.",
-      "url": "https://www.marca.com/futbol/album/2026/11/30/portadas-dia.html",
-      "published": "2026-11-30T01:12:51+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0cccc5aee78.jpeg",
+      "title": "Aubameyang explica por qué celebró su gol contra el Barcelona",
+      "summary": "El gabonés responde a una pregunta de un usuario en snapchat",
+      "url": "https://www.marca.com/futbol/deportivo/2026/11/30/aubameyang-explica-celebro-gol-barcelona.html",
+      "published": "2026-11-30T22:35:15+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0df7d3d768f.jpeg",
       "coverage": 1,
-      "relevance": 19.83,
+      "relevance": 20.35,
       "sources": [
         "Marca"
       ]
@@ -354,13 +354,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Wembanyama da la noche a los Celtics y a Hugo González",
-      "summary": "El pívot de los Spurs domina con 40 puntos, 10 rebotes y siete tapones en una de las peores actuaciones del español: cero puntos, 0/4 en tiros, dos pérdidas...",
-      "url": "https://www.marca.com/baloncesto/nba/2026/11/30/wembanyama-les-da-noche-celtics-hugo-gonzalez.html",
-      "published": "2026-11-30T00:20:40+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0cbdba29f63.jpeg",
+      "title": "La República Independiente de Mbappé",
+      "summary": "El sábado se convirtió en el primer jugador de las grandes Ligas en alcanzar los 20 goles; el domingo, Raphinha se unió a la lista",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/11/30/republica-independiente-mbappe.html",
+      "published": "2026-11-30T22:17:13+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0c0b1116957.jpeg",
       "coverage": 1,
-      "relevance": 19.5,
+      "relevance": 20.24,
       "sources": [
         "Marca"
       ]
@@ -368,13 +368,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Solución Doncic",
-      "summary": "El base anota o asiste en los últimos 15 puntos de los Lakers y saca de un apuro a su equipo",
-      "url": "https://www.marca.com/baloncesto/nba/2026/11/30/doncic-solucion.html",
-      "published": "2026-11-29T23:38:30+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0cb34296fdc.jpeg",
+      "title": "El Getafe recupera su ADN",
+      "summary": "Aguanta las llegadas del Espanyol recuperando su seña de identidad: ser un equipo aguerrido. Y puede llevarse el triunfo con un disparo de Mangala en la última acción. Eder sigue sin perder con los pericos",
+      "url": "https://www.marca.com/futbol/primera-division/cronica/2026/11/30/getafe-recupera-adn.html",
+      "published": "2026-11-30T22:00:26+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0df159ad6b7.jpeg",
       "coverage": 1,
-      "relevance": 19.24,
+      "relevance": 20.14,
       "sources": [
         "Marca"
       ]
@@ -382,13 +382,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Dos nuevos oros olímpicos acceden a la Cámara",
-      "summary": "Ángela Pumariega y Cristian Toro están entre los diputados elegidos en Asturias y Madrid",
-      "url": "https://www.marca.com/tiramillas/politica/elecciones-generales/2026/11/30/congreso-diputados-tine-oro-dos-nuevos-olimpicos-acceden-camara-gracias-pp-vox.html",
-      "published": "2026-11-29T23:24:48+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0cafdb78bd3.jpeg",
+      "title": "El mensaje de David Broncano tras la victoria del PP y Vox: \"Este programa es independiente del Gobierno\"",
+      "summary": "El presentador de ‘La Revuelta’ apuesta por la continuidad de su espacio al frente de RTVE",
+      "url": "https://www.marca.com/tiramillas/television/2026/11/30/david-broncano-opina-sobre-nuevo-escenario-politico-envia-mensaje-programa-independiente-gobierno.html",
+      "published": "2026-11-30T21:51:00+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0dee13beca9.jpeg",
       "coverage": 1,
-      "relevance": 19.16,
+      "relevance": 20.08,
       "sources": [
         "Marca"
       ]
@@ -396,13 +396,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Feijóo: \"Además de ganar las elecciones, hemos conseguido derribar el muro\"",
-      "summary": "El líder popular reivindica el resultado electoral y promete afrontar la nueva etapa con \"humildad\", \"seriedad\" y \"gestión\", tras sumar PP y Vox una mayoría absoluta de 186 escaños",
-      "url": "https://www.marca.com/tiramillas/politica/elecciones-generales/2026/11/30/nunez-feijoo-festeja-victoria-pp-ademas-ganar-elecciones-hemos-conseguido-derribar-muro.html",
-      "published": "2026-11-29T23:02:22+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0caf5faac0b.jpeg",
+      "title": "La 'propuesta' de David Sánchez: \"Hay que poner una pancarta de Negreira también en el Camp Nou\"",
+      "summary": "El periodista catalán charló con Chitu, en 'Otra Ronda', sobre el pinchazo del Real Madrid, las elecciones y la derrota de España en la Copa Davis",
+      "url": "https://www.marca.com/radio/2026/11/30/propuesta-david-sanchez-hay-poner-pancarta-negreira-tambien-camp-nou.html",
+      "published": "2026-11-30T21:49:51+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/10/21/6ad91e684db99.jpeg",
       "coverage": 1,
-      "relevance": 19.02,
+      "relevance": 20.07,
       "sources": [
         "Marca"
       ]
@@ -410,13 +410,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Vicente Vallés carga contra el CIS de José Félix Tezanos: \"Mintió a los españoles\"",
-      "summary": "El presentador de Antena 3 ha cuestionado la fiabilidad de los sondeos del organismo público después de que pronosticara una amplia ventaja del PSOE sobre el PP, un escenario que no se ha correspondido con el resultado de las urnas",
-      "url": "https://www.marca.com/tiramillas/politica/elecciones-generales/2026/11/29/vicente-valles-carga-cis-jose-felix-tezanos-despues-elecciones-mintio-espanoles.html",
-      "published": "2026-11-29T22:56:16+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0cad4233f77.jpeg",
+      "title": "Rabiot 'salva la papeleta' sin Modric",
+      "summary": "Los 'rossoneri' ganan con un equipo plagado de bajas y se sitúan cuartos, a cinco de la Lazio",
+      "url": "https://www.marca.com/futbol/liga-italiana/cronica/2026/11/30/rabiot-salva-papeleta-modric.html",
+      "published": "2026-11-30T21:38:50+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0debfd25f4b.jpeg",
       "coverage": 1,
-      "relevance": 18.98,
+      "relevance": 20.0,
       "sources": [
         "Marca"
       ]
@@ -424,13 +424,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Gabri Veiga y Samu dejan huella",
-      "summary": "Los 'dragones' son líderes destacados con pleno de puntos: 12 victorias en 12 jornadas",
-      "url": "https://www.marca.com/futbol/liga-portuguesa/cronica/2026/11/29/goles-gabri-veiga-samu-aghehowa-dan-victoria-oporto-clasico-sporting.html",
-      "published": "2026-11-29T22:56:11+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0cad608c388.jpeg",
+      "title": "Cristiano Ronaldo y su hijo Cristiano Jr... ¿jugando juntos?",
+      "summary": "",
+      "url": "https://www.marca.com/futbol/2026/11/30/cristiano-ronaldo-hijo-cristiano-jr-jugan-video.html",
+      "published": "2026-11-30T21:35:25+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/hOHaE1h3UlwsQ61Xy.jpeg",
       "coverage": 1,
-      "relevance": 18.98,
+      "relevance": 19.98,
       "sources": [
         "Marca"
       ]
@@ -438,69 +438,41 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Irene Montero deja la política tras el batacazo de Podemos: \"Seguiré militando\"",
-      "summary": "La candidata de la formación morada ha calificado de \"muy malo\" el resultado de las elecciones generales y ha manifestado que es una \"noche triste\" ante la victoria de PP y Vox",
-      "url": "https://www.marca.com/tiramillas/politica/elecciones-generales/2026/11/29/irene-montero-anuncia-abandona-politica-batacazo-electoral-seguire-militando-causas-perder-esperanza.html",
-      "published": "2026-11-29T22:35:35+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/29/6b0ca896b3717.jpeg",
+      "title": "Un exACB bate el récord anotador en unas Ventanas FIBA en Europa",
+      "summary": "Jerrick Harding, base nacionalizado polaco con pasado en Manresa y Andorra, hizo 41 puntos en la victoria sobre Alemania (92-94)",
+      "url": "https://www.marca.com/baloncesto/mundial/2026/11/30/exacb-bate-record-anotador-ventanas-fiba-europa.html",
+      "published": "2026-11-30T21:33:38+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/30/6b0deb112c6e6.jpeg",
       "coverage": 1,
-      "relevance": 18.85,
+      "relevance": 19.97,
       "sources": [
         "Marca"
       ]
     },
     {
       "category": "belico",
-      "source": "France 24",
-      "title": "29N en España: la crisis de la vivienda marca las elecciones",
-      "summary": "El estallido social que precipitó el adelanto electoral situó la crisis de la vivienda en el centro de la campaña. Este 29 de noviembre, día de las elecciones, los votantes llegan a las urnas ante dos enfoques contrapuestos: los partidos de derecha proponen acelerar la construcción para aumentar la...",
-      "url": "https://www.france24.com/es/video/20261129-29n-en-espa%C3%B1a-la-crisis-de-la-vivienda-marca-las-elecciones",
-      "published": "2026-11-29T21:25:29+00:00",
-      "image": "https://s.france24.com/media/display/3fee88a6-ec3b-11f1-9908-1991d4929b54/w:1024/p:16x9/ES-20261129-142552-142711-CS-01.jpg",
+      "source": "BBC Mundo",
+      "title": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
+      "summary": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron tras los comicios.",
+      "url": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T16:35:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13ec/live/9a6003e0-ecdc-11f1-bea7-dbdff43ac2cf.png",
       "coverage": 1,
-      "relevance": 18.71,
+      "relevance": 19.3,
       "sources": [
-        "France 24"
+        "BBC Mundo"
       ]
     },
     {
       "category": "belico",
       "source": "Google Noticias",
-      "title": "Los ataques de Ucrania crecen en escala y alcance dentro y fuera de Rusia",
+      "title": "Palestina. Mueren una mujer y su hija de 3 años en ataque israelí en Gaza - Resumen Latinoamericano -",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa2MyYzhxT2dHTzFYM0dJMG5DeVBBVzFaNFNOeGFWUElhZnlJWnNTWWRjSEdZR0ZhRkU5TXpDRGJudWJ0VVhYSENDdUQteEtyN0ZpOXNrYkJENE5BdU9XMmFtdG1CTktBQ3BKN1RMMlplZ3lPcGFKWEdrdWlBMWVlU0l1c3k?oc=5",
-      "published": "2026-11-30T02:12:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOFJnWkVUTkQxUXFRLU9wV2dvVTZTSXdBU251QTBnOW9Rd2RrU2M2c09Gd1gyWVZ3VW5vWmVhWkk1MzM0aVVqZ1BFNEU5NjRmZ3kwbjVvNDVpYXRzWl91OVNEUmZTQTh2QzFWd3VydEdxZU4yMS1IaHZ2SFJGSVROWEp4eEVEVU9VX1FXWjVUa2NiUVpmZnJtVkFmQU9OeFVGcHpfQTgtbXpfVGVjQTVEeXd1Q1FCeklmd19UR3FlY0w?oc=5",
+      "published": "2026-11-30T22:52:40+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.7,
-      "sources": [
-        "Google Noticias"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "Elecciones en España: el impacto de la crisis migratoria de Ceuta en las urnas",
-      "summary": "La crisis migratoria de Ceuta puso en el foco de atención de los votantes la política exterior española, convirtiendo la migración en uno de los temas centrales de las campañas electorales pra los comicios de este 29 de noviembre. En este ámbito, Vox y el Partido Popular comparten visiones...",
-      "url": "https://www.france24.com/es/video/20261129-elecciones-en-espa%C3%B1a-el-impacto-de-la-crisis-migratoria-de-ceuta-en-las-urnas",
-      "published": "2026-11-29T21:05:38+00:00",
-      "image": "https://s.france24.com/media/display/ab143464-ec36-11f1-a7c1-f9cf020caef6/w:1024/p:16x9/ES-20261129-151026-151221-CS.jpg",
-      "coverage": 1,
-      "relevance": 18.59,
-      "sources": [
-        "France 24"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "Google Noticias",
-      "title": "Más de 38.000 niños fueron llevados de Ucrania a Rusia durante la guerra, según informe",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1B5ZUw3Rko1blpfTGpFc1N0UEVYYWNRUWFnUkt6NExyZm1pWU5Pd3lYMnRWOG9xei02cHZIN3NVdG81VWQxTk1uekw5c1RQNGpqNmNhRDAyczczNDhhSnNtOHFJUkJRdFdQX2NobklYTkIweGFCa3FuN0hrNkdmZXpZcWZEaHc4cGc?oc=5",
-      "published": "2026-11-30T01:41:00+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.51,
+      "relevance": 18.96,
       "sources": [
         "Google Noticias"
       ]
@@ -508,10 +480,52 @@
     {
       "category": "belico",
       "source": "Google Noticias",
-      "title": "Rusia intensifica sus sabotajes en Europa y amplía su guerra híbrida con ataques a ferrocarriles, energía e industria militar",
+      "title": "Trump advirtió a Israel que no ataque a Irán hasta formar un nuevo Gobierno | 30 de noviembre de 2026",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZmRmWnZFSk40R1VvMTE2dmJWNTczWDUzV3ZqN1lHck1iSFNJXzYwTVMya2s5N2JvN1dQY3c1dWhnXzlWRHc3aE9fMkpzZGtOYVVkelRGNnJ4aHFpTS1jZVZiU0ZWVkVJc3hFYUx6VnVvbW4tSjcxUDluTk1mcnhJbXJqb1dpNGVDN1NwalA0ZmVLd0NJeUZzcVZYa0drQ2d4LVU1OGhKT3VFNnlYMExHd2V5ODVqaUNHM000STk4MFE5dEM3WER2ZFFSalJCejlLOU5HbzB3RzJHYWFDbDU2SXV0cFNMWFRRejZmSzhxTGhudm1ocGc?oc=5",
-      "published": "2026-11-30T01:34:40+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQblNuYXpFemItMnVUbmtDeWZ5LWJyejJoZTJlOURabi11RHVMX0lxcDN4ZWpqSzVkWmhxNlJXTllSV1ZrYzl3cmQyc082Y2p5R3FpM0RqU1MwV3RjYlZwV2tfWkZ4SGdJRXZPVTJ3cDN3RTNUSWFXMEkxNUk3LThGMDNTVEFMS0stMndoUjlQTFNPalM1cDREWWltZ3JUTjlkdW9ockc5MNIBrAFBVV95cUxONmJ3djlFNmEtR0o2YXVaQUFCMVJSV3Z1akxCaG5aV3pvVVp5eEZHdDlWcVFibEFWeGxDZGJiNGFvTkFJSEIwSVRIRmxkM0pFNGY0bll2c0Q4WkpJTG9fT3dPQ1ZyUENBNHdVVHdCVUxsZ1Vjc2x5TjJiSFZzMDJya1lhamZlODV6MEUtRlExN2o0QTdwV3ZzUVRMV0EtYjh2UzZpSXpraWhJcTVw?oc=5",
+      "published": "2026-11-30T22:23:24+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.78,
+      "sources": [
+        "Google Noticias"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "Google Noticias",
+      "title": "Benjamin Netanyahu frenó un ataque contra Irán por falta de apoyo de Donald Trump",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkk4YktFSHhfMmp3NUxJLXNuYm5qX0IyaXphZHBqbDZDZUJ0a3pzWi1qS1lDenlFclRDdUVXZTNzZHViSWgzQWltazhJb0VsT0R2YlBIUThmWFZfWC1vY0x3R3BCc204OXZab2J5blMycktwS2pWZ0JrOEpjbXRQb1NPVlhZQUdlVmNlZVg4MTVGejBpdW5xd0x1RGtPQkctQUlTU3k2NkdXWC1EQXfSAbMBQVVfeXFMT2hWUzBDTWg3dkNDV1ZZeVZvckxHdTdwQlJWNFRxUFRYa3JDYlRxRmRuNVdpVVZRTTFkVDNOOGFGSjRjdEg0ck9YLUlaSWlvV2ZkQ1ZLbksyY05JQWRwZk9wd19mcTVDMHJIVURlZVgxNGRYdmVCQm9rRHFTaS1xS014M0s5LXBNQ3dkYlVkR0dIN3Jnejd2aHhiaFhwTW1xUnVtTHZtRFJnUG1ZTS1IVGhZelk?oc=5",
+      "published": "2026-11-30T21:44:00+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.53,
+      "sources": [
+        "Google Noticias"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "Google Noticias",
+      "title": "Estonia cierra su frontera con Rusia tras acusar a Moscú de intentar incendiar una fábrica de drones",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd21JZEFNSlBoVmNIa1luNlpjLVBuYUNKZVh3R3hnclF3SmNzQ2FrUFQtQ1Azc1hZTXQ3U3BJendTVXBWSEdPT1pxeXlfODRjemxkQi1fUEtfd2JhMllHc3NWVHpqR25wYWxZekJKWEpYX1VIZk1UMkpEaVNXaVFabVVyd2RFWmxJYXpqa2szYVBBZTBTQk5PSXVScFRTbFZSNXlENNIBpAFBVV95cUxQd21JZEFNSlBoVmNIa1luNlpjLVBuYUNKZVh3R3hnclF3SmNzQ2FrUFQtQ1Azc1hZTXQ3U3BJendTVXBWSEdPT1pxeXlfODRjemxkQi1fUEtfd2JhMllHc3NWVHpqR25wYWxZekJKWEpYX1VIZk1UMkpEaVNXaVFabVVyd2RFWmxJYXpqa2szYVBBZTBTQk5PSXVScFRTbFZSNXlENA?oc=5",
+      "published": "2026-11-30T21:38:20+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.5,
+      "sources": [
+        "Google Noticias"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "Google Noticias",
+      "title": "Netanyahu cancela ataque a Irán por falta de apoyo de EEUU",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXdPQ3BnZVVlVHlWUkdlNUdfZTQxalVHSk1EX3hWMGsxLTNUY2lEc3QyYUpLYmY0Qk5yZENaZ2R6dExZcnlqSGJyWDFMYWhxcGNlcHdCZHJsdlBiM3JBa3JwbFo1b2FCWW5NN2RpdHk5T0tFclVZbF9aN2sxZVBLTEkweURMLWZMeDFqWHI5Ym9qbFNVand6NNIBngFBVV95cUxOeG1MY3NidnB6NlB5d2V3b3RZZUh1QmtRN29OMFVWc2pKUFlwU2pOdHVWa2sySWwtOUtUYjNrZElnRThCTDRlazd1V1pfaEFJb0NkcjVLU0hpdzVURFNreGxxcXZyVlhDYjVKbDg1MjhGU3VwbXI5TkdwZVdiak1pSkxqWjhqaE9NcVIzdlhsWkVRN0I3M1FWbXpERTFLdw?oc=5",
+      "published": "2026-11-30T21:33:00+00:00",
       "image": null,
       "coverage": 1,
       "relevance": 18.47,
@@ -522,13 +536,13 @@
     {
       "category": "belico",
       "source": "Google Noticias",
-      "title": "Yemen. Amenazan con atacar puertos sauditas tras bombardeo de Ras Isa - Resumen Latinoamericano -",
+      "title": "La advertencia de EEUU a Israel respecto a Irán",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkVLV3V3YjFVTGE4MGRIQlZoWGE5RmRwTmRRbC02VE9tMHJuSVVVc2RXeHBta2JxYVRoaTNjR3FWNVcybFBZY0FJVzM1ZFM1N0ZqM2VmWlFpNTl3UkwtbzR6M3BTX0lOTTE3ZDgzTi1CcV85S1IwU1NBOUtFQ08wZFlxUE53Si0zYzd3R3djUy1fNVBSdHoyai1hWHRxS3ZMMmJRRFplQndTOXVTVlZpdmtIcGlTUElHaDJz?oc=5",
-      "published": "2026-11-29T22:45:41+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV2k1b0ZSV3NYVkxQQy1aZFdKZ29jTW9zZXJpelJvUF8wTFlESWsyZmFGRElXLVJHTXFlUmgwYy1kWHdDT19ONmZDbTNIeDRZVmxLaE9GM3hQdkdmMHM4d3hWVlBIMVJkWlc2dUU1Z200SUZsVkhmMFNkV3NlYkQ2VnlEY2p2Q1dJenFmSDVPbXI?oc=5",
+      "published": "2026-11-30T21:25:45+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.41,
+      "relevance": 18.42,
       "sources": [
         "Google Noticias"
       ]
@@ -536,97 +550,72 @@
     {
       "category": "belico",
       "source": "Google Noticias",
-      "title": "Libia convocó a su embajador en Ucrania para consultas por el ataque a Bengasi",
+      "title": "El régimen de Irán confirmó la condena a muerte a una creadora de contenido que difundió una foto del impacto de un misil",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVhPcU1GYnhwSlR3ZXA0allHOHM1Z3VRbDgtRHBYMExscmVvd1k3V2pJR1hxNm82NWsya0VIQU9fdmpfOGE1X3YwaWItNjFzRXludFk4NjZsWjRXb09falpxclpHQ1paMTFvcEZRTVNZNlZxaDZ0Nm9rbkdaR3Zfa2VvaGR4cFhCZ1VEQ19QTm9xakU?oc=5",
-      "published": "2026-11-29T21:25:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTnJpRTN6N3B0TTdTYXE5aHp4d2pQQm1Yak9NV2xLY1ZXQWxmS3hfckYxS2g1N3pKR1JmYmNLZUQybFZzVi04czFOLTFQbGY4Uks5MDJzSTh3NUo1UUVnUnFobU01WFEzZHlnVm1vSVdCRlFZNzVtY3BYN2FfcU9oQklFSmhYdU1QT2NaeXYwX2pjQkk4bnVkR2dRZzdSVS1CaHpIMTEwaU5nS0tRdUhEWUpIYXhCYUE1cGNhenhNcnpEcFM5OWl1eFlKOU5HM2lnMHFreExET0V4eU04NnZpNGI3OXY1V1QwLU9XeWZvckdUSFNlc21JOEdTdnROSWRT0gGbAkFVX3lxTE9ZRDVXcmUzR0xfVm1mVkhjdm80VVd1WGxNbjFGc0sxSF85MGRHQS0zTldTbWtENXRTdDZ5Mkd0ZENNZF9xd0FJV29fTlpMN2d4ZTVmbTRsU2RHcnhZYWxoZXhYNFFSVnMyd0ZsTk95Uk1kZjNkZ0RPcW1ZTUNjWW52SGRTNkRNTUY3UldfZ0FibVFjYWF4UU1GSm1OcHFPMm9DZ1dHcjJzWVRMOF92cnNmbjRhcDNjZXMxRXZMYmRtQ25JWnRKM3JXVmdMU0lXd201UmRmVm1fR3ZuMjQ0MWdsZUo3VnIwazFLZjFNTy13c2RpSHp1NWR3NUdNTzBlX2pnYk1uQlU2RFFSbzhPcUdFTEg2LWdyckJhN2c?oc=5",
+      "published": "2026-11-30T21:00:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.91,
-      "sources": [
-        "Google Noticias"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "Google Noticias",
-      "title": "EE.UU. entrenó a sus militares para gestionar miles de bajas en combate ante una eventual guerra a gran escala contra China o Rusia",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOUIzelJucDhHQmZOeHlWdWVHLS1BaTMyOEdBMDNPNENBRmo5VnZ4bmpKM215OHBuTVBYaVM4NXcwMjZJZkF4c1BWVENOcFp2WjlodVR5dWhJNzA3d2ZvbF9BM2ppbTVkeFVUV2hWWlBNU09rSU1iWWNGcHJoVmJFLTliQm5Cdzc2ZDJuZllvQjVvNnhWUWMwcE9rVkV2ZHFDVnFsMUhIM3ZyZlBQZ2M5em5pMEN2aFhGVEV2NEtyNVItN09VZWFtRXlaTmhnQWYtRDVkVGlSLXMzbEMwYkIwQTNwdE9MMTJkS0R4UFJ5OGFsQTdMNlJocmlEelpUNjdGRXFQVk1B0gGOAkFVX3lxTE1Sa1lkeHJCaGc4RkJWczAxQlU1d2xkZmtRR1BndF93YUZubG1OQTZZNmlFRlNtcnB2N1JUT1ZjYU5wN0RHay1SbXhRZGVQU01lRXVDVWNfb3B6Nkc4T3E1LVA4dTAzNDluOE5BVHBPb0FUd0c2ZDJHdXRMa0I2NXNTWUxDWW80YjNQaUlGamVYRHhzcXVqakxreDQ5cjFyRjN0NDNvU0Jnc0lVaFRZbWZfcmNIUnYtb0pPTGQ2OHNTd2FzTmhXMWZ2SFE4blZ0dnYtdE1uUnduOXc0TDIydGNZNURmOTNWX0puSXA1MmcxY00zUnFxTFFPeS03TkFVZUdrdnFiTXNuNEY0UVM3Zw?oc=5",
-      "published": "2026-11-29T18:54:32+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 15.97,
+      "relevance": 18.26,
       "sources": [
         "Google Noticias"
       ]
     },
     {
       "category": "uruguay",
-      "source": "La Diaria",
-      "title": "Del bronce olímpico al regreso mundialista: la historia del básquetbol uruguayo",
-      "summary": "La celeste volverá a disputar una Copa del Mundo en 2027.Uruguay tuvo momentos gloriosos en la historia del básquetbol. No todos quedaron registrados en blanco y negro, pero para encontrar podios olímpicos y redes cortadas hay que viajar al siglo pasado. La celeste conquistó dos medallas de bronce,...",
-      "url": "https://ladiaria.com.uy/deporte/articulo/2026/11/del-bronce-olimpico-al-regreso-mundialista-la-historia-del-basquetbol-uruguayo/",
-      "published": "2026-11-30T02:55:06+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 19.87,
-      "sources": [
-        "La Diaria"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "La Diaria",
-      "title": "De sueño a realidad: Uruguay jugará el Mundial de básquetbol 2027",
-      "summary": "Uruguay le ganó a Puerto Rico 87-82 en Bayamón y selló el boleto mundialista a falta de dos fechas; fue el primer triunfo de visitante ante la selección boricua en la historia.Lo que parecía imposible es real. Uruguay jugará un Mundial de básquetbol después de 41 años. Después de quedar muchas...",
-      "url": "https://ladiaria.com.uy/deporte/articulo/2026/11/de-sueno-a-realidad-uruguay-jugara-el-mundial-de-basquetbol-2027/",
-      "published": "2026-11-30T01:28:31+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 19.33,
-      "sources": [
-        "La Diaria"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "Uruguay estará en la Copa del Mundo después de 40 años",
+      "source": "El País Uy",
+      "title": "El arquero de Croacia festejó antes de terminar los penales, golpeó al jugador de Uruguay y no fue expulsado",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGxSR0pFbllQSGRtRjluVFBUUWRlZmJoVG9Fek9EZ0s5WUV3NmJ4VDMxeGt1aDlZM1BNS1ZOeFZ2a3JnREF4WnNyS2o1UlgtNnBmVVpoVDVzVzZmbWFFS2IzdXQ5RWRkT2J3VURmVFZYVGR2SFRWaFM0T1R6YUpZNy1HdThRWGh6TkdpZ0wzTXVnQ2VVdkFzYWZuTTg?oc=5",
-      "published": "2026-11-30T02:44:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcDVKVllvY3NYZmJfUnhteDY1aUFqbnN3MUFiUmYtTEJqSzZ6RmV2WkZvbnNTYTRzbEFrMHVNa3BWLU9jMU81N3dJY1ltYnhhU0lMcmxWNnB2d0pXQjZzWTlqcTBYcExZdWlXWTdlcUtrWDJpa3ppQ3lkMlBMNC1lRHFQYlA2TWJlbmg5eDNVVjltTTZPU0d4bUR4Z1ZZN2p4Uk1mS1pXRmVNNFdNbFBGcDQ2S2txeURmVlo5a3hNQmM3cWtVU1h4TzNSTW5NdFo1RnIxRFRHYU41RFFfN2d1RXBR?oc=5",
+      "published": "2026-11-30T15:25:47+00:00",
       "image": null,
-      "coverage": 1,
-      "relevance": 18.91,
+      "coverage": 2,
+      "relevance": 28.57,
       "sources": [
+        "El País Uy",
         "Google Noticias UY"
       ]
     },
     {
       "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "Puerto Rico cae ante Uruguay y queda al borde de la eliminación en el clasificatorio al Mundial",
+      "source": "El País Uy",
+      "title": "¡Uruguay al Mundial! Cuándo se juega, cómo es el formato, quiénes ya están clasificados y cómo se sortea",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQWU0V1gzZEJtakpWVWw1R3BCZUFyNVpFZXV6LVZ3ZktrTDNMUU9mM0JRWXh4N1RqWmhDZWZXLWVEMnlyLVM4TkJPeVo1RjlNdkRzbUc0R2x5bjQwaFMwZXNzTUZkWFdsWHhwY2pxcGtZSkQ2ZHQ0bHVsTFJYSkVDV3Q2STlPVzN0WGlPVVJXMlFLaVdyTGJfY1hVbXRDNGFiV2hETTBNcTJ6Q05nZkthb3VfMHVBUlVTLV9ZQzBrZGtqOVY4SWF5MWZnSUVOVW90MlFBd3ZQX2FHMmNZSHRCbXRzM0dEX05J0gHuAUFVX3lxTFBQajJvNFdxbzFJS3J3bEttRDVFWVZBLTBRMmZ2NXBLSWVRRlZURGtZQkZfejZKTFB1V3d2X2w4X1g2ZlVjcHh2ZmI3UUZTanZGVnY1dng3dTNOazRVZmowZDZ1MEtOT3NBaE1CUWRSSEV2cV9kTV9jcEZqMld6R2xVY1Q5bExzN3NFVlNMalF2YmE0MlJlRnJ0YmM2V3RKQU1WeW5HZmNsdEZXSjVSUEVFTEM2Nm50SjZwUC1Cc3RWWW5SaTFRUFZNaWVac2hpWEFPYzBVSWYwd3RlOE5zUE1QQ2xMY3EzRDFxOUk5Wmc?oc=5",
-      "published": "2026-11-30T02:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVi1YZ2tXeHAyWGQ3VGowZW9vSFJYWDNRRFlkczZPc2tqVThkQmlxcjAtNVNwQmswOW9WWmhwQ3kzVlZvYXJpMi16YnJld0N1Ym9EX0syZ3NBSjBqLUNkZkd4em9oQmlTQTgtQmZkLVpqY25JVFUyODJ5RHI2dm1zRVY3OW9WVmYyTl9ZQk9wa1QwaWlCa0tUSi1ka2c1dlM0bF8tX0tBN180emNMYVFaamlKSUM4OHQ3WjhCNE1JWmowamxCbDJVenVqN01GTUxWcEtRZEZn?oc=5",
+      "published": "2026-11-30T03:11:11+00:00",
       "image": null,
-      "coverage": 1,
-      "relevance": 18.81,
+      "coverage": 2,
+      "relevance": 23.98,
       "sources": [
+        "El País Uy",
+        "Google Noticias UY"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "El País Uy",
+      "title": "Uruguay vs. Croacia por 16avos del Mundial Sub-17: día, hora, dónde ver y posibles rivales en octavos",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYU1LMjJ6RlFGUFdiU2FfaFhsT3Y0U0NHM3VCZTlwM2d2d0o3S2dTTExxb2tkMEZfaWVzXzQyRk5uYkp1NmItb0FhdlN2VVBHdU9XeS01RWV2RzBjZU5DYTFUSTVER2s4b3NJOUNEOWFyXzBMY21xN1d6S0c4RUdtR1ZuYVlEUXgwRVN1NmxSNEZhNVNZbzNpUnc1QS14WWFTZU9reF9GQ2V3c0U5REhFME5VV0E1R0oySlpZMWFLUWo1eUNYci1GbjJITm93bURqaWZ4ag?oc=5",
+      "published": "2026-11-30T00:07:05+00:00",
+      "image": null,
+      "coverage": 2,
+      "relevance": 22.83,
+      "sources": [
+        "El País Uy",
         "Google Noticias UY"
       ]
     },
     {
       "category": "uruguay",
       "source": "La Diaria",
-      "title": "Diputado colorado presentará otro proyecto para ciudadanos legales porque considera que el del Poder Ejecutivo es inconstitucional",
-      "summary": "Conrado Rodríguez sostiene que el proyecto interpretativo que elaboró el gobierno le hace decir a la Constitución “lo que no dice”, ya que “la nacionalidad y la ciudadanía son dos conceptos distintos”.A mediados de octubre, el Poder Ejecutivo presentó un proyecto de ley interpretativo de la...",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/11/diputado-colorado-presentara-otro-proyecto-para-ciudadanos-legales-porque-considera-que-el-del-poder-ejecutivo-es-inconstitucional/",
-      "published": "2026-11-30T00:01:33+00:00",
+      "title": "Ante la presión estadounidense, Israel accedió al despliegue de una fuerza internacional en la Franja de Gaza",
+      "summary": "Paralelamente, el representante de la Junta de Paz, Nickolay Mladenov llamó a Israel a dejar de llevar a cabo ataques aéreos contra el territorio palestino, salvo en caso de amenaza inmediata.Una serie de ataques aéreos y operaciones de asesinatos por parte de Israel en la Franja de Gaza durante...",
+      "url": "https://ladiaria.com.uy/mundo/articulo/2026/11/ante-la-presion-estadounidense-israel-accedio-al-despliegue-de-una-fuerza-internacional-en-la-franja-de-gaza/",
+      "published": "2026-11-30T22:56:16+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.78,
+      "relevance": 19.89,
       "sources": [
         "La Diaria"
       ]
@@ -634,13 +623,13 @@
     {
       "category": "uruguay",
       "source": "La Diaria",
-      "title": "El Partido Nacional felicitó al PP por su triunfo electoral y Delgado afirmó que España “deja atrás un modelo agotado”",
-      "summary": "El líder del Partido Independiente, Pablo Mieres, dijo que “preocupa el crecimiento de Vox”, pero sostuvo que “la derrota del PSOE era imprescindible y justa”.En línea con lo que marcaba la mayoría de las encuestas, las urnas arrojaron este domingo en España una victoria de la oposición: el Partido...",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/11/el-partido-nacional-felicito-al-pp-por-su-triunfo-electoral-y-delgado-afirmo-que-espana-deja-atras-un-modelo-agotado/",
-      "published": "2026-11-29T23:38:59+00:00",
+      "title": "Gobierno fijó precios de los combustibles para diciembre: la nafta baja 3,8% y el gasoil y el supergás se mantienen",
+      "summary": "Según indicaron desde el Poder Ejecutivo, la disminución obedece a una caída en los precios internacionales.El Poder Ejecutivo anunció este lunes los precios de venta al público que regirán para todos los combustibles a partir de la medianoche de este martes 1 de diciembre. En esta oportunidad, el...",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/11/gobierno-fijo-precios-de-los-combustibles-para-diciembre-la-nafta-baja-38-y-el-gasoil-y-el-supergas-se-mantienen/",
+      "published": "2026-11-30T22:41:06+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.64,
+      "relevance": 19.79,
       "sources": [
         "La Diaria"
       ]
@@ -648,27 +637,41 @@
     {
       "category": "uruguay",
       "source": "La Diaria",
-      "title": "¿Vale una vida 11.000 dólares? Al-Shaair, la NFL y los niños de Gaza",
-      "summary": "A través de pequeños homenajes, el jugador de los Houston Texans convirtió su cuerpo en un espacio de protesta.Antes de salir a la cancha, Azeez Al-Shaair se escribe un nombre bajo sus ojos. Una semana, Hind Rajab, de 5 años, muerta en un ataque de las fuerzas israelíes. Otra semana, Wafaa Akila,...",
-      "url": "https://ladiaria.com.uy/deporte/articulo/2026/11/vale-una-vida-11000-dolares-al-shaair-la-nfl-y-los-ninos-de-gaza/",
-      "published": "2026-11-29T23:24:05+00:00",
+      "title": "Diego Aguirre y Nahuel Herrera hablaron sobre las finales ante Liverpool",
+      "summary": "El entrenador y el zaguero carbonero hablaron en Los Aromos antes del ida y vuelta que definirá la Liga AUF Uruguaya 2026.Peñarol apronta la semana decisiva del año. Este lunes, en Los Aromos, Diego Aguirre y Nahuel Herrera hablaron en conferencia de prensa antes de las dos finales contra Liverpool...",
+      "url": "https://ladiaria.com.uy/deporte/articulo/2026/11/diego-aguirre-y-nahuel-herrera-hablaron-sobre-las-finales-ante-liverpool/",
+      "published": "2026-11-30T22:24:26+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.55,
+      "relevance": 19.69,
       "sources": [
         "La Diaria"
       ]
     },
     {
       "category": "uruguay",
-      "source": "La Diaria",
-      "title": "Amar la Libertadores",
-      "summary": "El mejor torneo de clubes internacional del mundo.Los gurises y las pibas de ahora usan el poderosísimo, peligrosísimo y sagrado verbo amar de un modo distinto a como lo hacían, por ejemplo, aquellos niños, niñas y adultos de 1968, cuando por primera vez jugaron una final de Libertadores...",
-      "url": "https://ladiaria.com.uy/deporte/articulo/2026/11/amar-la-libertadores/",
-      "published": "2026-11-29T23:18:47+00:00",
+      "source": "El Observador",
+      "title": "Danubio vs Juventud de Las Piedras: a qué hora juegan hoy y dónde ver la semifinal de la Copa AUF Uruguay de la que saldrá el rival de Nacional en la final",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVWJsSFFJZ3NrTDlrQXJXUmJ6UjFvTXczdzY1ajQ4Mk1xQlZMX0l0TkRJOE03NHYzeUhLZWQ1VTRLT2pxYThac0hyeVlDZEw3d3BDVzNHdzZNeEgycUNxOHhkZ09YSWFHdFk3TlJzRUxGc3pGNzgzclJzYTJwZ2lTeUljYnFQR0lCQV9Eb2lYQWhFOGYtbmQwaF9NNFJHM1ZvUEIycEYwX0JiSmxXUzVhSWgta19fRkRtQ3Q5TENPa0Q3QmJ2djNXOGljUS1zYWF1ZWVCRmpDakxNRkdYcGNBR0lNdmxOSXh6cmJXWjRvM010YVdVUFhBM1ZFMkZ3aWREY0NKV9IBigJBVV95cUxPaEEzNUZzcEdLZG94RnF5Q0NabUxkdXVMNk9IZkpZQ3poM0R5b1g5Tm5lRlJDTDMycGtvSVZyMXdQendLa1FnRkRQbE5OZHpwdHlELXB5b1BESUNGdXFFZnoySG0tMy1FM0tqQjE2NlNzVEJKOTZRRmdjQmpjYkFtSTRMc19nV3NVVUNkU2w4ZEppM0FNSnlPaGZIYXRkdGFKZXRLaTVCaGhDbE41a2hmM0k2ellLVFR4TngxUEVENjNhZTIxV3hKSHM2RjZnc3BQT0tfbTZaMkxLRXZKLVdhQm9FelV6N0lQYWFMQVhyY0R0RURpNkU1S2dadWdsNkw2ZUZIOHNCRlcxZw?oc=5",
+      "published": "2026-11-30T22:09:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.52,
+      "relevance": 19.29,
+      "sources": [
+        "El Observador"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "La Diaria",
+      "title": "Sayuri Herrera Román, exfiscal especializada: “Disminuimos a la mitad los feminicidios en la Ciudad de México”",
+      "summary": "Las Bravas | Con la abogada y psicóloga feminista que encabezó por primera vez la Fiscalía de Investigación del Delito de Feminicidio de Ciudad de México.Sayuri Herrera Román fue la primera titular de la Fiscalía de Investigación del Delito de Feminicidio de la Fiscalía General de Justicia de...",
+      "url": "https://ladiaria.com.uy/feminismos/articulo/2026/11/sayuri-herrera-roman-exfiscal-especializada-disminuimos-a-la-mitad-los-feminicidios-en-la-ciudad-de-mexico/",
+      "published": "2026-11-30T21:21:21+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 19.29,
       "sources": [
         "La Diaria"
       ]
