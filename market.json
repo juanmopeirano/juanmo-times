@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-10T00:24:53.994637+00:00",
+  "updated_at": "2026-12-11T02:56:37.923105+00:00",
   "fx": [
     {
       "label": "USD/UYU",
-      "value": 41.13
+      "value": 41.4
     },
     {
       "label": "EUR/UYU",
-      "value": 44.76
+      "value": 44.74
     },
     {
       "label": "BRL/UYU",
-      "value": 7.23
+      "value": 7.25
     },
     {
       "label": "ARS/UYU",
@@ -95,20 +95,20 @@
   "crypto": [
     {
       "label": "BTC",
-      "value": 50088,
-      "change": 5.64,
+      "value": 46783,
+      "change": -4.39,
       "currency": "USD"
     },
     {
       "label": "ETH",
-      "value": 1502.83,
-      "change": 4.88,
+      "value": 1448.1,
+      "change": -2.39,
       "currency": "USD"
     },
     {
       "label": "SOL",
-      "value": 62.04,
-      "change": 3.53,
+      "value": 57.93,
+      "change": -5.25,
       "currency": "USD"
     }
   ]
