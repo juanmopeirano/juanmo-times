@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:28:11.431878+00:00",
+  "updated_at": "2026-12-20T19:40:36.008870+00:00",
   "fx": [
     {
       "label": "USD/UYU",
@@ -95,20 +95,20 @@
   "crypto": [
     {
       "label": "BTC",
-      "value": 46324,
-      "change": -2.13,
+      "value": 46836,
+      "change": -0.4,
       "currency": "USD"
     },
     {
       "label": "ETH",
-      "value": 1529.93,
-      "change": -2.16,
+      "value": 1551.73,
+      "change": 0.17,
       "currency": "USD"
     },
     {
       "label": "SOL",
-      "value": 60.02,
-      "change": -0.71,
+      "value": 60.3,
+      "change": 0.65,
       "currency": "USD"
     }
   ]
