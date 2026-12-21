@@ -1,72 +1,30 @@
 {
-  "updated_at": "2026-12-21T00:49:32.332963+00:00",
+  "updated_at": "2026-12-21T19:35:13.708893+00:00",
   "articles": [
     {
       "category": "economia",
-      "source": "Google Economía",
-      "title": "El Gobierno confirmó un giró de u$s 1800 millones del swap con China",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVdkSjRvVXJ6MmVkOVVIeHRuTVAxU3FudDE1X0VKejJyM3M5WEYxYVFmNWVCTjJoR3BxUkZsN21zVk16QU5EWHVWTTdRY29IUDBTM2IyS1FvZklJendxYnJzRXprVnlLam5YWFk1MHdIZmFMSHFtOHRGQVU2c1lXLVJ0bGc3dEE2RTE5QlpSc0F2SmI1Y0VGN25YTzdSVGhHQmt6aU9SSjBfQm43bDdPS9IBywFBVV95cUxQQ19jVUx0UXdnU3hpQ3BFUzNhai1qeEpsNGNvZEpTaV82UUlESEtENnBWRXhBcU1QekJSeXp6b3dVZzlvclJxWUVKdENPRS1xQlFmLXVJOFl6R1NJcEZHY09VcnVENllmaVlrbkFmbEVqRGlfNjVnVW4zc1BFZkR3WVUzTU1sUkV6dkdTOUlNaUVZZFl2Q0NhUVF5NmV0ZURtbTNSdFJMT3p1cmRRNFotSHg0S3d4dG9QbF9wX25yMFJsMXF2ODlSdkJldw?oc=5",
-      "published": "2026-12-21T00:40:36+00:00",
-      "image": null,
+      "source": "El País Eco",
+      "title": "El País Vasco saca adelante los presupuestos autonómicos y EH Bildu se abstiene",
+      "summary": "El PNV y el PSE-EE, socios de Gobierno, gestionarán unas cuentas de 17.629 millones de euros en 2027 que ponen el acento en la política de vivienda",
+      "url": "https://elpais.com/espana/2026-12-21/el-pais-vasco-saca-adelante-los-presupuestos-autonomicos-con-la-abstencion-de-eh-bildu.html",
+      "published": "2026-12-21T14:40:18+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/4EUF2KFJBRAQ7CY7SAZFVV7DKM.jpg?auth=5ba47a4de07922d4688d95c8c7b4a26d06472c5ae7214e818589e77e1643e251",
       "coverage": 1,
-      "relevance": 18.94,
+      "relevance": 19.56,
       "sources": [
-        "Google Economía"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "El Euro gana mientras el Dólar lucha a pesar de las perspectivas de línea dura de la Fed",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaG5vWDdQWnVYbjJsMkxhZGlaN19vVWpSY3ZfU1dlSHIyNUUtOVBWamJfZjVOLXpkWlRvQllycTFvcTkzU1ZJR3ktd2RDanpTNDZvcmhaRm9rSGFQMzlJRlYwTVRFU0VRcjNuanZteENEcUh0NGlxeUIyZjlHaHFuR0FaUXphRER4VHNzQlF3ZF85cWxLR3FTN2RRRlA2eHZJdXVSMjR2Y0VPclZSb3ZnLVcya1pqNUxLSEhjZ0lkdUJTM2JXdjNMVVln?oc=5",
-      "published": "2026-12-21T00:39:49+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.94,
-      "sources": [
-        "Google Economía"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "Javier Timerman explica qué espera el mercado del gobierno de Milei",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0xuVEtDTkF0SGtFSkRPc2daY1dKajhMYjFTWXQ5SUl5cnByU01sMEpqdXRvMVdNeW14QmpwcFE1NWtYR2htTmZqa1ozaWJpLWZwX3hvZDRSODNKb002OGdESWw0TFFEaVZRZEg2QngwdVo0LU5tZkM5MllPc1FycTBweWRjVE5vbmx1YUlJa3YwZm1XVktxbEtlOHdUQ3lvcnU2N0dibDQzMEtTcFNFak9IWUQ3YnhjdzNjdkxIQQ?oc=5",
-      "published": "2026-12-20T23:54:54+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.66,
-      "sources": [
-        "Google Economía"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "Las acciones asiáticas podrían caer por las restricciones de EE.UU. a las exportaciones de chips",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZG5mZ1lCdGVqVXZmNjhFVDhQb0RZaUtkb2c5WTNXXzk3ODJwOURaeW5CZWFKUDM4Q015ZXk0YTJSTTZVZ0hhVUVfajhwOE4tTDhUeXhIdDJvaTZJX0RvYXphZW1id3d6Q2kySWhEUkFhM0dYdWczWWFmcVBwWmwtZUpzNHJHMS1JYWcyTGNUY0pQZ2hEVXRPajlWckNYeFN6SE83SjRjaXVxeFdpRjVYNmQwanozXzBudzV6b0NWLVlSSHg2Nkk2ejhkc0NsU1Iy0gHkAUFVX3lxTE9IbU8zS19HSmh3ekRQSUppNGh5bTdlZWlOSkxXaGRJRDRRSTdYZFYtSGo3TUxSc1RFdlRlRnNMb1hWVk5HNHRPZThmS0pYRnBuYWJfd1MwNGlORlNfNUdUMXJvTGJaQ2c3WVVRbndDLWVUOHZMNzZFSHNHUFBqbnFmRUVfald5RDJ6TmtObVBzMWNWcG56WDFFbFF6ZnFqYnk4dHRxT0NCQ3NpQzZsU2xhMGt6VzdUVjlNVGlSTHMtRmZoTUM3WGhHRUFWa1ZRWjdXZzJCYzhHNmp1RTlPSmp4RWNxNA?oc=5",
-      "published": "2026-12-20T23:13:18+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.4,
-      "sources": [
-        "Google Economía"
+        "El País Eco"
       ]
     },
     {
       "category": "economia",
       "source": "El País Eco",
-      "title": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
-      "summary": "El banco incorpora una nueva cláusula en los contratos en la que afirma que no será responsable de las actuaciones o errores de los agentes de inteligencia artificial",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
-      "published": "2026-12-20T16:35:16+00:00",
-      "image": "https://imagenes.elpais.com/resizer/v2/BI53TXT3VFFQRAPAFUOLEUG7WI.jpg?auth=8f00e1485f23dcee5ca23ce828c7c8d13d0005c83f45a70dd0dc3d39813dd22d",
+      "title": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+      "summary": "El Ejecutivo en funciones extiende un mes la ayuda fiscal a carburantes para particulares y profesionales. El gasóleo se rebajará en 20 céntimos por litro y la gasolina en 15 céntimos",
+      "url": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
+      "published": "2026-12-21T12:53:10+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/5TF6Z2FTYNHCVISDOZWX4TTKM4.jpg?auth=f1bd6321f039602542e24c9c13acb18454363b33d05bf14829c91b97e5cc52c1",
       "coverage": 1,
-      "relevance": 18.31,
+      "relevance": 18.89,
       "sources": [
         "El País Eco"
       ]
@@ -74,13 +32,13 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "Cierre de mercados del 20 de diciembre de 2026: el dólar y los indicadores del día",
+      "title": "Subió el dólar con un escaso monto de operaciones en el mercado de cambios",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TQnBqTkNTRXR4NmJqdkJoS3VsQ2s3b1JLYmpGcHA3bElWNHpfOE1IX3E4UkYzWTgzWmRBQ1lESUgyQnZMYkh1c3d0V2haNVhDSzRmSjVHWV9kdV9rSmltc2RfRUQyNlR3UlVKVw?oc=5",
-      "published": "2026-12-20T22:33:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeXdSWjdzMU9WZkdFNDg0WWFxWk5idmhfMlpNS3ZEaU50TFpiLThHNkk2OEh4NV8zV2pVcThXWEJrZjVfOEZVckFxWERiMjAyV25aM0NyNHA1eGU4T0tmSHk5ZVVjcHB5c1d4dGlVNlRXZzZaUC1BVDB6dWZVem5yM2RjOFNka0dSaVBLZUJ0aS1ENTEzSXNjVGlEaGJrdThJV3V3YVZxME9rMGtab3ZjM29lb2NUZGtQdDAw0gHWAUFVX3lxTE9YZ2YyaG9YSUM3b21Uc1ZaaXpRQ3UwYmJKYVFjSzhaeC1vTmRrcjNmdFZaMUJ2NGgydnFRRHZtZEVTUXA1SHFqNlNQcWVKU2lCcl92N1RUdGQ5akRPMklYeDRYYzhnVWJtLTQ2dU11M0ZoUUdVOVFOd21va2VyRXpSSW5XU25ycHQzMXM5T2JvLVp2eXByX2sxTXFnTDJieVg2Y0FiYmFmT0FSTU42U2NteUVKVzdnbVJYRlFjVUNUT3FSNVVJLVBvR2tDQnBlRU1KZmRVUGc?oc=5",
+      "published": "2026-12-21T19:10:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.15,
+      "relevance": 18.84,
       "sources": [
         "Google Economía"
       ]
@@ -88,41 +46,83 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "Dólar hoy y dólar blue: cotizaciones del 20 de diciembre",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cerró este lunes 21 de diciembre",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORG43RUswdm44ZnFLMFNRLW96TEtKZENBaTZmaEpBYm1fcm9fOEZZbm81YWJsR013SWozU2VNUTFtSXRkRjY4WVEycGhFVHZ5Mno1c1R6Q1l3RzZCSElYckdqeWxsdW14cGpRMHJvbVdLS2s5MGpoYVlKeDFxNzg3S2tpM1BzdWFRY29zWHdySVRPbURSa2hCb2EyTQ?oc=5",
-      "published": "2026-12-20T20:32:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMHdWNGtkd3JxcS1QZWFjZ1RZbWJFZm5MMzcyVTNneXNSc0c5am9rci1WYldGbnVjYTVia1Zra09YMzVsbHFaUDVtRUZUelpFZ0owZVpVVmU1ODZ3VE5CY1Z1ektUdWlXUFJMNDhxaEZha3M0T0pQRDhiU3B6SlcycGljQV9TdHVTWkN0bE5JNGwtQmFNX1FOdDlLVlhUaWVlZGRUYTh3dnNVTTlIcnpmeTNFRVZjcF9nV1NURlNZMnUtR3fSAcgBQVVfeXFMUFRhOUFnS0E5Wi16Q1lpMUx0cUtoN2VUYUZrQUVHM3JMTEQwd2V0dG1iUDBMamJFMzBNcWplc3l3SS0za3FOLUtqcUdzdnFfdzJ6UC0xZUxjRTNBbU9zc2JBOW1iU28yS0tra1NkUnRpQlN4TllBcDQ1LW83ZU9yeXd4THh2MmRNRy1xQU5lTVZKQmJQcUxUWVR5TWJFVmpaWDB4eFBXbDFJQndWWTFKcDZkTFZZX0JDdkVraVo5Vk1BOC13QjZneTk?oc=5",
+      "published": "2026-12-21T19:05:12+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.39,
+      "relevance": 18.81,
       "sources": [
         "Google Economía"
       ]
     },
     {
       "category": "economia",
-      "source": "El País Eco",
-      "title": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
-      "summary": "Hay nueve imputados, según la Fiscalía de París, que ha abierto una investigación por ciberataque, robo en banda organizada y blanqueo",
-      "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
-      "published": "2026-12-20T13:25:29+00:00",
-      "image": "https://imagenes.elpais.com/resizer/v2/DS25X2EHVBH2VAPDLH5B4BUIRU.jpg?auth=c5d59b350f267756f6794a0f729fbeef26270a0e3120723288c5f6c695e49e25",
+      "source": "Google Economía",
+      "title": "El riesgo país perforó los 800 puntos tras la activación del swap con China",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVWVaSjhMTmhDYnNsV3BnZkozU1g3Vm1yankxTUdpQzVJel91dkxBWnZEakVNWjlRUGh6RjQzbzNnaWI5X0wzME5nQU1lZEIzT0lPRUZteVl5SWJpSU1rWlFuTzBXVV93VEN1bUpZRGlpdE9SZE5iTEh2NWs0clFyTFVDVG4wTkJQQWVweW1JdDdGdHRfcU1MLURSOEYzbko4UC1PVUprUlZMYWQxcmRyd19XYk9jTkU?oc=5",
+      "published": "2026-12-21T18:05:52+00:00",
+      "image": null,
       "coverage": 1,
-      "relevance": 17.12,
+      "relevance": 18.44,
       "sources": [
-        "El País Eco"
+        "Google Economía"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "Google Economía",
+      "title": "Mercados e indicadores – Hoy lunes 21 de diciembre",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeE1MOEhReHZTMDBTU3JZUjkwR3RiVEhHa3lURFJTbVVWLXpoN3lEOUNkYWVkdGhKMU03Um9vanpfZUZSWjNrUHQ5T2E3TWVuSHJGYUtLbkZiRDd2T1FtVUEwTEZVaW0xUG0xdFV0YVNkUFR2ZE5kNmJ6b0JhdGR1QW9KWFoyX2x6NWMwUlc4eVBwaWJmODhEREJ5aw?oc=5",
+      "published": "2026-12-21T17:09:14+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.09,
+      "sources": [
+        "Google Economía"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "Google Economía",
+      "title": "El riesgo país perfora los 800 puntos gracias al rally de bonos y al reaseguro de los dólares",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWxhU0FSNm1KMXg4VFowS2FwQzZWZUtYcjFoQV92Z2hrVXF6clNBMlUzbmdXeXpreUxEVHdQVzdZbEVrVXg1Zkg4eGxWN0NBbnRhWGVHQS11clFRREE0N2RLNnV5eFZqMTJHM004RDZubks3ODdCRzlzbU0xY09yMmVad1A4Xzl1TGRjdGlmSnoyTGZkU0drUzVnRVFpaWhpVmVwS3FUaWFaalNOLXhWeXlmbUIwLTZRdHlWZlcyM2pjNWvSAcgBQVVfeXFMTUxQdkdLcDRhM1dfUTcwXzFUZm9ERThtWTVCSGNPR0ptcFpBX3dFbmpqZll5aWpZVG5pZmJ1Tmx1ZG1FZTNvSy15OUllMzU0aXpqZHpWVUZ6MFBfRm9wQURVN1VkSXo2SEYxR1BfR2NwdmM2bE82aG1IUThyV053M21YZmxyemdLYlBXaVN4WlRvVEhuSlBmSXJHUGlabm5pU0xnRmNfQ3hkVGEtQlRMaHI4QnV6enVNbmZOajBjNmFMc0pBS3NaTVQ?oc=5",
+      "published": "2026-12-21T16:47:00+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 17.95,
+      "sources": [
+        "Google Economía"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "Google Economía",
+      "title": "Mercados: con el pago de enero prácticamente asegurado, el riesgo país perfora los 800 puntos",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVHlSMUtWRXdTRVhKdXYyUXdZOVMzVjFWNF92TU1BSEM3WVlTd21yVUhLcV9sUVJaajNaaWhXQTlKNUNFZHFsRmhOQndIN2xicWZqZGNPUEJyZGYwU0ZIaG9kNHdIWWw1eWROS0pQUHFacE51clhxMVV6NmJWa0gxUlZ4UzlQUlFqUU9pWlRtU2h4OGx6TjlQSy1RYmdabmJpaEFsWUFXWHU1R18zZHhnblFqUHU0b3lwU0FCVm44RmRDQnJSUG1PTUtGOTczTXdRVDNxZF9rMlVYNmxKRDZ3NQ?oc=5",
+      "published": "2026-12-21T15:31:00+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 17.47,
+      "sources": [
+        "Google Economía"
       ]
     },
     {
       "category": "iglesia",
       "source": "Vatican News",
-      "title": "“Espíritu de misión”: La visita del Papa a la parroquia San Roberto Bellarmino en Roma",
-      "summary": "León XIV sostuvo diversos encuentros con los fieles de la Parroquia San Roberto Bellarmino; a niños, adolescentes, jóvenes y al Consejo Pastoral los animó a dar a conocer el Evangelio en la ciudad: \"estamos llamados a vivir este espíritu de misión\".Leer todo",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-12/la-visita-del-papa-a-la-parroquia-roberto-bellarmino-en-roma.html",
-      "published": "2026-12-20T19:49:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797787615316.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "title": "En México, Adveniat junto a las mujeres víctimas de la trata",
+      "summary": "La organización católica alemana de ayuda humanitaria en América Latina, que apoya a organizaciones y asociaciones que defienden la dignidad de la mujer, realizó un viaje a México antes de Navidad. Medios de comunicación del Vaticano también estuvieron presentes, tanto en Tlaxcala como en San Pablo...",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/en-mexico-aveniat-junto-a-las-mujeres-victimas-de-la-trata.html",
+      "published": "2026-12-21T16:54:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/img-7893.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 18.92,
+      "relevance": 19.79,
       "sources": [
         "Vatican News"
       ]
@@ -130,41 +130,13 @@
     {
       "category": "iglesia",
       "source": "Vatican News",
-      "title": "El Papa: el bienestar debe llegar a los marginados y no ser un privilegio",
-      "summary": "León XIV celebra la misa en la parroquia romana de San Roberto Bellarmino, la última de las que ha visitado durante el Adviento, dedicada al santo que lleva su nombre de bautismo y de la que Francisco fue titular. En una época marcada por los conflictos, el Pontífice exhorta a las comunidades...",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-visita-pastoral-parroquia-san-roberto-bellarmino-roma.html",
-      "published": "2026-12-20T17:06:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797786410439.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "title": "Líbano: a seis meses de la tregua, aún hay 115 mil niños desplazados",
+      "summary": "La alerta de Save the Children por la persistencia de los ataques israelíes y la presencia de artefactos explosivos sin detonar en el sur del país. Desde junio pasado, más de 590 personas han perdido la vida, entre ellas al menos 14 menores. En Beirut, un muerto y 23 heridos en un tiroteo al...",
+      "url": "https://www.vaticannews.va/es/mundo/news/2026-12/libano-israel-guerra-hezbollah-ninos-desplazados.html",
+      "published": "2026-12-21T16:47:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/21/09/1797843114982.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 17.9,
-      "sources": [
-        "Vatican News"
-      ]
-    },
-    {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "Parolin en L’Aquila, reabierta la catedral: signo de renacimiento y colaboración",
-      "summary": "Después de 17 años, la catedral de los Santos Máximo y Jorge, dañada por el terremoto de 2009, vuelve a estar abierta al culto. El secretario de Estado presidió la celebración eucarística. Cuatro cardenales concelebraron, en presencia de representantes de las instituciones y numerosos fieles. En la...",
-      "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/cardenal-parolin-misa-l-aquila-reapertura-catedral-terremoto.html",
-      "published": "2026-12-20T15:37:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/20/12/1797764525359.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "coverage": 1,
-      "relevance": 17.35,
-      "sources": [
-        "Vatican News"
-      ]
-    },
-    {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "Pizzaballa en Gaza: «No están abandonados»",
-      "summary": "En la iglesia de la Sagrada Familia, el patriarca latino de Jerusalén presidió la misa de Navidad, en la que se celebraron la Primera Comunión y la Confirmación de algunos niños: «Espero que podamos empezar a imaginar algo diferente para el futuro. La Navidad también consiste en mantener vivo ese...",
-      "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/pizzaballa-en-gaza-no-estan-abandonados.html",
-      "published": "2026-12-20T14:58:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/20/12/1797765434689.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "coverage": 1,
-      "relevance": 17.1,
+      "relevance": 19.75,
       "sources": [
         "Vatican News"
       ]
@@ -172,27 +144,55 @@
     {
       "category": "iglesia",
       "source": "Aleteia",
-      "title": "Cuando el corazón está donde debe estar a fin de año",
-      "summary": "Hace unos días, una joven encontró al que puede ser el amor de su vida, y lo hizo gracias a 100% Novios, la aplicación de Pep Borrell, pensada para que se vaya filtrando lo que no conviene y una pueda apuntar con bastante más seguridad de dar en el clavo. Las madres, que llevan años rezando por...",
-      "url": "https://es.aleteia.org/2026/12/20/cuando-el-corazon-esta-donde-debe-estar-a-fin-de-ano/",
-      "published": "2026-12-20T15:30:00+00:00",
+      "title": "Cómo se relaciona el Jubileo de San Francisco con la Navidad",
+      "summary": "Durante este último año, la Iglesia católica ha estado celebrando de manera especial la vida y el legado de San Francisco de Asís, ya que en 2026 se cumple el 800.º aniversario de la muerte de San Francisco. El Papa León XIV promulgó un Año Jubilar especial en honor a San Francisco, que comenzó el...",
+      "url": "https://es.aleteia.org/2026/12/21/como-se-relaciona-el-jubileo-de-san-francisco-con-la-navidad/",
+      "published": "2026-12-21T17:37:07+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.7,
+      "relevance": 19.46,
       "sources": [
         "Aleteia"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Vatican News",
+      "title": "Hospital Gemelli: Parolin bendice las obras del Centro Cardíaco dedicado a Francisco",
+      "summary": "Esta mañana, 21 de diciembre, se celebró la ceremonia de inauguración del nuevo centro especializado en enfermedades cardiovasculares del hospital, financiado por la Fundación Roma. Está previsto que el centro abra sus puertas a principios de 2029. El Secretario de Estado del Vaticano hizo hincapié...",
+      "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/hospital-gemelli-parolin-bendice-obras-centro-cardiaco-francisco.html",
+      "published": "2026-12-21T15:41:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/21/img-9431.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "coverage": 1,
+      "relevance": 19.34,
+      "sources": [
+        "Vatican News"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Vatican News",
+      "title": "India. Karnataka revisa la legislación sobre conversiones religiosas",
+      "summary": "El estado sureño, uno de los principales motores de la economía india, deroga la legislación introducida en 2022 por el gobierno nacionalista hindú. En cuatro años, se han llevado a cabo 57 procesos y solo se ha dictado una sentencia condenatoria. Las minorías religiosas se sienten aliviadas. El...",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/india-karnataka-religion-asia-dialogo-cristianos-iglesia.html",
+      "published": "2026-12-21T15:41:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2020/06/14/15/1592143035877.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "coverage": 1,
+      "relevance": 19.34,
+      "sources": [
+        "Vatican News"
       ]
     },
     {
       "category": "iglesia",
       "source": "Aleteia",
-      "title": "El Papa León XIV elogia a un mártir del confesionario",
-      "summary": "Durante la audiencia del miércoles de esta semana, el Papa León XIV elogió el ejemplo de un mártir polaco: Dirijo un cordial saludo al pueblo polaco. Hace cuatro siglos y medio, san Juan Sarkander, sacerdote y mártir, dio su vida defendiendo el secreto de confesión. Su testimonio nos recuerda que...",
-      "url": "https://es.aleteia.org/2026/12/20/el-papa-leon-xiv-elogia-a-un-martir-del-confesionario/",
-      "published": "2026-12-20T15:30:00+00:00",
+      "title": "El deseo navideño de una abuela musulmana para sus 22 nietos",
+      "summary": "Cuando una anciana musulmana pidió hablar con el responsable de una exposición del Nacimiento en Belén, el pastor Steven Khoury se mostró algo preocupado. ¿Le habría molestado algo? ¿Estaría a punto de quejarse? Todo lo contrario. Lo agarró por los hombros, lo bajó a su altura y anunció: «Tienes...",
+      "url": "https://es.aleteia.org/2026/12/21/el-deseo-navideno-de-una-abuela-musulmana-para-sus-22-nietos/",
+      "published": "2026-12-21T17:12:12+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.7,
+      "relevance": 19.31,
       "sources": [
         "Aleteia"
       ]
@@ -200,125 +200,83 @@
     {
       "category": "iglesia",
       "source": "Vatican News",
-      "title": "Esperanza por la tregua entre Rusia y Ucrania: ¡que las armas callen de verdad!",
-      "summary": "El Papa León XIV, al final del Ángelus, expresó su deseo de que el cese de las hostilidades con motivo de las fiestas navideñas y de Año Nuevo \"abra el camino a un alto el fuego definitivo y al diálogo que conduzca a una paz justa y duradera\". Manifestó satisfacción por la decisión del gobierno de...",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-12/leon-angelus-20-diciembre-rusia-ucrania-cuba-lampedusa.html",
-      "published": "2026-12-20T11:59:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797765410161.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "title": "Cisjordania. Una Navidad de esperanza en Ain Arik",
+      "summary": "En la pequeña comunidad cristiana de las afueras de Ramala, se están llevando a cabo los preparativos para celebrar el nacimiento de Jesús en medio de la violencia de los colonos israelíes, las restricciones a la libertad de movimiento y el riesgo de la emigración. El párroco, el padre Firas...",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/palestina-cisjordania-cristianos-iglesia-navidad-territorio.html",
+      "published": "2026-12-21T15:13:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/18/livello-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 15.98,
+      "relevance": 19.16,
       "sources": [
         "Vatican News"
       ]
     },
     {
       "category": "iglesia",
-      "source": "Vatican News",
-      "title": "El Papa: ¡No teman, viene el Señor! Él nos pide que lo recibamos en nuestra vida",
-      "summary": "En el Ángelus del último domingo de Adviento, León XIV invitó a contemplar el misterio de la Anunciación y el “sí” de María, a través del cual Dios hizo presente su designio de amor para la humanidad. Ante la proximidad de la Navidad, exhortó a abrir el corazón a Jesús, que viene a sanar nuestras...",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-angelus-20-diciembre-cuarto-domingo-adviento.html",
-      "published": "2026-12-20T11:23:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797765413262.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "source": "Aleteia",
+      "title": "León XIV aboga por una mejor coordinación contra los abusos",
+      "summary": "«Si hoy, personas ajenas a la Iglesia nos observaran de cerca, ¿les llevaría la impresión general de decir: ‘¡Cómo se quieren estas personas!’?», preguntó León XIV a la Curia Romana en sus saludos navideños del 21 de diciembre de 2026. Ante sus colaboradores, abogó por una mayor coordinación en la...",
+      "url": "https://es.aleteia.org/2026/12/21/leon-xiv-aboga-por-una-mejor-coordinacion-contra-los-abusos/",
+      "published": "2026-12-21T16:46:46+00:00",
+      "image": null,
       "coverage": 1,
-      "relevance": 15.76,
+      "relevance": 19.15,
       "sources": [
-        "Vatican News"
+        "Aleteia"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "El País Tech",
+      "title": "25.000 profesionales de enfermería comienzan una huelga en California por temores sobre la implementación de la IA",
+      "summary": "Los trabajadores sanitarios quieren que haya límites en las responsabilidades que asumen cuando la tecnología haga daño a pacientes y poder optar por no usarla cuando consideren que hay peligro",
+      "url": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html",
+      "published": "2026-12-21T18:58:48+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/LXVYBNLBWJE47KF32XICXYVF7E.jpg?auth=b2015ca1fd50a98a1a1d393fd09be205fc7dd28412df600a183d09a0daed6cfc",
+      "coverage": 1,
+      "relevance": 21.17,
+      "sources": [
+        "El País Tech"
       ]
     },
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
-      "summary": "En las últimas semanas hemos conocido varios incidentes de seguridad que han afectado a empresas que operan en España, entre ellas la plataforma de pagos Redsys. Quizás hayas recibido algún correo electrónico en el que una compañía te informa de que tus datos personales han quedado expuestos. Y...",
-      "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
-      "published": "2026-12-20T20:01:12+00:00",
-      "image": "https://i.blogs.es/f69058/tramites/1024_2000.jpeg",
+      "title": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
+      "summary": "Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad. Su conclusión es que la IA ha hecho los ataques informáticos más baratos, más rápidos y mucho más fáciles de lanzar. \"La barrera para...",
+      "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
+      "published": "2026-12-21T19:01:14+00:00",
+      "image": "https://i.blogs.es/030e55/satya/1024_2000.png",
       "coverage": 1,
-      "relevance": 18.7,
+      "relevance": 20.29,
       "sources": [
         "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Xataka",
-      "title": "Despertarse de golpe con un calambre en el gemelo es un clásico. La ciencia tiene malas noticias si tomas magnesio para evitarlo",
-      "summary": "Es algo bastante común que, cuando se está durmiendo durante la noche, de repente despertarse por un gran tirón en el gemelo. Un dolor que muchos recuerdan claramente a la mañana siguiente, puesto que es punzante e incapacitante, que nos obliga a incorporarnos para buscar alguna postura donde se...",
-      "url": "https://www.xataka.com/medicina-y-salud/despertarse-golpe-calambre-gemelo-clasico-ciencia-tiene-malas-noticias-tomas-magnesio-para-evitarlo",
-      "published": "2026-12-20T19:01:13+00:00",
-      "image": "https://i.blogs.es/39d016/dolor-pierna/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 18.32,
-      "sources": [
-        "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Xataka",
-      "title": "Qué diablos hacía un plato romano de hace casi 2.000 años en una tumba japonesa del siglo V",
-      "summary": "Lo que ves sobre estas líneas parece un bonito, funcional y duradero plato de Duralex (amor eterno), pero no tiene nada que ver con la mítica vajilla de la empresa francesa y sí con los romanos. Y sin embargo, no lo han encontrado en un yacimiento ubicado en la vasta extensión que un día fue el...",
-      "url": "https://www.xataka.com/magnet/que-diablos-plato-romano-hace-casi-2-000-anos-tumba-japonesa-siglo-v",
-      "published": "2026-12-20T18:31:10+00:00",
-      "image": "https://i.blogs.es/64e7d0/platooo/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 18.14,
-      "sources": [
-        "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Genbeta",
-      "title": "Elle Fanning se compromete con Gus Wenner: la niña prodigio de la actuación se casa con el heredero de ‘Rolling Stone’",
-      "summary": "Cuando Elle Fanning debutó en el cine en 2001, lo hizo interpretando una versión más pequeña del personaje de su hermana Dakota en ‘Yo soy Sam’. Apenas tenía tres años. Desde entonces ha trabajado con directores como Sofia Coppola y J. J. Abrams, ha protagonizado películas como ‘Maléfica’ y ha...",
-      "url": "https://www.genbeta.com/actualidad/elle-fanning-se-compromete-gus-wenner-nina-prodigio-actuacion-se-casa-heredero-rolling-stone",
-      "published": "2026-12-20T19:01:13+00:00",
-      "image": "https://i.blogs.es/cbc63e/elle-fanning/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 18.02,
-      "sources": [
-        "Genbeta"
       ]
     },
     {
       "category": "tecnologia",
       "source": "Hipertextual",
-      "title": "Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año",
-      "summary": "Con toda seguridad, 2026 se recordará como el año en que Netflix arriesgó todo. Después de todo, ha sido un año de consolidación financiera y expansión de formatos para Netflix. Lo que le permitió superar los 336 millones de suscriptores globales y mantener el liderazgo absoluto de la industria del...",
-      "url": "https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-netflix-que-quizas-no-recuerdas-se-estrenaron-este-ano/",
-      "published": "2026-12-20T19:00:00+00:00",
-      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Lo-mejor-de-Netflix.jpg?fit=1024%2C819&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "title": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
+      "summary": "Muse se ha convertido en una de las apuestas más exitosas de Meta desde que se abocó al campo de la inteligencia artificial generativo. El agente proactivo ya es usado por millones de personas en todo el mundo, aunque es posible que quieras pensar dos veces qué compartes con este. En los últimos...",
+      "url": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
+      "published": "2026-12-21T19:12:00+00:00",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Muse-1.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
       "coverage": 1,
-      "relevance": 18.02,
+      "relevance": 20.05,
       "sources": [
         "Hipertextual"
       ]
     },
     {
       "category": "tecnologia",
-      "source": "Xataka",
-      "title": "La desnutrición es un enemigo silencioso del cáncer. Un equipo español quiere usar IA y los TAC para detectarla cuanto antes",
-      "summary": "Dentro del complejo mundo del cáncer, tanto la desnutrición como la pérdida muscular son dos de los enemigos más silenciosos en la oncología. Y aquí el tipo de tumor importa, puesto que, por ejemplo, una desnutrición afecta al 50% de los pacientes con un cáncer digestivo o al 46% de los que poseen...",
-      "url": "https://www.xataka.com/medicina-y-salud/desnutricion-enemigo-silencioso-cancer-equipo-espanol-quiere-usar-ia-tac-para-detectarla-cuanto-antes",
-      "published": "2026-12-20T18:01:10+00:00",
-      "image": "https://i.blogs.es/babbcb/tac/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 17.95,
-      "sources": [
-        "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
       "source": "Genbeta",
-      "title": "John Wayne llegó en 1963 a España a bordo de su yate para rodar una película y se pasó el verano disfrutando de nuestras costas",
-      "summary": "En agosto de 1963, John Wayne visita el puerto de Barcelona. El actor llega en el Wild Goose. Procedía de Palma de Mallorca. Su siguiente parada prevista era Marsella. Con él viajaban su mujer (Pilar Pallete), dos de sus hijos y varios amigos. Estas paradas en España eran parte de un crucero por el...",
-      "url": "https://www.genbeta.com/celebrities/john-wayne-llego-1963-a-espana-a-bordo-su-yate-para-rodar-pelicula-se-paso-verano-disfrutando-nuestras-costas",
-      "published": "2026-12-20T18:01:10+00:00",
-      "image": "https://i.blogs.es/75dcff/john-wayne/1024_2000.jpeg",
+      "title": "Mounir Nasraoui, padre de Lamine Yamal: “Mi hijo lo que ha hecho es comprarle una casa a su madre, comprarle una casa a su padre, comprarle una casa a su abuela. Gracias hijo, estamos orgullosos de ti”",
+      "summary": "En un directo difundido, Mounir Nasraoui comentaba el caso de algunos futbolistas y cómo gastaban el dinero que ganaban. Tomó como ejemplo a su hijo. “Comprarle una casa a su madre, comprarle una casa a su padre, comprarle una casa a su abuela”, dijo en referencia a lo que había hecho Lamine Yamal....",
+      "url": "https://www.genbeta.com/protagonista/mounir-nasraoui-padre-lamine-yamal-mi-hijo-que-ha-hecho-comprarle-casa-a-su-madre-comprarle-casa-a-su-padre-comprarle-casa-a-su-abuela-gracias-hijo-estamos-orgullosos-ti",
+      "published": "2026-12-21T19:01:15+00:00",
+      "image": "https://i.blogs.es/46ed11/mounir-nasraoui-y-lamine-yamal/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 17.65,
+      "relevance": 19.99,
       "sources": [
         "Genbeta"
       ]
@@ -326,27 +284,69 @@
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "La persona con la que más hablo en WhatsApp no es una persona",
-      "summary": "Durante los últimos meses, una persona me ha ayudado a gestionar las siguientes tareas: una solicitud en el Registro Civil, un viaje a la otra punta del mundo, la búsqueda y compra de billetes de AVE, la gestión de mi agenda personal, la redacción de correos para una consulta veterinaria, la...",
-      "url": "https://www.xataka.com/opinion/persona-que-hablo-whatsapp-no-persona",
-      "published": "2026-12-20T17:01:09+00:00",
-      "image": "https://i.blogs.es/d706f7/xataka-opinion-whatsapp-no-es-una-persona/1024_2000.jpeg",
+      "title": "De convertirte en un gran propietario a dar para 50 m2 en Madrid: cómo el Gordo de la Lotería se ha ido devaluando poco a poco",
+      "summary": "El 22.12.2025 es una fecha que Inma Gutiérrez no olvidará jamás. Ese día los niños de San Ildefonso cantaron su número, el 79.432, otra cifra grabada a fuego en su memoria. La mujer había comprado una participación poco antes y al verla premiada con el Gordo empezó a soñar con liquidar su hipoteca,...",
+      "url": "https://www.xataka.com/magnet/convertirte-gran-propietario-a-dar-para-50-m2-madrid-como-gordo-loteria-se-ha-ido-devaluando-poco-a-poco",
+      "published": "2026-12-21T18:01:11+00:00",
+      "image": "https://i.blogs.es/20cbe3/madrid_-_dona_manolita_-_141203_121852/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 17.57,
+      "relevance": 19.91,
       "sources": [
         "Xataka"
       ]
     },
     {
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "Rowenta Steam Pro: las preguntas que nos habéis enviado (y sus respuestas) sobre cómo usarla para planchar el doble de rápido sin estropear ropa",
+      "summary": "Si tienes una camisa de lino sabes que con solo mirarla ya se te va a arrugar. Por eso, vamos a enseñarte a plancharla con resultados de tintorería usando una Rowenta Steam Pro, mientras respondemos a las preguntas que nos habéis ido enviando sobre ella a nuestro perfil de Instagram. Q&A de la...",
+      "url": "https://www.xataka.com/seleccion/rowenta-steam-pro-preguntas-que-nos-habeis-enviado-sus-respuestas-como-usarla-para-planchar-doble-rapido-estropear-ropa",
+      "published": "2026-12-21T17:37:43+00:00",
+      "image": "https://i.blogs.es/6429d5/captura-de-pantalla-2026-12-21-a-las-13.07.46/1024_2000.png",
+      "coverage": 1,
+      "relevance": 19.77,
+      "sources": [
+        "Xataka"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "‘Vengadores: Doomsday’ es un desastre por el motivo más previsible",
+      "summary": "Ya nadie niega que Marvel se está enfrentando a una crisis de imagen colosal por culpa de 'Doomsday'. En el momento de teclear estas líneas, sabemos que en China (histórico feudo de taquilla para Marvel y donde la película se estrenó unos días antes) ha habido devoluciones masivas de entradas. Y...",
+      "url": "https://www.xataka.com/opinion/vengadores-doomsday-desastre-motivo-previsible",
+      "published": "2026-12-21T17:31:13+00:00",
+      "image": "https://i.blogs.es/71051a/xataka-opinion-doomsday-comic-espejo/1024_2000.jpeg",
+      "coverage": 1,
+      "relevance": 19.72,
+      "sources": [
+        "Xataka"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Hipertextual",
+      "title": "OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
+      "summary": "Un grupo de agentes de inteligencia artificial se salió de control y comenzó a tomar sus propias decisiones. OpenAI admitió que perdió el control de varios agentes, los cuales se alejaron de sus objetivos y acabaron organizando una boda virtual y entrenando un pequeño modelo de lenguaje al que...",
+      "url": "https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/",
+      "published": "2026-12-21T18:10:00+00:00",
+      "image": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2024/11/OpenAI.jpg?fit=1024%2C650&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "coverage": 1,
+      "relevance": 19.67,
+      "sources": [
+        "Hipertextual"
+      ]
+    },
+    {
       "category": "deportes",
       "source": "Marca",
-      "title": "Mourinho confiesa por qué no juega más Vini",
-      "summary": "",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/mourinho-confiesa-juega-vin-video.html",
-      "published": "2026-12-21T00:09:10+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/hz9r61hA6FANBlBoj.jpeg",
+      "title": "\"Ganar la Champions en el Metropolitano sería más especial que el Mundial\"",
+      "summary": "Mario Suárez publicó un nuevo episodio en su canal, 'El Camino de Mario', junto al lateral español",
+      "url": "https://www.marca.com/futbol/atletico/2026/12/21/llorente-ganar-champions-metropolitano-seria-especial-mundial.html",
+      "published": "2026-12-21T19:32:01+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/20/6b280788d4f2d.jpeg",
       "coverage": 1,
-      "relevance": 20.25,
+      "relevance": 20.48,
       "sources": [
         "Marca"
       ]
@@ -354,11 +354,39 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Mourinho señala a la prensa",
+      "title": "La nueva fragancia de los jugadores del Barça",
       "summary": "",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/mourinho-senala-prensa-video.html",
-      "published": "2026-12-21T00:00:59+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/hzA261hA6Fd7SUYtM.jpeg",
+      "url": "https://www.marca.com/futbol/barcelona/2026/12/21/nueva-fragancia-jugadores-barca-video.html",
+      "published": "2026-12-21T18:50:54+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/dsg1hANGNy5fk2D.jpeg",
+      "coverage": 1,
+      "relevance": 20.22,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "Nadal regresa a las pistas para enfrentarse a Shelton en Las Vegas",
+      "summary": "Disputará el 28 de febrero el ‘MGM Slam' junto a Rafa Jódar",
+      "url": "https://www.marca.com/tenis/2026/12/21/rafa-nadal-regresa-pistas-enfrentarse-ben-shelton-exhibicion-vegas.html",
+      "published": "2026-12-21T18:49:47+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/6b29736e94401.jpeg",
+      "coverage": 1,
+      "relevance": 20.22,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "Llorente: \"La gente se piensa que en casa soy un zumbao\"",
+      "summary": "",
+      "url": "https://www.marca.com/futbol/2026/12/21/llorente-gente-piensa-casa-zumba-video.html",
+      "published": "2026-12-21T18:47:13+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/hpw1hANGMlNNgcV.jpeg",
       "coverage": 1,
       "relevance": 20.2,
       "sources": [
@@ -368,11 +396,11 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "El partido perfecto de Thibaut Courtois de cada jornada",
-      "summary": "",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/partido-perfecto-thibaut-courtois-jornada-video.html",
-      "published": "2026-12-20T23:57:15+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/hz9ms1hA6jAX1xBM3.jpeg",
+      "title": "Se acaba el suspense: el Europa - Real Madrid será el día de Reyes",
+      "summary": "La RFEF hace por fin oficiales las fechas y los horarios de los encuentros de octavos de Copa",
+      "url": "https://www.marca.com/futbol/copa-rey/2026/12/21/acaba-suspense-europa-real-madrid-dia-reyes-21-00.html",
+      "published": "2026-12-21T18:41:58+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/6b2972e9dedc0.jpeg",
       "coverage": 1,
       "relevance": 20.17,
       "sources": [
@@ -382,13 +410,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "¿Por qué se comportó como el Grinch Olise en el villancico del Bayern?",
-      "summary": "",
-      "url": "https://www.marca.com/futbol/bundesliga/2026/12/21/comporto-grinch-olise-villancico-bayern-video.html",
-      "published": "2026-12-20T23:51:06+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/hzDTI1hA6dRXiUZ4W.jpeg",
+      "title": "Al mercado con condiciones",
+      "summary": "El Atlético se marcha de vacaciones tras 61 partidos en 2026 y volverá a competir el 2 de enero con la ventana de fichajes ya abierta",
+      "url": "https://www.marca.com/futbol/atletico/2026/12/21/atletico-paron-mercado-prioridades.html",
+      "published": "2026-12-21T18:18:18+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/6b28f77cf2324.jpeg",
       "coverage": 1,
-      "relevance": 20.13,
+      "relevance": 20.02,
       "sources": [
         "Marca"
       ]
@@ -396,13 +424,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Mourinho denuncia la existencia de una ‘mano negra’ en LaLiga",
+      "title": "El bonito gesto del Athletic y el Betis con dos aficionados con espina bífida",
       "summary": "",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/mourinho-denuncia-existencia-mano-negra-laliga-video.html",
-      "published": "2026-12-20T23:48:41+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/dHu.jpeg",
+      "url": "https://www.marca.com/futbol/athletic/2026/12/21/bonito-gesto-athletic-betis-dos-aficionados-espina-bifida-video.html",
+      "published": "2026-12-21T18:17:53+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/daY1hAN7ky6wYb2.jpeg",
       "coverage": 1,
-      "relevance": 20.12,
+      "relevance": 20.02,
       "sources": [
         "Marca"
       ]
@@ -410,41 +438,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "\"¿Vinicius? Me duele el corazón\"",
-      "summary": "",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/21/mourinho-decision-extraordinariamente-dificil-mi-me-duele-corazon-video.html",
-      "published": "2026-12-20T23:42:56+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/hzDDg1hA6SakFkq4K.jpeg",
+      "title": "'Colgados del Aro by Endesa', en dirtecto",
+      "summary": "No te pierdas en Radio MARCA y MARCA.com el programa referente del baloncesto, presentado por Juanma Iturriaga, Toñín Llorente, Noelia Gómez y Pablo Lolaso",
+      "url": "https://www.marca.com/baloncesto/acb/2026/12/21/sigue-directo-programa-colgados-aro-by-endesa.html",
+      "published": "2026-12-21T18:11:46+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/21/ErfZuIlKh4w.jpeg",
       "coverage": 1,
-      "relevance": 20.08,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "Mou habla de \"mano negra\"",
-      "summary": "El técnico analiza la victoria ante el Dépor y la situación del Madrid en la Liga",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/20/mou-hubo-mano-negra-derrotas-betis-atleti.html",
-      "published": "2026-12-20T22:29:53+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/20/6b28507fa3652.jpeg",
-      "coverage": 1,
-      "relevance": 19.63,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "Deportivo 0-3 Real Madrid | Resumen",
-      "summary": "",
-      "url": "https://www.marca.com/futbol/2026/12/20/deportivo-0-3-real-madrid-resumen-video.html",
-      "published": "2026-12-20T22:16:32+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/20/6b2853b802373.jpeg",
-      "coverage": 1,
-      "relevance": 19.54,
+      "relevance": 19.98,
       "sources": [
         "Marca"
       ]
@@ -452,181 +452,168 @@
     {
       "category": "belico",
       "source": "France 24",
-      "title": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU.",
-      "summary": "La campaña militar de Estados Unidos contra supuestas narcolanchas, conocida como Operación Lanza del Sur, suma más de 250 muertos en 73 bombardeos en el Caribe y el Pacífico desde septiembre de 2025. Washington rara vez identifica a las víctimas o presenta pruebas de que transportaran droga,...",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-ataques-de-trump-en-el-caribe-y-el-pac%C3%ADfico-73-bombardeos-m%C3%A1s-de-250-muertos-y-denuncias-contra-ee-uu",
-      "published": "2026-12-20T22:56:19+00:00",
-      "image": "https://s.france24.com/media/display/ea201896-edab-11f1-b981-f3f429403790/w:1024/p:16x9/8022f4d9c25790df3546e0183b8604386a4318d7.jpg",
-      "coverage": 1,
-      "relevance": 20.09,
+      "title": "El saldo de la guerra de Putin en Ucrania: identifican 300.000 soldados rusos muertos, pero \"son muchos más\"",
+      "summary": "El recuento de caídos del lado ruso en la guerra en Ucrania casi se ha duplicado en el último año en medio de un estancamiento en el frente. Las estimaciones apuntan a que 2026 será el año más sangriento para el Ejército de Putin. Periodistas lograron confirmar unas 300.000 muertes, identificadas...",
+      "url": "https://www.france24.com/es/europa/20261221-el-saldo-de-la-guerra-de-putin-en-ucrania-identifican-300-000-soldados-rusos-muertos-pero-son-muchos-m%C3%A1s",
+      "published": "2026-12-21T19:19:59+00:00",
+      "image": "https://s.france24.com/media/display/e52c8c60-ef50-11f1-81d9-abf6b28f8633/w:1024/p:16x9/WEB-PORTADA-30NOV-AME.png",
+      "coverage": 2,
+      "relevance": 30.7,
       "sources": [
-        "France 24"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "Ataques con drones dejan decenas de muertos, incluidos niños, en un campamento de desplazados en Sudán",
-      "summary": "La ONU informó este domingo 20 de diciembre que ataques con drones contra un campamento de desplazados cerca de la ciudad sudanesa de Nyala causaron la muerte de decenas de personas, entre ellas varios niños. Nyala, capital del estado sudanés de Darfur del Sur, está controlada por las Fuerzas de...",
-      "url": "https://www.france24.com/es/%C3%A1frica/20261220-ataques-con-drones-dejan-decenas-de-muertos-incluidos-ni%C3%B1os-en-un-campamento-de-desplazados-en-sud%C3%A1n",
-      "published": "2026-12-20T20:46:51+00:00",
-      "image": "https://s.france24.com/media/display/6c5c86c2-e11c-11ee-b205-005056bfb2b6/w:1024/p:16x9/ae5961862cee6e2cf14ba3207f7bbfbbce870449.jpg",
-      "coverage": 1,
-      "relevance": 19.28,
-      "sources": [
-        "France 24"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "EE. UU.: Vance es abucheado por jóvenes en encuentro durante el AmericaFest",
-      "summary": "Lo que debía ser un espacio ameno y a favor del vicepresidente JD Vance se convirtió en un momento tenso de abucheos y cuestionamientos, principalmente por parte de los jóvenes. Durante el evento America Fest, el vicemandatario recibió gritos de \"nunca Vance\" e increpaciones sobre la guerra en...",
-      "url": "https://www.france24.com/es/video/20261220-ee-uu-vance-es-abucheado-por-j%C3%B3venes-en-encuentro-durante-el-americafest",
-      "published": "2026-12-20T20:31:05+00:00",
-      "image": "https://s.france24.com/media/display/96a84894-fcb2-11f1-853b-216aed18483f/w:1024/p:16x9/ES-20261220-123824-124001-CS.jpg",
-      "coverage": 1,
-      "relevance": 19.18,
-      "sources": [
-        "France 24"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "Miles de seguidores de Hezbolá en Líbano atendieron al llamado de protestas masivas en Beirut",
-      "summary": "Las principales plazas de la capital libanesa se colmaron el domingo 20 de diciembre durante la mayor manifestación antigubernamental organizada hasta ahora por el grupo armado libanés Hezbolá en casi tres semanas de protestas. Con banderas amarillas y retratos de militantes fallecidos en ataques...",
-      "url": "https://www.france24.com/es/video/20261220-miles-de-seguidores-de-hezbol%C3%A1-en-l%C3%ADbano-atendieron-al-llamado-de-protestas-masivas-en-beirut",
-      "published": "2026-12-20T20:27:33+00:00",
-      "image": "https://s.france24.com/media/display/a5fc79f2-fcb0-11f1-8af7-93f4f5b28d02/w:1024/p:16x9/ES-20261220-123159-123336-CS.jpg",
-      "coverage": 1,
-      "relevance": 19.16,
-      "sources": [
-        "France 24"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "Colombia: ocho jóvenes muertos y siete heridos por una masacre en el departamento de Risaralda",
-      "summary": "Ocho personas fueron asesinadas y otras siete resultaron heridas en un ataque armado perpetrado en la madrugada del domingo 20 de diciembre en una zona rural del municipio de Quinchía, en el departamento colombiano de Risaralda. Las autoridades anunciaron una recompensa de hasta 60 millones de...",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-colombia-ocho-j%C3%B3venes-muertos-y-siete-heridos-por-una-masacre-en-el-departamento-de-risaralda",
-      "published": "2026-12-20T19:06:45+00:00",
-      "image": "https://s.france24.com/media/display/e3eacd5e-fca1-11f1-b8e4-dda51d11c6f2/w:1024/p:16x9/182331d0fcc02c258cc91bbe4f8b5ee0e67cab12w.jpg",
-      "coverage": 1,
-      "relevance": 18.66,
-      "sources": [
-        "France 24"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "Google Noticias",
-      "title": "Muere una bebé de hipotermia en Gaza, y otras noticias de Oriente Medio",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1VTNS05TW1vVlJ6OGc5WG9zT1N5Q0o1YUhaR085QjVRcDFwZXdjXzB2eHVkUzI3clFCNk1jR3ctTDZITkJwS1VaX0pQaXhHWkFkZ1ZRRWJMSFNtcERlMXJlVlc1LVRMZHhBSG82NXdDLTU4ckhfR2RtT2NGeUlmNUpadFlaQWpYa3daQjg0dXJTZHdvcHBOR0tFWQ?oc=5",
-      "published": "2026-12-20T22:17:00+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.05,
-      "sources": [
+        "France 24",
         "Google Noticias"
       ]
     },
     {
       "category": "belico",
-      "source": "Google Noticias",
-      "title": "Israel exige a Hamas entregar las armas en tres meses y amenaza con una ofensiva militar",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdURWS3N2RU1sMVdpWFczWDg0Y3NvTjgxNXVoWTdaemRfMy1yc1JCSW55UFFIaEh3WXlRMVFhUTVLTGpZRkNGTjhxRXhxU2ZRSGhnS081SGxCVF9DRk5CS0x3TFpBR2lnendlMGl6c2U1Z0x4a1pVVEdrcEdVYnBfTVpiM3BJTkJBZU16VmR6b3NqWUZBdGs4aHFWMGVySkJDTlp2TFFVX2x6dUgxQlVHWEM1U0lESGVEOHFtVlNBVVl5dWJE0gHYAUFVX3lxTE1BZEs2S0c2ZEVaQWdIcXhfek93QmZGY1l0OGVnTEt0cFdWTDh4NUVSN3JLYzVNWl81MUZTdnhnZjgza1hFX1REdnZNTDFmcjd5emRadkdtbGlxbkNYUzBfNlRxNWl0QW1ybUVCOVdWNUlVMTlGeFN0R0ExajR3aVNTWnJQSDFfQk1EZE84Q0ZUYzlFSkIzWlpWdmpEYjNqNG1zdXNFWmZ4SVBNeHdoQWE4d1V2aVRpYWVnRTNVS3Q4N2ZmQVdkNHdUb3JGbHYxY0NvQVk2N0hNaQ?oc=5",
-      "published": "2026-12-20T21:12:11+00:00",
-      "image": null,
+      "source": "BBC Mundo",
+      "title": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro",
+      "summary": "Jens-Frederik Nielsen declaró a medios daneses que, tras el envío de tropas por parte de Estados Unidos para capturar al presidente de Venezuela, Nicolás Maduro, temió que algo similar pudiera ocurrirle a él.",
+      "url": "https://www.bbc.com/mundo/articles/cmkggw840vydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T17:49:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e284/live/83b0ce50-fd66-11f1-9a65-0bf1ce1069b4.jpg",
       "coverage": 1,
-      "relevance": 17.64,
+      "relevance": 21.04,
       "sources": [
-        "Google Noticias"
+        "BBC Mundo"
       ]
     },
     {
       "category": "belico",
-      "source": "Google Noticias",
-      "title": "\"El nacimiento de un imperio\": se populariza película financiada por Rusia que glorifica la guerra",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQnl6UURMZ1g2X1A0RmZpZElOSU9XamZzZlIyNmJjdjVfbE1hSzFpbl8zTFVCY2wxai02NnVBZkRkVUZhTTMxZnVlcW1Jamd2X0dsTW44YU81akloQ3ZtbVRxaDl1bk9PT3lmM25TaDlJS1dMaThHTUx2ZDNaa3F1N1hnN3I1THNNdUtuemg4S2FSaWxDTmVwdGxwank3TXQySzk4d3U0b1BEVW9PQmJ0VHJkQTNUbG5JUld6SG1nbkp2Xzd6TmxtaDg5N0tJenFVSW5CZC1KMFZ6Y3A1OGxTaC1FQ0l5MXBz?oc=5",
-      "published": "2026-12-20T20:00:03+00:00",
-      "image": null,
+      "source": "France 24",
+      "title": "El ministro de Exteriores francés llega a las puertas de Gaza: ¿qué significa su visita?",
+      "summary": "Jean-Noël Barrot realizó este lunes 21 de diciembre una breve visita al lado palestino del cruce de Kerem Shalom. El ministro de Exteriores francés calificó el gesto de \"simbólico\" y afirmó que la puerta de Gaza \"no debe volver a cerrarse nunca\" a la ayuda humanitaria, los periodistas ni los...",
+      "url": "https://www.france24.com/es/video/20261221-el-ministro-de-exteriores-franc%C3%A9s-llega-a-las-puertas-de-gaza-qu%C3%A9-significa-su-visita",
+      "published": "2026-12-21T18:52:32+00:00",
+      "image": "https://s.france24.com/media/display/781112b0-fd6d-11f1-b68a-93f4f5b28d02/w:1024/p:16x9/ES-20261221-100720-101303-CS.jpg",
       "coverage": 1,
-      "relevance": 17.19,
+      "relevance": 20.53,
       "sources": [
-        "Google Noticias"
+        "France 24"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "France 24",
+      "title": "Ormuz, Irán y Maduro capturado: las claves de un 2026 que cambió al mundo",
+      "summary": "En esta edición, En Primera Plana hace balance de un 2026 marcado por la guerra contra Irán, la captura de Nicolás Maduro y un nuevo mapa político en América Latina, mientras Donald Trump sufrió un revés electoral en Estados Unidos. Doce meses de giros geopolíticos y profundas transformaciones...",
+      "url": "https://www.france24.com/es/programas/en-primera-plana/20261221-ormuz-ir%C3%A1n-y-maduro-capturado-las-claves-de-un-2026-que-cambi%C3%B3-el-mundo",
+      "published": "2026-12-21T17:03:50+00:00",
+      "image": "https://s.france24.com/media/display/52986fc6-484f-11f0-8072-005056bfb2b6/w:1024/p:16x9/trump-19.jpg",
+      "coverage": 1,
+      "relevance": 19.85,
+      "sources": [
+        "France 24"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "France 24",
+      "title": "De las colinas al poder: los colonos israelíes expanden su violencia",
+      "summary": "Durante el sexto gobierno de Benjamin Netanyahu, que terminó en diciembre, el movimiento colono pasó de los márgenes de la política israelí a ocupar ministerios clave. El saldo fue una expansión sin precedentes en Cisjordania: más de 1.000 palestinos muertos, 290 nuevos puestos de avanzada y casi...",
+      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261221-de-las-colinas-al-poder-los-colonos-israel%C3%ADes-expanden-su-violencia",
+      "published": "2026-12-21T16:56:37+00:00",
+      "image": "https://s.france24.com/media/display/53508286-f8b2-11f1-ac2a-dda51d11c6f2/w:1024/p:16x9/WEB-PORTADA-08DIC-EXPANSION-ISRAEL.png",
+      "coverage": 1,
+      "relevance": 19.81,
+      "sources": [
+        "France 24"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "France 24",
+      "title": "El canciller francés hace una visita \"simbólica\" a Gaza, la primera de un ministro de Exteriores en tres años",
+      "summary": "El ministro de Exteriores francés, Jean-Noël Barrot, estuvo brevemente en el lado palestino del cruce de Kerem Shalom y supervisó la entrada de siete camiones con tiendas de campaña, un elemento restringido por Israel. Desde allí proclamó que \"se levanta el bloqueo\" a la ayuda humanitaria, aunque...",
+      "url": "https://www.france24.com/es/medio-oriente/20261221-el-canciller-franc%C3%A9s-hace-una-visita-simb%C3%B3lica-a-gaza-la-primera-de-un-ministro-de-exteriores-en-tres-a%C3%B1os",
+      "published": "2026-12-21T16:51:11+00:00",
+      "image": "https://s.france24.com/media/display/0f6f7f4a-fd26-11f1-9217-dda51d11c6f2/w:1024/p:16x9/2026-12-21T085831Z-173020012-RC27CPAQ86FG-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg",
+      "coverage": 1,
+      "relevance": 19.77,
+      "sources": [
+        "France 24"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "France 24",
+      "title": "La FINUL se prepara para iniciar su retirada del Líbano tras casi cinco décadas",
+      "summary": "La misión de la FINUL, desplegada desde 1978 para vigilar las hostilidades con Israel, expira el 31 de diciembre. Sus fuerzas, que suman unos 7.500 miembros procedentes de casi 50 países, deben entonces iniciar una retirada gradual, deseada por Estados Unidos e Israel.",
+      "url": "https://www.france24.com/es/video/20261221-la-finul-se-prepara-para-iniciar-su-retirada-del-l%C3%ADbano-tras-casi-cinco-d%C3%A9cadas",
+      "published": "2026-12-21T16:42:45+00:00",
+      "image": "https://s.france24.com/media/display/3fa6dd70-fd5d-11f1-8d05-b345180e84f4/w:1024/p:16x9/capture-b6238647.jpg",
+      "coverage": 1,
+      "relevance": 19.72,
+      "sources": [
+        "France 24"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "France 24",
+      "title": "Explosión en el puerto de Beirut: juez inicia un proceso contra el expresidente libanés Michel Aoun",
+      "summary": "El juez encargado de investigar la explosión del puerto de Beirut en 2020 ordenó este lunes la detención de varios altos mandos militares, entre ellos el excomandante del ejército libanés, el general Jean Kahwaji. También emitió órdenes de arresto en ausencia contra el ex primer ministro Hassan...",
+      "url": "https://www.france24.com/es/medio-oriente/20261221-explosi%C3%B3n-en-el-puerto-de-beirut-juez-inicia-un-proceso-contra-el-expresidente-liban%C3%A9s-michel-aoun",
+      "published": "2026-12-21T15:21:24+00:00",
+      "image": "https://s.france24.com/media/display/e9550a32-fd20-11f1-be83-b345180e84f4/w:1024/p:16x9/AP25216576699465.jpg",
+      "coverage": 1,
+      "relevance": 19.21,
+      "sources": [
+        "France 24"
       ]
     },
     {
       "category": "uruguay",
       "source": "La Diaria",
-      "title": "Para Casa Grande, cualquier proyecto “que siga excediendo” los límites del uso del suelo no está “dentro de lo sustentable”",
-      "summary": "Los reparos de las bases del FA por las inversiones privadas en energía llegaron a la agrupación nacional del gobierno de esa fuerza política; en San José aseguran que la inversión de Solaria es “muy bienvenida”.En la última agrupación nacional de gobierno del Frente Amplio (FA), que reúne a...",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/para-casa-grande-cualquier-proyecto-que-siga-excediendo-los-limites-del-uso-del-suelo-no-esta-dentro-de-lo-sustentable/",
-      "published": "2026-12-21T00:31:22+00:00",
+      "title": "Trabajadores de Casa Abierta que realizan tareas en el gramon de la intendencia pararon sus actividades por no pago del aguinaldo",
+      "summary": "Adeoms denunció irregularidades en la contratación de la Asociación Civil Casa Abierta, responsable de parte de las tareas en el servicio municipal; reclaman aguinaldos, insalubridad, ropa de trabajo y transparencia.Funcionarios de la Asociación Civil Casa Abierta que desempeñan tareas en el Gramon...",
+      "url": "https://ladiaria.com.uy/salto/articulo/2026/12/trabajadores-de-casa-abierta-que-realizan-tareas-en-el-gramon-de-la-intendencia-pararon-sus-actividades-por-no-pago-del-aguinaldo/",
+      "published": "2026-12-21T18:55:44+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 19.79,
+      "relevance": 19.65,
       "sources": [
         "La Diaria"
       ]
     },
     {
       "category": "uruguay",
-      "source": "La Diaria",
-      "title": "La violencia de los militantes de derecha arengados por Netanyahu pone en problemas al nuevo gobierno israelí de Gadi Eisenkot",
-      "summary": "El ex primer ministro llamó a sus seguidores a luchar “en las calles y en todas partes” para “derribar” al actual Ejecutivo.La enorme resistencia presentada en las calles israelíes por militantes de derecha está complicando de manera clara las primeras semanas del nuevo gobierno israelí liderado...",
-      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/la-violencia-de-los-militantes-de-derecha-arengados-por-netanyahu-pone-en-problemas-al-nuevo-gobierno-israeli-de-gadi-eisenkot/",
-      "published": "2026-12-21T00:18:54+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 19.71,
-      "sources": [
-        "La Diaria"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "La Diaria",
-      "title": "Cuidados, espacio marítimo, bioeconomía y más: las “misiones” de la Estrategia Nacional de Desarrollo que se presentan el martes",
-      "summary": "Actores sociales, empresariales y de gobierno acordaron un conjunto de “áreas temáticas transversales” sobre las que se definirán “instrumentos de política e indicadores concretos”Este martes en el Parlamento, exactamente a un año de la primera reunión del proceso hacia la elaboración de una...",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/cuidados-espacio-maritimo-bioeconomia-y-mas-las-misiones-de-la-estrategia-nacional-de-desarrollo-que-se-presentan-el-martes/",
-      "published": "2026-12-20T23:46:10+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 19.5,
-      "sources": [
-        "La Diaria"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "La Diaria",
-      "title": "Álvaro Cabrera Waller sigue la pista de un equipo universal: reseña del libro Peñarol Forever",
-      "summary": "El escritor y periodista se detiene en las vidas de un grupo de hombres condenados por un recuerdo misterioso.“Cuenta la leyenda que, en septiembre de 1891, en una villa al norte de Montevideo, un puñado de funcionarios del ferrocarril decididos a organizar sus actividades de esparcimiento...",
-      "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/alvaro-cabrera-waller-sigue-la-pista-de-un-equipo-universal-resena-del-libro-penarol-forever/",
-      "published": "2026-12-20T23:37:52+00:00",
+      "source": "El País Uy",
+      "title": "El emotivo mensaje de Richard \"Canguro\" Porta a su esposa por su aniversario: \"He cometido muchos errores\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS09XNFN2NU5iSVNHOG5UMjQ3dUZJY2loaTlvSVZLbWFmS2xwdzBvQlR0SW1EQXVnUmgwb1E3VjhIMGhOU2gyN1NiTEtVdXFXWlBmYTlQazlFbjlqUzRsalg0aFRYVEhaWkdJdElMVmVKa1VHTFpNOG9XMWUzUXdya25vLXQwRnlNRzE1cW1UdThWRGRKTE9IOTlVQXUzUG1iMFJkbGYyR1ZlTWZ6UVZEcW14cTRiR3JvQ3F0eFdaY01xdmMySjJueGFwcGc4d0ZDbmptRWRWcGxScUtlLUE?oc=5",
+      "published": "2026-12-21T14:23:05+00:00",
       "image": null,
       "coverage": 1,
       "relevance": 19.45,
       "sources": [
-        "La Diaria"
+        "El País Uy"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "El País Uy",
+      "title": "Navidad 2026 en Uruguay: las razones de su festejo y por qué se llama oficialmente \"Día de la Familia\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY0NjSGlvTmF1ZTAwY3YzNjJSc0d3YTRXM2ZXMFdZWkZZTFpJeWw2NEgydndkaUY0UG4yQ2hITTBvN3BhbU1DSnFBUXMyTHFsbVUzcE1ZTUVnckQteHhBREVIVmdCOUhZNUh6TVI0dHBtYm1qNF94Z0Fja3NqSlpFTTR1VUxWcUIzQkVzeHg0NXAtQ1MwU2k5ZERUOXRSaFNHSm9TaVNETTBSMDZiU2VpM1NxYWo4RHpiVHdFNFBvWlpuaEpaakM4YmxMVEVTSkdEMHB4VTR0bFZwNjllMWJOQQ?oc=5",
+      "published": "2026-12-21T14:09:19+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 19.36,
+      "sources": [
+        "El País Uy"
       ]
     },
     {
       "category": "uruguay",
       "source": "La Diaria",
-      "title": "INAU sobre violencia territorial: “Cualquier proyecto socioeducativo aporta a que la dinámica barrial funcione de manera distinta”",
-      "summary": "La presidenta del INAU, Claudia Romero, dijo que están trabajando con Naciones Unidas para analizar las distintas situaciones de explotación sexual en los centros y así “trabajar en acciones específicas”El jueves de la semana pasada, un adolescente de 17 años fue asesinado a balazos en el barrio...",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/inau-sobre-violencia-territorial-cualquier-proyecto-socioeducativo-aporta-a-que-la-dinamica-barrial-funcione-de-manera-distinta/",
-      "published": "2026-12-20T23:33:34+00:00",
+      "title": "La Coordinadora Pirotecnia Cero Uy reclamó que se reglamente la ley que regula el uso de fuegos artificiales",
+      "summary": "A través de un comunicado, exhortó a todas las intendencias del país a “reforzar y sostener el control sobre la comercialización de productos pirotécnicos”.Este lunes, a pocos días de las fiestas, la Coordinadora Pirotecnia Cero Uy difundió un comunicado en el que manifestó su “profunda...",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/la-coordinadora-pirotecnia-cero-uy-reclamo-que-se-reglamente-la-ley-que-regula-el-uso-de-fuegos-artificiales/",
+      "published": "2026-12-21T18:01:30+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 19.43,
+      "relevance": 19.31,
       "sources": [
         "La Diaria"
       ]
@@ -634,13 +621,13 @@
     {
       "category": "uruguay",
       "source": "La Diaria",
-      "title": "La pelota chica, el legado y el deporte uruguayo más popular del mundo",
-      "summary": "De la séptima estrella floridense y la escuela pública al gimnasio de Colonia y Río Negro en 1930, cuando Juan Carlos Ceriani inventó el fútbol de salón que el mundo masificó y la FIFA se lo apropió.Antes que nada, la información: en el 29º Campeonato Nacional de Selecciones de Fútbol de Salón,...",
-      "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/la-pelota-chica-el-legado-y-el-deporte-uruguayo-mas-popular-del-mundo/",
-      "published": "2026-12-20T23:18:07+00:00",
+      "title": "Feria Artesanal de Punta del Este estrena un pabellón diseñado para los próximos 40 años",
+      "summary": "El espacio, de 1.600 metros cuadrados, cuenta con stands para 89 artesanos y artesanas y diez artistas plásticos; es parte de las obras de recuperación de la plaza Artigas, que continuarán tras la Semana de Turismo.El esperado nuevo pabellón de la feria artesanal de la plaza Artigas de Punta del...",
+      "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/feria-artesanal-de-punta-del-este-estrena-un-pabellon-disenado-para-los-proximos-40-anos/",
+      "published": "2026-12-21T17:56:20+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 19.33,
+      "relevance": 19.28,
       "sources": [
         "La Diaria"
       ]
@@ -648,27 +635,41 @@
     {
       "category": "uruguay",
       "source": "La Diaria",
-      "title": "La demanda laboral repuntó en noviembre, pero cerrará 2026 por debajo de los registros del año pasado, según Advice",
-      "summary": "El monitor laboral de la consultora proyecta una caída de 11,5% en el empleo publicado durante 2026 y expectativas de estabilidad para 2027.El mercado laboral uruguayo mostró en noviembre una nueva señal de recuperación, aunque todavía se mantiene por debajo de los registros del año pasado. Según...",
-      "url": "https://ladiaria.com.uy/trabajo/articulo/2026/12/la-demanda-laboral-repunto-en-noviembre-pero-cerrara-2026-por-debajo-de-los-registros-del-ano-pasado-segun-advice/",
-      "published": "2026-12-20T23:15:57+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 19.32,
-      "sources": [
-        "La Diaria"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "La Diaria",
-      "title": "¿Quién representa a las futbolistas uruguayas?",
-      "summary": "El fútbol femenino atraviesa un escenario de estancamiento. Así lo define Graciana Ravelo, futbolista integrante del plantel de futsal de Racing, quien participó en la Organización de Futbolistas del Uruguay (OFU) y fue una militante activa dentro de la Mutual Uruguaya de Futbolistas Profesionales...",
-      "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/quien-representa-a-las-futbolistas-uruguayas/",
-      "published": "2026-12-20T23:07:38+00:00",
+      "title": "Ganadores del Premio Onetti 2026 en una edición con cifra récord de obras inscriptas",
+      "summary": "Los autores de los textos elegidos reciben $ 100.000 y financiamiento para publicarlos en editoriales independientes.Como cada año, la Intendencia de Montevideo (IM) organizó el Concurso Literario Juan Carlos Onetti, que busca “promover la creación literaria y dar espacio a escritoras y escritores,...",
+      "url": "https://ladiaria.com.uy/libros/articulo/2026/12/ganadores-del-premio-onetti-2026-en-una-edicion-con-cifra-record-de-obras-inscriptas/",
+      "published": "2026-12-21T17:53:31+00:00",
       "image": null,
       "coverage": 1,
       "relevance": 19.26,
+      "sources": [
+        "La Diaria"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "La Diaria",
+      "title": "Punta del Este recibirá cruceros de mayor porte y un total de 150.000 pasajeros en temporada",
+      "summary": "Las escalas previstas hasta el 3 de abril de 2027 superan en 15% a las de la temporada pasada, y abren el desafío local de garantizar la logística y seguridad para el desembarco de miles de personas en una misma jornada.La impresionante estructura del crucero MSC Seaview irrumpió en el paisaje de...",
+      "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/punta-del-este-recibira-cruceros-de-mayor-porte-y-un-total-de-150000-pasajeros-en-temporada/",
+      "published": "2026-12-21T16:59:18+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.93,
+      "sources": [
+        "La Diaria"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "La Diaria",
+      "title": "Orsi convocó al Consejo de Ministros a una “reunión de cierre de año” con “agenda abierta” este miércoles",
+      "summary": "A partir del 28 de diciembre y hasta el 9 de enero, el presidente tiene previsto ausentarse del país por “motivos personales”, aunque asistirá a la asunción de Lula el 5 de enero.Este miércoles a las 10.30 se realizará el último Consejo de Ministros del año en la Torre Ejecutiva, según confirmaron...",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/orsi-convoco-al-consejo-de-ministros-a-una-reunion-de-cierre-de-ano-con-agenda-abierta-este-miercoles/",
+      "published": "2026-12-21T16:43:19+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.83,
       "sources": [
         "La Diaria"
       ]
