@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:57:24.397156+00:00",
+  "updated_at": "2026-12-26T19:51:50.209254+00:00",
   "articles": [
     {
       "category": "economia",
@@ -10,10 +10,24 @@
       "published": "2026-12-26T04:30:01+00:00",
       "image": "https://imagenes.elpais.com/resizer/v2/KH3NO57AHVD7BCWMC56TMKCOK4.jpg?auth=f5d0877c37737b2f0c85dfe47dc268a01291ddf46ebcf0e601675a99814f3753",
       "coverage": 2,
-      "relevance": 27.1,
+      "relevance": 25.64,
       "sources": [
         "El País Eco",
         "Google Economía"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "El País Eco",
+      "title": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
+      "summary": "Los expertos prevén otro año de crecimiento global, aunque advierten de los desequilibrios financieros. La IA debe ser un motor económico no solo por las inversiones que genera, sino también por su impacto en la productividad",
+      "url": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
+      "published": "2026-12-26T16:45:00+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/IK5LWRA4PZA6FPMZSGMSS56BLQ.jpg?auth=08387304af216f25bf66c735d02ffb038c7cc048a3c480e0b211a1384469e9a2",
+      "coverage": 1,
+      "relevance": 20.23,
+      "sources": [
+        "El País Eco"
       ]
     },
     {
@@ -25,9 +39,37 @@
       "published": "2026-12-26T15:19:50+00:00",
       "image": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734",
       "coverage": 1,
-      "relevance": 21.17,
+      "relevance": 19.7,
       "sources": [
         "El País Eco"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "Google Economía",
+      "title": "Dólar, reservas y deuda rumbo a 2027: la advertencia de un ex BCRA sobre tres años de estancamiento",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbEJNZ2hVcnVSWjJKSmQ4dWpkR082U1l2bFlFc3JVRWM0OEdGNjNmV3ZtRWNkZy1XRXhoMnl6LUlka0dldHFMdHBEY1FYVGg3cENXN2FTUWJxU28weW8tYjdtLU5nTjZSRlpWZDBsWC1nbG9tazhUME9Ob3NURm5BTTFGcVJidzFrOGpOT1RXVW1pQS01a2xMQmNKNWR2dzFTekpqUDlub1VaTkE0eEVDcThiZzdIVDVyRnA3dExGN1hVMjJOVjNLYUtOdXlpUGo4VEhSMnhsMGlFQTFOalVGaF9pcGloQ0U?oc=5",
+      "published": "2026-12-26T19:40:16+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.93,
+      "sources": [
+        "Google Economía"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "Google Economía",
+      "title": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jY2owT1lUd2lPTGtfREJxUFYyVnJocEJmb09FY2YydG4tQVVUcVNFZnhqWWxQc2R1eG1KN2VxOC1VOWZVN1B5R1hFSXlZWm04c0hYancxdlJ4NEo2Q19XTDRjZE5SZHoxMHBHSzhnajh4elRX?oc=5",
+      "published": "2026-12-26T19:02:09+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.69,
+      "sources": [
+        "Google Economía"
       ]
     },
     {
@@ -39,7 +81,7 @@
       "published": "2026-12-26T11:26:25+00:00",
       "image": "https://imagenes.elpais.com/resizer/v2/RJJS2LGRZNF4JKSXY6GN2AWZ6A.png?auth=48d8155e52a69ffcc9703b0ae8af29f650a850f2f20a08756176ad2669d44b21",
       "coverage": 1,
-      "relevance": 19.71,
+      "relevance": 18.24,
       "sources": [
         "El País Eco"
       ]
@@ -49,11 +91,11 @@
       "source": "Google Economía",
       "title": "Ancap apela fallo que suspendió la exploración petrolera en aguas uruguayas",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlSZlNPblBMeXdtU0MtWXNLUWxQbWE4LWFBRzhWSzFSekFxNmpVOS02LU8tcDhqMnZUQVl6a0VSa2NsN3hCemEyMXFYaXpIeVo5eDBUYVFyZ0J5NWNyQVZUSlRmb2lHNDhQTF9YVm1wc3AwSXZ4S0oyd1U3S1NPZ2w0WWRlN2pJaHk2SzFhZTNZTlNUT1dvcFQyUVhCSUlRUG9obS1DZXg4TUhmTWwyb0dOUkpQcnRmeDlhRThB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlSZlNPblBMeXdtU0MtWXNLUWxQbWE4LWFBRzhWSzFSekFxNmpVOS02LU8tcDhqMnZUQVl6a0VSa2NsN3hCemEyMXFYaXpIeVo5eDBUYVFyZ0J5NWNyQVZUSlRmb2lHNDhQTF9YVm1wc3AwSXZ4S0oyd1U3S1NPZ2w0WWRlN2pJaHk2SzFhZTNZTlNUT1dvcFQyUVhCSUlRUG9obS1DZXg4TUhmTWwyb0dOUkpQcnRmeDlhRThB0gHYAUFVX3lxTE4xWm01cTZpMl9RQTlqWUpzcnN2QXRibGJ5dlhyTHN1M2FlZGswRkdSc1JHSjNtRnh1TW80MXB6Wi01MHM3cnNMWjFKZTRCWDlYLTVjNjRlNVJKMlpsaUVSX0g0cjBFOHhmb3BQNTM0bC1yTGRuVV9MdjBmbVp1cWpLbG8zc25tSTJTTWhJTmxQeW5SU3hJVGZiekZaSEFyOUwwaUdTUDFwZlFxRUdkaHJ0Nko0M0hRYU5iRW1BMUp6ZlZFaTh6LU5nSC1xWHRKc0JkRjd6Q1lpLQ?oc=5",
       "published": "2026-12-26T14:42:56+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.53,
+      "relevance": 17.07,
       "sources": [
         "Google Economía"
       ]
@@ -67,49 +109,7 @@
       "published": "2026-12-26T14:35:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.48,
-      "sources": [
-        "Google Economía"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "💵 ¿Subió? Así amanece el precio del dólar en el tipo de cambio en México",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbUxjLVl0dm5OTjFjVWRVVV8yVjdNX2xRWDVRTmJNc2U3U19oNzR4aDBRUE9GQWpjNy0xakF2NGNPQ294YnZaNVRMU1dSUnl0M0xiQkd1TVg2YVRvb1FHYU1hLXE3VFE4UVRpRUxicDlLTkpCRlgtY3JyLVVIU3ktMWQ4Q1lGb05qcTY1Qm9va2w5WS1wbUhzNGtOYVJiSER6RnBkbUxQZFBTRk92TXVaMnFBOEZ3NU5KV21xNXZwWVNISDZuMm5IdnJzbk5sbFM3ZG9HVFpWYUlHdDJkSmNMS2J3RXFGZw?oc=5",
-      "published": "2026-12-26T14:18:43+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.38,
-      "sources": [
-        "Google Economía"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "Cuánto cuesta el dólar HOY sábado 26 de diciembre 2026 | Tipo de cambio en México",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZlYtaExUb0dvSUQzZTBmV0ZydTI5TTZHRUxHcmgyVUZYME1Wb2RKRnVtN3pXSHg2XzhkR2tlOGRVRGtsQTM5UjBjYVM2ZnFWOUpHZTd0RHV3TWJqNEZwRVlKR0JBMlhPWl9xeEtaQmJoRS0xNEQxWjBLTjVRUDVJMGNZeGUxeUdMU1d1T3JsT19OVDNXc0JPSnln0gGaAUFVX3lxTFBpOUNBeUFPZjV2S3NPNmExMy1HTUQ3ZWhJVXpnc0lGTU95MDh4dmhOSllzbGhpdHRYRW82NjVDaTFmaUhnVHZpZ3lYZUppemNSRjJucGthYUxjVURfS2NKS2NEejAtby1TRHJLOXdXSWQ4bUp6cWo1SGlOem9KZ0FtZmFPcnhoX1hTTlNHYXZiU003Z3hJdks3RXc?oc=5",
-      "published": "2026-12-26T13:54:00+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.23,
-      "sources": [
-        "Google Economía"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "Argentina 2027: entre el desafío de pagar la deuda y la dificultad de recuperar la confianza de los mercados",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNjFrcGw2NUVka182a2VCRURtNDZITWwwODZQR2ZCampoMHZfdUJNcXNuY0pkLTFROUhiTHRfcmNHTURObnFlaG5YNFVXRTlSTDdqVmhoOXVfb3JQdkVZbE40Zlp0dzZfcG43M3FMVjZfeFBLc05uZm45T0RWSDZmOHpfdGxJajNTdVdfbGJPcFFkWkZNTnFCRnlvU1RrQVFrUXo2aDJDV1c3T3VZcHhBWk5uRUVsY1NiVDMzM3h2djZQM0UwSUJRSE8yNzQ0RTJZU0p6Yg?oc=5",
-      "published": "2026-12-26T12:28:30+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 17.69,
+      "relevance": 17.02,
       "sources": [
         "Google Economía"
       ]
@@ -123,7 +123,7 @@
       "published": "2026-12-26T13:36:00+00:00",
       "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/26/11/1798279916859.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 2,
-      "relevance": 29.92,
+      "relevance": 28.45,
       "sources": [
         "Google Noticias",
         "Vatican News"
@@ -147,13 +147,69 @@
     {
       "category": "iglesia",
       "source": "Vatican News",
+      "title": "El Concierto de Navidad en el Vaticano: grandes artistas por la paz",
+      "summary": "El 25 de diciembre se emitió en Canale 5 de Italia —y que reproducimos en nuestro portal— la 34.ª edición de este evento, en el que celebridades italianas e internacionales, entre ellas George Clooney y Joan Baez, subieron al escenario de la Sala Pablo VI para una velada de música y...",
+      "url": "https://www.vaticannews.va/es/mundo/news/2026-12/el-concierto-de-navidad-en-el-vaticano-grandes-artistas.html",
+      "published": "2026-12-26T19:00:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-concerto-con-i-poveri/1796491017860.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "coverage": 1,
+      "relevance": 20.48,
+      "sources": [
+        "Vatican News"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Aleteia",
+      "title": "¿Por qué hay parejas que llevan años de novios y no se casan?",
+      "summary": "El noviazgo es una etapa de discernimiento para descubrir si se comparte un proyecto de vida y dar el paso hacia el matrimonio. Sin embargo, cada vez es más común encontrar parejas que llevan muchos años juntas y, aunque parecen tener una relación estable, siguen aplazando la decisión de casarse....",
+      "url": "https://es.aleteia.org/2026/12/26/por-que-hay-parejas-que-llevan-anos-de-novios-y-no-se-casan/",
+      "published": "2026-12-26T15:42:00+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.64,
+      "sources": [
+        "Aleteia"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Aleteia",
+      "title": "La ciencia respalda a los últimos papas sobre el hábito de leer",
+      "summary": "Es fin de año y las redes sociales se llenan de personas compartiendo los resúmenes de su actividad anual, cómodamente generados por las aplicaciones: cuántas canciones escucharon en Spotify, quiénes son sus artistas favoritos y, en algunos casos, cuántos libros leyeron. Muchos de nosotros...",
+      "url": "https://es.aleteia.org/2026/12/26/la-ciencia-respalda-a-los-ultimos-papas-sobre-el-habito-de-leer/",
+      "published": "2026-12-26T15:38:00+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.61,
+      "sources": [
+        "Aleteia"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Aleteia",
+      "title": "Cómo opera la seguridad del Papa: los hombres clave en la protección de León XIV",
+      "summary": "Están a un paso en cada movimiento, pero también se les ve acercarle a los bebés durante un viaje apostólico o una audiencia. Estos caballeros tienen una responsabilidad tan delicada como compleja: cuidar la vida e integridad del Papa. La seguridad del Santo Padre funciona como un sistema en capas...",
+      "url": "https://es.aleteia.org/2026/12/26/como-opera-la-seguridad-del-papa-los-hombres-clave-en-la-proteccion-de-leon-xiv/",
+      "published": "2026-12-26T15:30:00+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.56,
+      "sources": [
+        "Aleteia"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Vatican News",
       "title": "México: Comunidades indígenas de Oaxaca entre desechos tóxicos y abusos",
       "summary": "Adveniat, que apoya a organizaciones y asociaciones que defienden la dignidad humana, realizó un viaje a México antes de Navidad. Medios de comunicación del Vaticano también estuvieron presentes en Oaxaca y, en sus alrededores, en la montaña de basura donde durante cuarenta años se han acumulado...",
       "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/mexico-indigenas-oaxaca-resisten-desechos-toxicos-abusos-advenia.html",
       "published": "2026-12-26T13:52:00+00:00",
       "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/img-8142.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 20.02,
+      "relevance": 18.55,
       "sources": [
         "Vatican News"
       ]
@@ -167,65 +223,79 @@
       "published": "2026-12-26T13:00:00+00:00",
       "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/26/06.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 19.69,
+      "relevance": 18.23,
       "sources": [
         "Vatican News"
       ]
     },
     {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "El Papa: Sigan el ejemplo de san Esteban para ser promotores de paz y diálogo",
-      "summary": "Este 26 de diciembre, después de rezar la oración mariana del ángelus en la fiesta de san Esteban, protomártir, el Papa León XIV dirigió sus saludos a los fieles y peregrinos de diversos países que se congregaron en la Plaza de san Pedro. A ellos, el Pontífice, los invitó a seguir el ejemplo de san...",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-sigan-el-ejemplo-de-san-esteban-para-ser-promotores-de.html",
-      "published": "2026-12-26T11:29:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/26/2026-12-26-angelus/1798283814448.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
+      "summary": "A Europa se le da cada vez mejor el negocio de lanzar cohetes. Hay más lanzadores europeos y se realizan más despegues al año. Sin embargo, sigue habiendo bastantes problemas para mantener los calendarios de lanzamiento. El aplazamiento de Ariane 6 es un buen ejemplo, no solo porque es la cuarta...",
+      "url": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
+      "published": "2026-12-26T19:00:29+00:00",
+      "image": "https://i.blogs.es/4189be/ariane/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 19.12,
+      "relevance": 20.18,
       "sources": [
-        "Vatican News"
+        "Xataka"
       ]
     },
     {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "El Papa: La memoria de san Esteban nos enseña que Dios siempre saca el bien del mal",
-      "summary": "Este 26 de diciembre, fiesta de san Esteban, protomártir, el Papa León XIV dirigió la oración del ángelus desde la ventana del Palacio Apostólico. En su comentario al Evangelio del día, el Pontífice indicó que “su memoria nos enseña que Dios siempre saca el bien del mal y vence la culpa mediante el...",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-angelus-fiesta-san-esteban-protomartir-26-diciembr.html",
-      "published": "2026-12-26T11:05:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/26/12/1798284420577.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "category": "tecnologia",
+      "source": "Genbeta",
+      "title": "El vigués Antonio del Campo (23 años) de suspender cinco asignaturas a sacar todo dieces en FP: “Un profesor me dijo que solo valía para trabajar en la lonja”",
+      "summary": "En la ESO, Antonio del Campo Oliveira llegó a suspender hasta cinco asignaturas y a repetir curso. Hoy, con 23 años, este vecino del barrio vigués de Teis ha recibido uno de los premios extraordinarios de FP de grado superior. El galardón, dotado con 1.000 euros, corresponde a la familia...",
+      "url": "https://www.genbeta.com/protagonista/vigues-antonio-campo-23-anos-suspender-cinco-asignaturas-a-sacar-todo-dieces-fp-profesor-me-dijo-que-solo-valia-para-trabajar-lonja",
+      "published": "2026-12-26T19:00:29+00:00",
+      "image": "https://i.blogs.es/f089cd/estudiando/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 18.97,
+      "relevance": 19.88,
       "sources": [
-        "Vatican News"
+        "Genbeta"
       ]
     },
     {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "El Papa en Navidad: El Niño es el rostro de una humanidad que no puede ser violentada",
-      "summary": "En la Misa de Navidad, León XIV reiteró que, frente a las guerras e injusticias, ante el desconocimiento de la dignidad de la persona y la pretensión de doblegar lo humano a lógicas económicas y de dominio, el Niño Jesús nos recuerda que el centro de la historia sigue siendo un rostro humano que...",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-misa-de-navidad-basilica-vaticana.html",
-      "published": "2026-12-25T10:02:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/25/2026-12-25-natale-del-signore--santa-messa-del-giorno/1798190511987.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
+      "summary": "Si nos ponemos a mirar el carro de la compra medio en buena parte del mundo, el diagnóstico que podemos sacar es que comemos mal, con cada vez más ultraprocesados y un aumento considerable de las grasas en nuestros platos. Pero de manera paradójica, si vemos los últimos grandes datos...",
+      "url": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
+      "published": "2026-12-26T18:00:31+00:00",
+      "image": "https://i.blogs.es/c9bdb8/dietas-s/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 11.8,
+      "relevance": 19.8,
       "sources": [
-        "Vatican News"
+        "Xataka"
       ]
     },
     {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "La Navidad del Papa León XIV y el mensaje de paz de Cristo",
-      "summary": "La Iglesia espera el nacimiento de Jesús; en el Vaticano, todo está listo para las celebraciones navideñas presididas por el Pontífice. Esta noche, 24 de diciembre, se celebrará la misa en la Basílica de San Pedro.Leer todo",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-12/la-navidad-del-papa-leon-xiv-y-el-mensaje-de-paz-de-cristo.html",
-      "published": "2026-12-24T13:28:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/44-edizione-quotidiana-del-23-dicembre-2026-l-osservatore-r.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
+      "summary": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots que salen de sus fábricas. El organismo que supervisa el mercado en el país, la SAMR, ha dado luz verde...",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+      "published": "2026-12-26T17:00:29+00:00",
+      "image": "https://i.blogs.es/276135/robots/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 11.8,
+      "relevance": 19.43,
       "sources": [
-        "Vatican News"
+        "Xataka"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "La Guía Michelin tiene más de 20.000 restaurantes y un secreto mejor guardado que comienza a tambalearse: cuántos inspectores tiene realmente",
+      "summary": "Pensar en un restaurante de prestigio, de alta cocina, es hacerlo, casi inevitablemente, en la Guía Michelin. Sus famosas estrellas son uno de los mayores símbolos de excelencia gastronómica, capaces de llevar a un chef y a su restaurante a lo más alto. Durante décadas, buena parte de su prestigio...",
+      "url": "https://www.xataka.com/magnet/guia-michelin-tiene-20-000-restaurantes-secreto-mejor-guardado-que-comienza-a-tambalearse-cuantos-inspectores-tiene-realmente",
+      "published": "2026-12-26T16:00:37+00:00",
+      "image": "https://i.blogs.es/e1f980/la-guia-michelin-tiene-mas-de-20.000-restaurantes-y-un-secreto-mejor-guardado-que-comienza-a-tambalearse-cuantos-inspectores-tiene-realmente/1024_2000.jpeg",
+      "coverage": 1,
+      "relevance": 19.05,
+      "sources": [
+        "Xataka"
       ]
     },
     {
@@ -237,7 +307,7 @@
       "published": "2026-12-26T15:00:30+00:00",
       "image": "https://i.blogs.es/fd30ef/img_6924-2/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 20.14,
+      "relevance": 18.68,
       "sources": [
         "Xataka"
       ]
@@ -251,7 +321,7 @@
       "published": "2026-12-26T15:30:28+00:00",
       "image": "https://i.blogs.es/3586d9/luisa-agricultora/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 20.03,
+      "relevance": 18.57,
       "sources": [
         "Genbeta"
       ]
@@ -265,91 +335,21 @@
       "published": "2026-12-26T14:30:00+00:00",
       "image": "https://i.blogs.es/639afb/obras-ferroviarias-con-maquinaria-pesada/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 19.95,
+      "relevance": 18.49,
       "sources": [
         "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Xataka",
-      "title": "La NASA puso en pausa su estación lunar y Europa se ha cansado de esperar: la ESA han cancelado uno de sus módulos y reubicará lo que ya se había construido",
-      "summary": "Cuando se desarrolló una primera estrategia para llevar a los astronautas del programa Artemis a la Luna, esta incluía una especie de estación de servicio. Igual que cuando realizamos un viaje largo en coche paramos para estirar las piernas, los astronautas iban a hacer escala en una estación...",
-      "url": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
-      "published": "2026-12-26T14:00:29+00:00",
-      "image": "https://i.blogs.es/733082/gateway/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 19.77,
-      "sources": [
-        "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Xataka",
-      "title": "Mientras Aragón se llena de centros de datos, Barcelona los frena en seco: un año para pensar dónde le caben",
-      "summary": "Son una de las construcciones más polémicas y, a la vez, más prolíficas y en el estado español hay unos cuantos y otros tantos que están por llegar en los próximos meses. Pero ni están distribuidos de forma uniforme ni todas las comunidades autónomas tienen tan claro como Aragón que les interesan....",
-      "url": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
-      "published": "2026-12-26T13:30:27+00:00",
-      "image": "https://i.blogs.es/2a81ff/arturo-martinez-milmgfafxvc-unsplash/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 19.58,
-      "sources": [
-        "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Xataka",
-      "title": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
-      "summary": "El acercamiento entre Reino Unido y la Unión Europea tras años de desencuentros por el Brexit se ha encontrado con un obstáculo un tanto inesperado: el coste de cursar estudios universitarios en el país. Y es que, mientras ambos bloques han logrado avances en reuniones recientes en temas como la...",
-      "url": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
-      "published": "2026-12-26T13:00:37+00:00",
-      "image": "https://i.blogs.es/015ab0/europa-ha-encontrado-un-motivo-para-reconciliarse-con-reino-unido-que-los-hijos-de-sus-ricos-estudien-en-oxford-mas-barato/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 19.4,
-      "sources": [
-        "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Xataka",
-      "title": "Subirnos al nuevo Lepas L6 Súper Híbrido nos deja una cosa muy clara: sólo la Unión Europea puede frenar a la hermana de Omoda",
-      "summary": "2026 será recordado como un año clave en la expansión de Chery. El grupo chino ha puesto en la calle tantos Omoda y Jaecoo que, junto a BYD y MG, es uno de los principales causantes de que la Unión Europea haya puesto pie en pared y levantara cupos a los híbridos llegados desde el país asiático. A...",
-      "url": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
-      "published": "2026-12-26T12:00:35+00:00",
-      "image": "https://i.blogs.es/d9bce8/img_3504/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 19.02,
-      "sources": [
-        "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Genbeta",
-      "title": "Olvídate de poner la calefacción a 19° para ahorrar: los expertos en climatización confirman cómo debes configurar el termostato",
-      "summary": "Si trabajas desde casa en horario de mañana y por la tarde sales de ella, podrías tener tu termostato pidiendo calor cuando esté vacía. ¿Cómo optimizar el uso de la calefacción? A continuación te explicamos algunas recomendaciones para usarla eficientemente. Estas sugerencias vienen de Nick Barber...",
-      "url": "https://www.genbeta.com/vivienda/olvidate-poner-calefaccion-a-19-para-ahorrar-expertos-climatizacion-confirman-como-debes-configurar-termostato",
-      "published": "2026-12-26T12:30:26+00:00",
-      "image": "https://i.blogs.es/ee90a0/termostato/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 18.91,
-      "sources": [
-        "Genbeta"
       ]
     },
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Y en plena crisis mayúscula Pochettino se acuerda... ¡del Espanyol!",
-      "summary": "El técnico argentino recordó cómo se salvaron en su primera experiencia en los banquillos",
-      "url": "https://www.marca.com/futbol/premier-league/2026/12/26/pochettino-apela-espanyol-creer-salvacion-manchester-united.html",
-      "published": "2026-12-26T15:49:34+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fe1e9c9490.jpeg",
+      "title": "El fichaje de Usman Nurmagomedov por UFC, al caer",
+      "summary": "Su agente Ali Abdelaziz ha dejado entrever que el primo de Khabib podría llegar a la compañía dirigida por Dana White en los próximos días",
+      "url": "https://www.marca.com/combates-ufc/2026/12/26/fichaje-usman-nurmagomedov-ufc-caer.html",
+      "published": "2026-12-26T19:32:03+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/02/07/69879f13d4995.jpeg",
       "coverage": 1,
-      "relevance": 20.45,
+      "relevance": 20.38,
       "sources": [
         "Marca"
       ]
@@ -357,13 +357,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Van der Poel sangra en Gavere para mantener su dominio sobre el barro",
-      "summary": "El neerlandés, tras caerse a dos vueltas del final, sufrió ante un gran Thibau Nys y solo lo doblegó por pundonor en el último giro para ganar con once segundos de margen",
-      "url": "https://www.marca.com/ciclismo/2026/12/26/der-poel-sangra-gavere-mantener-dominio-sobre-barro.html",
-      "published": "2026-12-26T15:30:23+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fdc6f5eb93.jpeg",
+      "title": "Al Liverpool no le basta con la cabeza de Mac Allister",
+      "summary": "Egan neutraliza el gol del argentino e impide a los 'reds' asaltar el tercer puesto",
+      "url": "https://www.marca.com/futbol/premier-league/cronica/2026/12/26/liverpool-iraola-le-basta-cabeza-mac-allister.html",
+      "published": "2026-12-26T19:26:14+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b3013f49c2f0.jpeg",
       "coverage": 1,
-      "relevance": 20.33,
+      "relevance": 20.34,
       "sources": [
         "Marca"
       ]
@@ -371,55 +371,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Llull: \"Antes de cada Clásico, los equipos se resetean\"",
-      "summary": "El capitán del Madrid avisa de la peligrosidad de un Barça herido por los malos resultados",
-      "url": "https://www.marca.com/baloncesto/acb/2026/12/26/llull-casa-clasico-equipos-resetean.html",
-      "published": "2026-12-26T14:31:26+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fcf584f52f.jpeg",
-      "coverage": 1,
-      "relevance": 19.96,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "El estreno de Harry Potter supera al de la primera película: 2,7 millones de espectadores la vieron en Navidad",
-      "summary": "El 87 % de los suscriptores británicos de HBO Max vio el estreno",
-      "url": "https://www.marca.com/tiramillas/series/2026/12/26/estreno-harry-potter-supera-primera-pelicula-total-2-7-millones-espectadores-vieron-navidad.html",
-      "published": "2026-12-26T14:29:02+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fcf0789ccb.jpeg",
-      "coverage": 1,
-      "relevance": 19.95,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "El Boxing Day empieza con el regalo de la temporada",
-      "summary": "Los 'villanos', quintos, encadenan ya 13 partidos sin perder en la Liga inglesa",
-      "url": "https://www.marca.com/futbol/premier-league/cronica/2026/12/26/regalo-envenenado-gruev-brinda-feliz-navidad-aston-villa-emery.html",
-      "published": "2026-12-26T14:24:41+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fce03b54c1.jpeg",
-      "coverage": 1,
-      "relevance": 19.92,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "Amaral y su vínculo con el fútbol de su querida Zaragoza",
+      "title": "Los aficionados del Fulham le dedican una canción a Arbeloa",
       "summary": "",
-      "url": "https://www.marca.com/tiramillas/musica/2026/12/26/amaral-vinculo-futbol-querida-zaragoza-video.html",
-      "published": "2026-12-26T14:20:09+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/i6TfQ1hBykccxdqu5.jpeg",
+      "url": "https://www.marca.com/futbol/2026/12/26/aficionados-fulham-le-dedican-cancion-arbeloa-video.html",
+      "published": "2026-12-26T18:51:19+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/i6wrI1hC0nxnEh_U7.jpeg",
       "coverage": 1,
-      "relevance": 19.89,
+      "relevance": 20.12,
       "sources": [
         "Marca"
       ]
@@ -427,85 +385,125 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "¿Sabías que tu mes de nacimiento puede influir en tu camino hacia el fútbol profesional?",
-      "summary": "",
-      "url": "https://www.marca.com/futbol/2026/12/26/sabias-mes-nacimiento-influir-camino-futbol-profesional-video.html",
-      "published": "2026-12-26T14:18:55+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/i6TuA1hByZl0qXYCB.jpeg",
+      "title": "Así fue la caída de Van der Poel que no le impidió ganar",
+      "summary": "Una cinta suelta en las vallas lo frenó en seco tras irse largo en una curva y lo mandó por encima del manillar",
+      "url": "https://www.marca.com/ciclismo/2026/12/26/asi-caida-der-poel-le-impidio-ganar.html",
+      "published": "2026-12-26T18:37:39+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/i6th61hC0GEW4WZ6A.jpeg",
+      "coverage": 1,
+      "relevance": 20.04,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "Los 'provocadores' de LaLiga también suman puntos",
+      "summary": "Siete jugadores han hecho pleno por penalti provocado y convertido en el Movistar Fantasy MARCA",
+      "url": "https://www.marca.com/fantasy/2026/12/26/provocadores-laliga-tambien-suman-puntos.html",
+      "published": "2026-12-26T18:37:12+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b3008d274e3e.jpeg",
+      "coverage": 1,
+      "relevance": 20.03,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "Newcastle-City, en directo",
+      "summary": "Sigue en vivo y en directo el Newcastle - Manchester City de la Premier League con todos los goles y estadísticas",
+      "url": "https://www.marca.com/futbol/premier-league/2026/12/26/01-0106-20261226-4-43.html",
+      "published": "2026-12-26T18:30:00+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b30125263b50.jpeg",
+      "coverage": 1,
+      "relevance": 19.99,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "No será Bonucci: Antonio Calabro, nuevo entrenador del Lecce",
+      "summary": "Reemplaza a Eusebio Di Francesco",
+      "url": "https://www.marca.com/futbol/liga-italiana/2026/12/26/sera-bonucci-antonio-calabro-nuevo-entrenador-lecce.html",
+      "published": "2026-12-26T18:16:32+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b3003d058dda.jpeg",
+      "coverage": 1,
+      "relevance": 19.9,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "Doblete de Iker Bravo y gol de Carlos Vicente en el 'Boxing Day' de la Segunda inglesa",
+      "summary": "El ex del Alavés lideró el triunfo del Birmingham, el ex del Madrid brilló en el 4-4 del Watford",
+      "url": "https://www.marca.com/futbol/premier-league/2026/12/26/doblete-iker-bravo-gol-carlos-vicente-boxing-day-segunda-inglesa.html",
+      "published": "2026-12-26T18:12:01+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b3003390e9cf.jpeg",
       "coverage": 1,
       "relevance": 19.88,
       "sources": [
         "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "¿Sabías que el Boxing Day no tiene nada que ver con el boxeo?",
-      "summary": "",
-      "url": "https://www.marca.com/futbol/premier-league/2026/12/26/sabias-boxing-day-ver-box-video.html",
-      "published": "2026-12-26T14:18:12+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/YQ5m.jpeg",
-      "coverage": 1,
-      "relevance": 19.88,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-      "summary": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla...",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
-      "published": "2026-12-26T03:05:15+00:00",
-      "image": "https://s.france24.com/media/display/c099e066-00d8-11f2-be73-216aed18483f/w:1024/p:16x9/buque-de-guerra-de-Estados-Unidos-frente-a-las-costas-de-Cuba.jpg",
-      "coverage": 2,
-      "relevance": 25.97,
-      "sources": [
-        "France 24",
-        "Google Noticias"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "Israel bombardea y devasta tres puntos de Gaza después de ordenar la evacuación de los residentes",
-      "summary": "Los palestinos de Gaza vivieron el viernes 25 de diciembre nuevas escenas de destrucción después de que los ataques aéreos israelíes alcanzaran tres lugares del territorio, donde, según los residentes, habían recibido la advertencia de evacuar la noche anterior.",
-      "url": "https://www.france24.com/es/medio-oriente/20261226-israel-bombardea-y-devasta-tres-puntos-de-gaza-despu%C3%A9s-de-ordenar-la-evacuaci%C3%B3n-de-los-residentes",
-      "published": "2026-12-26T01:11:14+00:00",
-      "image": "https://s.france24.com/media/display/78eba698-00c7-11f2-a03a-93f4f5b28d02/w:1024/p:16x9/2b87c798971b48e5952ca893aba6c088e30621a0w.jpg",
-      "coverage": 2,
-      "relevance": 25.26,
-      "sources": [
-        "France 24",
-        "Google Noticias"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "Un buque de guerra de EE. UU. es avistado frente a las costas de Cuba en medio de la presión de Washington",
-      "summary": "El avistamiento del buque de guerra USS Hershel \"Woody\" Williams frente a la provincia cubana de Las Tunas reavivó las especulaciones sobre el despliegue militar de Estados Unidos en el Caribe. El Comando Sur estadounidense confirmó que realiza ejercicios marítimos y anfibios en la región,...",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
-      "published": "2026-12-26T14:25:43+00:00",
-      "image": "https://s.france24.com/media/display/c099e066-00d8-11f2-be73-216aed18483f/w:1024/p:16x9/buque-de-guerra-de-Estados-Unidos-frente-a-las-costas-de-Cuba.jpg",
-      "coverage": 1,
-      "relevance": 20.23,
-      "sources": [
-        "France 24"
       ]
     },
     {
       "category": "belico",
       "source": "Google Noticias",
-      "title": "Al menos dos mujeres muertas y 24 heridos por restos de un misil hutí interceptado en Riad",
+      "title": "Guerra en Ucrania: Rusia ataca Kiev una hora después de que terminara la tregua navideña",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRi1PeFRidU8tb1UzMzYwSVB6eXBFekVlNExWYjZBWDRZZGI5dDFZV0ZIbC1ZX3pLdDVER3ZwRk5hNFllSUlieS1xM0VyNXNfS2lMd3hmdVBDd3Azb0xQeVQzbGhCLW81bW1pX0hYZllCYW1MajhITXN2M2l5RnF1MnFOUzk0ak84TU1lWXFQRkgwbjJBTHJmcU1mYlpEbk5TV1pKOTdUMHNmUXZVckhZVGJWWdIBswFBVV95cUxObFM2dkdLbk9UdUR6UnZqdEpGWnlfdDl6a1QxTkYwOVpfYi1oNnRnVHRudmN5NjFXQS1PNDBDZzdkV2ZodklxQjFDQUtQU3FXeV9aX2tLaS1hdXRfOHpxN19EWDBiYVhiamZMNFhvWlZGLTBsd1p4eVJ1bnJsSUNsenl0dEFBUFNGcE00aE9YakMtdmU3TUVPTDVvMG8wdlcxaUF1YXhoMDVtXzNITS1aNE1FSQ?oc=5",
-      "published": "2026-12-26T15:35:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdXY1YlVmOUo0cjhXS0V2OV8yX2w1cXN5bGVMdDZPTndnNVJvc09Kd2dZRU5Vei1iWW5ING1SX3BGTUwtekoweDY5bWlfQTVYT004c2xEWlJ6Qkpwbkt5ek9pN0txSmZESnBNQzQ4S2JRMlAtZGhGc0k0NWdjS1dHU1F5VmJhUQ?oc=5",
+      "published": "2026-12-26T19:24:56+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.87,
+      "relevance": 18.83,
+      "sources": [
+        "Google Noticias"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "Google Noticias",
+      "title": "Muere un niño en Yemen por ataque atribuido a Arabia Saudita",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONERpMWJIdlRYRjNwU2dqU002aFNCeVlpNnJBemVwNHVtaS14M2FMc1A1X0htbWEtQjcycGV2NG0xNy1JcnVYRER6T3F6bm8yNG13VnZ3TUs3Q2ZxUzJtR1NwcnRnVFA3ZHloVzdFOFVmam4wNXFRMFFqbFctRGtPVmJ6NnFyT3pPZThIY0RNSEtmY2Z3ajQzMXhjai0zQUZQR3NwNkduaXhuYWxkWGpLeTJ0a3Q2SVROMlN6S085TXJjQQ?oc=5",
+      "published": "2026-12-26T18:09:34+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.36,
+      "sources": [
+        "Google Noticias"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "Google Noticias",
+      "title": "Zelenski advierte de que Rusia prepara un ataque masivo inminente: \"Están acumulando misiles para antes de fin de año\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQckQ4SjlPLTM1WEhHaHItbEFDdHhLclZuWTlaTmtfb1duRjZ4NE8ycHJsTVp1V05lVEFOQ0p3dTlfazItMlJETGhoWEhtVGtEdG5sODlWdDF2N0E4enNDVWVhS0FWZlRQeEU4Wk5SeVEwWTNGNGJpNnZyck5LUk9XcmVwcEhkano5dDB4UnJaM0xHVllobHQyTUNKWGM0N3V3c2Y2eGpWdE5RY3VGVzJlcW5aZm1BbzFiaUMycXR3ZURCTmF6aUFPN2FkOV9xUDhEN3V5azU4NHFPVGpuQVhWQV8tNmcyRWk5bkVDXzlpTEc3QdIB9wFBVV95cUxOUXFzNWZmSkNmLUhmWUlUSk5mckF2WXp1TzBnbEVTVWJ0ZGluUDVvT1JoV2NaazZmUW5hWHlKSFhMLWlmNU1wVTNRWkdSdElHdTZTdEwwdWJKaWJUMXRXOG83ZUNza2FRYk44WWdZZ2V2RUdPVWJ4am9oS3dBUjVySVczRkxoUjJoZTdVUTlpOW1qcHJ0a1NUTTdLZ1JJWTVhOUdGS2RtU2IxT0IxV0hYQkRoWmFUQkhWdmpSZlNqbVBXUEYwajB1ZU12S01lbkxJanJ5SFdSLUJMVFRHT2JEOXRCbHYtUTNMdE81RFN6bkZDTF9pRGtB?oc=5",
+      "published": "2026-12-26T17:58:13+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.29,
+      "sources": [
+        "Google Noticias"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "Google Noticias",
+      "title": "Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQmdEQ1NGWFJHVUIzVDVJUkFTQmdpWUpFekdsSTlNTjdlUEVnSWVHUWFaY2tTbDlFSkRGbTZqWF95RjQ3VkhGN3VUbjVLaEJtRF9oaGlyRDdOdWdiRnZmM1ZnbWJwdzBVTU1CMkdUR2xvNzZUR3c5S21sQ3Q3TnQtVUxod2JUMVF6TUpMTnFuWWZuLTl0SHkyR01rYl9NS1Q0aU1rbUw1Sl9ERHlLemFWOWcwcDJ5TFgzYWJvb0Q1OVRERUdTMmsySEVDZnpDcnZ0a3k4c19BTTJJS3ZsVHc?oc=5",
+      "published": "2026-12-26T16:59:23+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 17.92,
       "sources": [
         "Google Noticias"
       ]
@@ -519,7 +517,7 @@
       "published": "2026-12-26T14:50:46+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.58,
+      "relevance": 17.12,
       "sources": [
         "Google Noticias"
       ]
@@ -533,7 +531,7 @@
       "published": "2026-12-26T14:12:51+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.35,
+      "relevance": 16.88,
       "sources": [
         "Google Noticias"
       ]
@@ -547,7 +545,7 @@
       "published": "2026-12-26T13:06:43+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.93,
+      "relevance": 16.47,
       "sources": [
         "Google Noticias"
       ]
@@ -561,9 +559,51 @@
       "published": "2026-12-26T12:59:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.88,
+      "relevance": 16.42,
       "sources": [
         "Google Noticias"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "La Diaria",
+      "title": "Seguridad y fin de año",
+      "summary": "Tras los homicidios de alto impacto simbólico de la semana pasada y la certeza de que los indicadores en la materia empeorarán este año, el ministro del Interior, Carlos Negro, deberá comparecer en el Parlamento. De todos modos, ya tomó medidas: suspendió su licencia y el lunes [conformó un...",
+      "url": "https://ladiaria.com.uy/articulo/2026/12/seguridad-y-fin-de-ano/",
+      "published": "2026-12-26T19:12:36+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 19.65,
+      "sources": [
+        "La Diaria"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "La Diaria",
+      "title": "“Punta del Este es seguro”, sostuvo el jefe de Policía de Maldonado tras homicidio en la zona portuaria",
+      "summary": "Víctor Trezza y el fiscal del caso, Jorge Vaz, atribuyeron el crimen a “una pelea puntual desbordada” y descartaron un enfrentamiento por drogas; los operativos de seguridad continuarán como hasta ahora.La Policía de Maldonado avanza en la investigación del asesinato de Facundo Goncalvez, el joven...",
+      "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/punta-del-este-es-seguro-sostuvo-el-jefe-de-policia-de-maldonado-tras-homicidio-en-la-zona-portuaria/",
+      "published": "2026-12-26T19:00:48+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 19.58,
+      "sources": [
+        "La Diaria"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "La Diaria",
+      "title": "El temporal dejó al menos 134 viviendas con daños en Paysandú y numerosos servicios de UTE sin suministro eléctrico",
+      "summary": "Un 60% de las personas afectadas por el temporal ya recibió algún tipo de asistencia, mientras avanzan los trabajos para reparar las viviendas y restablecer los servicios de energía eléctrica y agua potable.El Centro Coordinador de Emergencias Departamentales (Cecoed) realizó una evaluación de las...",
+      "url": "https://ladiaria.com.uy/rivera/articulo/2026/12/el-temporal-dejo-al-menos-134-viviendas-con-danos-en-paysandu-y-numerosos-servicios-de-ute-sin-suministro-electrico/",
+      "published": "2026-12-26T18:45:35+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 19.49,
+      "sources": [
+        "La Diaria"
       ]
     },
     {
@@ -575,9 +615,23 @@
       "published": "2026-12-26T14:05:06+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 20.7,
+      "relevance": 19.23,
       "sources": [
         "El País Uy"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "Google Noticias UY",
+      "title": "👕 De Brasil a Uruguay: mira las nuevas camisetas de la semana de Navidad",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORjd1a3hLMTdfVVBhZDlXeFFQSzN2SnFlMm5BbkRMeUZ4RFlxZEUxTTR0OUFFMkVVSWJURmpxU0wwc001SkJKLVQxajdFd0diWHNNaFpDTmYtZHpFOWhpc3hMMms3WDM2WW5uQVdTYmNaYXZtYU56cW4tMGxpUVJob3ktV0xZa1JzamJaYVVneEcxUy0xdnVwcmxDemdTS3pqM3RnYzZhNEZncy1MaWwweDQ5SXY?oc=5",
+      "published": "2026-12-26T16:15:00+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 17.64,
+      "sources": [
+        "Google Noticias UY"
       ]
     },
     {
@@ -589,7 +643,7 @@
       "published": "2026-12-26T15:06:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.68,
+      "relevance": 17.21,
       "sources": [
         "Google Noticias UY"
       ]
@@ -597,13 +651,13 @@
     {
       "category": "uruguay",
       "source": "Google Noticias UY",
-      "title": "Oficial: El dulce de leche que Argentina y Uruguay se disputaron",
+      "title": "Cortaron el tránsito sobre un puente por la erosión que provocó la crecida de un arroyo",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HaXFuWW5iU3BJNFlFNndoU2JqUFk4M2E5dHBVUlNEcDdFSS1ldjhqbkxhSkJXTWZnMUhhd1c5c2p5VUFucEJsVG9xOFpWajcwUm5Gd2FKbDRiM3FxeklheE9KRF9GdDBEWFBRaktLVndCZVA1ckRkbVV3?oc=5",
-      "published": "2026-12-26T14:42:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX2t1eG9oMVNicDJ0MTZjMlFvYW1uaV9vd0s2M205TXF6dllPMnVoMGhLMkk1dG5DNVU2QU9ELXF2RXJ4bk9OeHM3cE9iUlQ2cDF6ZHN5X1hhMmZ5RTRaQnZGYjVNbmpOa1VQNUJKRDg4VGdfZUM3WnkwTHZFdWxWZEh4dGluMFdybjRISkJCRzhVbWNJbkh2elRpQTZ4d2toemlLUWRFSVZURm9pcFNBLUpMRXFmQXFDakpGb1g0bXN1eTNTel9naWpSWlBwbU0yMEE?oc=5",
+      "published": "2026-12-26T13:39:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.53,
+      "relevance": 16.67,
       "sources": [
         "Google Noticias UY"
       ]
@@ -611,71 +665,15 @@
     {
       "category": "uruguay",
       "source": "Google Noticias UY",
-      "title": "Ciudadanos chinos podrán ingresar a Uruguay sin visa",
+      "title": "Gigante del comercio paraguayo desembarca en Uruguay y proyecta 50 locales en cinco años",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkVrWVMxSkY3WXlZTVFDM0ExM0ZZdjVkd0hQRnJCaVBib2dva3FDVGNQVlk4THYzWlJRLXlQeTJpbWFrRlBScUl2cUZmRmZJYkdIS2t6YUZ0ckJpbHBUTjV2VnQweU9Wc3dHMVVWTWU3V2VMd0NDaVZBZmxlUjVPbU4zY0NXSURwaWpqY2FkTmdMbWlTN3Bvb0VMaGpCem_SAboBQVVfeXFMTVJxRkhEN2xrb0ZsamZmb1ZRVERDMDJoSGdxWHFCcFkyNU5sczExQU1fZTJheVEybk1KZFlxNUpWV0o0SmpMOExucEFsZHRZQTlNVWtfVW5TNU9pX2hXWkJPVHZabUI4TExRb0x1R3V4Mmk3M1ZCQklOd0wzcjBzRzI5UjltQnJubW5ha2pydVcwTFhoRFZDWC04dVF1ZmNDbDNnYWxEWHNCVHE4aVRBb3B0NER3S1BxYmFn?oc=5",
-      "published": "2026-12-26T13:59:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0ZzTHV5ZldWUWF4aGdNZVZrMmY5ek41SldTcFVNY2lvNER2c09SZHlhY01idWtVWHZSYmVsaHNmc1NpdV8xU1gzWmVWWG40TkY4YmlvRVRGYWlsTzBOWWN3Z1QxUm5zNFBlbmpUdGFOdjkzdW11WmwzODlsSncxcFJPcHQ1SXc0dVVIdVE2ZmhwdWJmT1c2cnFvQ290Skk5QnhTcnpvaV80d2lwNlR3MFZWUXE0djY4S0lZNXlTdzZIUWE4WlpiU0xxcllmQWFIajYzeDh1bTBnZUhudVc00gHkAUFVX3lxTE1BZVFIdEZjQmRZR21yS2NEcVRua3JOOFMyWTBPbGNTcm9ZSExPWkF6OUI1RklHdDBSR09pNGllVFh5YUlkeVdIbk93aEQ3a3Vvc3lnSDZCcnBhdVFmN3lBQk1ldTBUUlVCQzhfZGhQckdyZi1KcF94b0xkUnp0bkxuNi16WFc0ZmUwUEVMd1lWZ0ZjNEJCS2pYdnI3ejlwajBfRG5wZ3lVc3dxVVF3WVBIZm1rT3hGNVRPUVNwOHdjZDg5YlI2R25OTDNoc3BfRVdCV0VqNWdVTWhseHRWak9nYUFEbA?oc=5",
+      "published": "2026-12-26T08:00:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.26,
+      "relevance": 14.55,
       "sources": [
         "Google Noticias UY"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "👕 De Brasil a Uruguay: mira las nuevas camisetas de la semana de Navidad",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORjd1a3hLMTdfVVBhZDlXeFFQSzN2SnFlMm5BbkRMeUZ4RFlxZEUxTTR0OUFFMkVVSWJURmpxU0wwc001SkJKLVQxajdFd0diWHNNaFpDTmYtZHpFOWhpc3hMMms3WDM2WW5uQVdTYmNaYXZtYU56cW4tMGxpUVJob3ktV0xZa1JzamJaYVVneEcxUy0xdnVwcmxDemdTS3pqM3RnYzZhNEZncy1MaWwweDQ5SXY?oc=5",
-      "published": "2026-12-26T12:13:20+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 17.6,
-      "sources": [
-        "Google Noticias UY"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "Uruguay — «Ahora nos toca a nosotros», el mensaje de Nochebuena del obispo de Mercedes",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVUtSVkN0SUdJNlVzWUlpUHhFdGFkaWZtUjNjWVhXUll4YXhIT2d0TGtLSGFveHp3bHdLbWdPMEwtdzZBcnFUSFZtbUlWa2hkZUJWQWppMVNjWW40QU1FZzBzWTk3UXRzc3BWTmx6dXJBSlFiWlYybmtOVlUyZmFaRUtYb1JZZUc0emlNUVpDcktwM3JPY2p0djNOUUZacjYwYTVkSmx4amw1MW5wbnFPYUhQRU5WMGRlY0hJbA?oc=5",
-      "published": "2026-12-26T11:51:33+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 17.46,
-      "sources": [
-        "Google Noticias UY"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "La Diaria",
-      "title": "Reforma electoral en Argentina: reglas de juego al paso",
-      "summary": "La reforma impulsada por Javier Milei modifica las condiciones de competencia de cara a 2027.En general, los partidos políticos pueden contar con varias vías para obtener una ventaja electoral. Se puede construir una mayoría social, ampliar una coalición política, mejorar la gestión de gobierno o...",
-      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/reforma-electoral-en-argentina-reglas-de-juego-al-paso/",
-      "published": "2026-12-26T04:25:00+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 15.57,
-      "sources": [
-        "La Diaria"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "La Diaria",
-      "title": "Un campo minado: por qué Alemania se plantea ilegalizar a la ultraderechista AfD y qué opciones tiene de lograrlo",
-      "summary": "La cámara regional del Parlamento alemán ha aprobado la creación de una comisión para evaluar una prohibición del partido ultra, que el canciller Merz rechaza; una ilegalización sería un proceso largo, incierto y con riesgos.La política, los medios y la ciudadanía de Alemania llevan años...",
-      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/un-campo-minado-por-que-alemania-se-plantea-ilegalizar-a-la-ultraderechista-afd-y-que-opciones-tiene-de-lograrlo/",
-      "published": "2026-12-26T04:20:00+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 15.54,
-      "sources": [
-        "La Diaria"
       ]
     }
   ]
