@@ -1,16 +1,59 @@
 {
-  "updated_at": "2026-12-26T01:53:57.466918+00:00",
+  "updated_at": "2026-12-26T15:57:24.397156+00:00",
   "articles": [
     {
       "category": "economia",
+      "source": "El País Eco",
+      "title": "Gobiernos ultras, recesión económica",
+      "summary": "Aunque los programas de estabilización macro sean necesarios, cuando son brutales arrastran a los países al impago",
+      "url": "https://elpais.com/economia/2026-12-26/gobiernos-ultras-recesion-economica.html",
+      "published": "2026-12-26T04:30:01+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/KH3NO57AHVD7BCWMC56TMKCOK4.jpg?auth=f5d0877c37737b2f0c85dfe47dc268a01291ddf46ebcf0e601675a99814f3753",
+      "coverage": 2,
+      "relevance": 27.1,
+      "sources": [
+        "El País Eco",
+        "Google Economía"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "El País Eco",
+      "title": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+      "summary": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
+      "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+      "published": "2026-12-26T15:19:50+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734",
+      "coverage": 1,
+      "relevance": 21.17,
+      "sources": [
+        "El País Eco"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "El País Eco",
+      "title": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+      "summary": "La sociedad de la familia Freire toma el control de la planta que traspasa la brasileña CSN",
+      "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+      "published": "2026-12-26T11:26:25+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/RJJS2LGRZNF4JKSXY6GN2AWZ6A.png?auth=48d8155e52a69ffcc9703b0ae8af29f650a850f2f20a08756176ad2669d44b21",
+      "coverage": 1,
+      "relevance": 19.71,
+      "sources": [
+        "El País Eco"
+      ]
+    },
+    {
+      "category": "economia",
       "source": "Google Economía",
-      "title": "Así se encuentra el precio del dólar este viernes 25 de diciembre de 2026 💰 https://mile.io/4k8H4Nw",
+      "title": "Ancap apela fallo que suspendió la exploración petrolera en aguas uruguayas",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZm9hbl9jY3d2SlBfOTBGbzRpTE02Y3NIOUtHNDg2ZG1Tbmd0WUpISHNtVm9oMVpmWGdYQzlfUktFQVpvR19mbXhhVThlZlZjUVRDdmdPUWo5cDFmblUwNDRkVTVJUS1nM3Zpb0JwVDVZYy1FWE5YYmlhR1hCbzRYMXdkbGF6bm5aUldHSzF4S3ppWGxHV3IyTXRKNHRkMHRSQ2RBODc4RnM0UGhaR3VwWWJBRUEydThsTzIxNjhqc3Y4UERMQ0oxdXBMeG1FVEY3UmVNSkdWTHloZWdNaWp6YQ?oc=5",
-      "published": "2026-12-26T01:09:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWlSZlNPblBMeXdtU0MtWXNLUWxQbWE4LWFBRzhWSzFSekFxNmpVOS02LU8tcDhqMnZUQVl6a0VSa2NsN3hCemEyMXFYaXpIeVo5eDBUYVFyZ0J5NWNyQVZUSlRmb2lHNDhQTF9YVm1wc3AwSXZ4S0oyd1U3S1NPZ2w0WWRlN2pJaHk2SzFhZTNZTlNUT1dvcFQyUVhCSUlRUG9obS1DZXg4TUhmTWwyb0dOUkpQcnRmeDlhRThB?oc=5",
+      "published": "2026-12-26T14:42:56+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.72,
+      "relevance": 18.53,
       "sources": [
         "Google Economía"
       ]
@@ -18,13 +61,13 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "¿Cuáles son las divisas más caras del mundo? No son el dólar ni el euro: así está el listado",
+      "title": "Los depósitos privados en dólares subieron en diciembre y tocaron su máximo desde la convertibilidad",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHJpdmVNUVd2b3NwSUNaMmd6R1VlQ0Uta3VCNVRxRVp2Mk5CeDd3SjJIRHJnUU1wbjhCTWE3Y0ZZeWR4RVBsVGRmclhtaFJTZU00LTBkeFFHWVNhNEFpLW1NazZjZ2pMakJHc2FiM216SDY1TzdIN1p5X1NiMkVOVDVsVmU0ZTk4OWVjSzQ1b0UwN0hiVTJ6elVhOTJWd1pIcVdId1ZiSlhNMU9QZHZ5VHRJaEwyUzJ1cnV1ejc1UDBXUdIB1gFBVV95cUxNNFVJSEhaVTJMVlY4OXJ2TlQ0a2k4dHZlcjZwMG1QcXRWdU9iNnNZdU5zUVM0bWVmNTRSOUdYMXJHMTN4dXN4MjgzVnpwOXNaV1R2RW9zQkhWVm5UdVY4bEloTmx6Tk53RWxRYU9SOGd6b0pMYjFCQkZ4M2NNRVdiaXlNWEFDdFlXMUl5U09GZVZjbUdsOHRVSkxuYTYxWkpEbExrbm9EQUJBeWxwcGNVNFZvbDlxb3plbDhhdURZajBTdC1qOV9NRkxxeXc5QjlsajVTaFln?oc=5",
-      "published": "2026-12-26T01:03:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZlZ2X2VoX2F2YkdVbDJmRUZpX0lPODR6czhyZTVWMFJRUEVxMEgzZHRIV1MzWVQ4bDRhVFVLUFF5SkZTc2FjU3BCTWFHOTdOQzZ5U2ZuSTRkakdTSTYzQ0RwWHp2OVZsaVNwcHUzbWlPbzFBdHJtZWoyNDRFcUE2VDhidGhFa0pTMlRXQUlkWXpIUDB0M2R0VUF4WmJRbzBmTXNTNHJwZTNvXzY5YVdSeHhqLS1pZGxaMFdPTVI4MEtheUhMczNr0gHMAUFVX3lxTE16MmE3ZlpTeWJXby1KSXVJMGxfV09pS1ZCODJlaGlmbDZWcmpHbVRnMkh1dnA0VlQzYmZFbW04d2lfN1gxVTZad3hwcmdHTS1mbVdCUlNiejhQQWVRS3M4Y0FObEd1ck5fWTBRNHVvdTdkbEk4Z202M3N3ZHhLWGJzaFlmbUZ4UV9jTjUzM3Z1M0xWNjR2OS11M0k2eWtKcU93SzZKd0E1eGE0bjVxUFNBR1FWdUpqSEc1OEZNeWR1YVdjNi1ZQlVGdDJobQ?oc=5",
+      "published": "2026-12-26T14:35:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.69,
+      "relevance": 18.48,
       "sources": [
         "Google Economía"
       ]
@@ -32,13 +75,13 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "#EnVideo| ​¿Estamos cerca del fin de la dualidad cambiaria en Venezuela? ​El economista @luisoliverosb pone el foco sobre la mesa: la verdadera estabilidad del bolívar no es un hecho aislado, sino que depende directamente de cómo evolucionen los ingresos petroleros. 📹 Cort. @Contrapuntove #EUVzla #ElUniversal",
+      "title": "💵 ¿Subió? Así amanece el precio del dólar en el tipo de cambio en México",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcUM3SXl3Q0xDQWNFbElYMlVVcG5GVmdLbjl6VTRwSW5PNFB3NURlM05SRTFiNFpoQmEyN0l1UkxZVHBoMGJNRDNUV2hpZWpPazZrWWlPdS1WZnVTekZCSjY1QjRqRkJwaFJjWGF2RWZvckRRZ1h0UEJyYlF3UGFmaENsOE9wWnQ4ck5IbVZqWUthSFg0eXpmQTFXa2x5bTdXVXg5cFZ6UGtMQ2hhekxZWVpfTVI1Qms0MG5YSHdsRjYtVVRXSXhpai1nMkRlTzFPQVpFODdKaS0?oc=5",
-      "published": "2026-12-26T00:23:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbUxjLVl0dm5OTjFjVWRVVV8yVjdNX2xRWDVRTmJNc2U3U19oNzR4aDBRUE9GQWpjNy0xakF2NGNPQ294YnZaNVRMU1dSUnl0M0xiQkd1TVg2YVRvb1FHYU1hLXE3VFE4UVRpRUxicDlLTkpCRlgtY3JyLVVIU3ktMWQ4Q1lGb05qcTY1Qm9va2w5WS1wbUhzNGtOYVJiSER6RnBkbUxQZFBTRk92TXVaMnFBOEZ3NU5KV21xNXZwWVNISDZuMm5IdnJzbk5sbFM3ZG9HVFpWYUlHdDJkSmNMS2J3RXFGZw?oc=5",
+      "published": "2026-12-26T14:18:43+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.43,
+      "relevance": 18.38,
       "sources": [
         "Google Economía"
       ]
@@ -46,13 +89,13 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "Cierre de mercados del 25 de diciembre de 2026: el dólar y los indicadores del día",
+      "title": "Cuánto cuesta el dólar HOY sábado 26 de diciembre 2026 | Tipo de cambio en México",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uSHNYSG1rcGh5Rkw4LXhMTy10elQxdWZ2VnMxNWxOb3NHblRJeW9NOXhjQ1RFQmluMDFjRXQzRENzeFh0R0g1N0lMMmpRRENFcUY5dGJ3WGQ0NnNkV3htY0FVQUlxVzlRRjRZOA?oc=5",
-      "published": "2026-12-25T22:34:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZlYtaExUb0dvSUQzZTBmV0ZydTI5TTZHRUxHcmgyVUZYME1Wb2RKRnVtN3pXSHg2XzhkR2tlOGRVRGtsQTM5UjBjYVM2ZnFWOUpHZTd0RHV3TWJqNEZwRVlKR0JBMlhPWl9xeEtaQmJoRS0xNEQxWjBLTjVRUDVJMGNZeGUxeUdMU1d1T3JsT19OVDNXc0JPSnln0gGaAUFVX3lxTFBpOUNBeUFPZjV2S3NPNmExMy1HTUQ3ZWhJVXpnc0lGTU95MDh4dmhOSllzbGhpdHRYRW82NjVDaTFmaUhnVHZpZ3lYZUppemNSRjJucGthYUxjVURfS2NKS2NEejAtby1TRHJLOXdXSWQ4bUp6cWo1SGlOem9KZ0FtZmFPcnhoX1hTTlNHYXZiU003Z3hJdks3RXc?oc=5",
+      "published": "2026-12-26T13:54:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.75,
+      "relevance": 18.23,
       "sources": [
         "Google Economía"
       ]
@@ -60,57 +103,30 @@
     {
       "category": "economia",
       "source": "Google Economía",
-      "title": "Milei y el “muro de dólares”: se preparan para lo peor",
+      "title": "Argentina 2027: entre el desafío de pagar la deuda y la dificultad de recuperar la confianza de los mercados",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmhNZXZpRFNrOHNrRG9uME5wRERZU2lJOFlkNm8xeHR2b2luVjc4ZGdKbjhLbzEyWHNoS0VQU2NMalI0c0R0TDliTk10dWtpNnFQQm9SeDc4aGxNMEVabnFNR2FEaVBnRmNaSTZGdWY4ak5icEs0cDRUS0NIa0cwSGd1MTFNT1FhZ0MwQWtsYzZMUHVDMUJJ?oc=5",
-      "published": "2026-12-25T20:50:40+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNjFrcGw2NUVka182a2VCRURtNDZITWwwODZQR2ZCampoMHZfdUJNcXNuY0pkLTFROUhiTHRfcmNHTURObnFlaG5YNFVXRTlSTDdqVmhoOXVfb3JQdkVZbE40Zlp0dzZfcG43M3FMVjZfeFBLc05uZm45T0RWSDZmOHpfdGxJajNTdVdfbGJPcFFkWkZNTnFCRnlvU1RrQVFrUXo2aDJDV1c3T3VZcHhBWk5uRUVsY1NiVDMzM3h2djZQM0UwSUJRSE8yNzQ0RTJZU0p6Yg?oc=5",
+      "published": "2026-12-26T12:28:30+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.1,
+      "relevance": 17.69,
       "sources": [
         "Google Economía"
       ]
     },
     {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "Dólar hoy en República Dominicana: cotización de cierre del 25 de diciembre",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS2JOdXc4Xzk2SDZ6U1l2V1ZtZXpZTG5sZHlsVmxTby1QcU5JTGRlem5WbW1vZGpNajFDUm1Ob2ZMSDF6VzdhSDJJeGdFN0g0Sk5kZHBoMmdscFBGRXBLSExuQ3FhV3h0WE9TMjg0R3p3SzZxVGZtcWF0d3A2RXVQUThKM3A4SndTZ21YOURVbXJyZ1JMcGFoNnM4bld0bmFIc2dfWGRnNjFlYnlQX0VkcG1rMmpjc0RFM2Y40gHWAUFVX3lxTFBlYTVobFBfUkJVN21GRVhGXzJiUHNhWWN4WmRJTU9sdGdnV2lCTHA2RmN6SXRIWVloRUFXc2JveE9Ma1JUNmtPWlZvU3dqZ0J5U0xzMEozVEpUdTJLQnRUVzYxVUdkdE1hUXJfdEtqV2FhamxqWlV2bk9ZZmloZjQzMzNFNjBLQzQ3MHlDWXhTdzVxNEJOTlB5bE5vQmg0VlFKdzhFRnRaVkczNi1MemFHdDBuaHh3WWd5LXBmMlhmcmNXY2NjOVVUWGNpTXcxUi1RZ0RPVFE?oc=5",
-      "published": "2026-12-25T19:01:00+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 16.42,
+      "category": "iglesia",
+      "source": "Vatican News",
+      "title": "Kulbokas: Termina la tregua en Ucrania, caen misiles sobre Kyiv",
+      "summary": "El nuncio apostólico en Ucrania describe a los medios vaticanos una capital sin agua, electricidad ni calefacción. A continuación, relata su visita a Zaporiyia, una ciudad que «sufre bombardeos constantes», incluso durante el alto el fuego: pasó la Nochebuena con la comunidad católica romana y...",
+      "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/kulbokas-tregua-en-ucrania-ha-terminado-hay-misiles-sobre-kiev.html",
+      "published": "2026-12-26T13:36:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/26/11/1798279916859.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "coverage": 2,
+      "relevance": 29.92,
       "sources": [
-        "Google Economía"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "Tendencias 2027 | Siete fuerzas que cambiarán las reglas de la inversión mundial",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc0xkRU9xY3FGdXZnalhCWllpbzVmT0doODBScERRZzhEZ0FqMzYzYXV1X0x2N2hTT1g2eDFSWXl6UHRtVGZ3NHB6YUJfdUJ6cWhFdFU1dVE2YnpTREFvQ09vZHEyS1RpQUZBU0NZdlU3VHkxMlhWRDNzTVQ1MFhvVWtXTldiZTZhZ1pqSVJOblh1aWRNQzlkalJVcTVnQXh3ekNZUF9NVV90aTgtempvZnZZMnhRalJrSzE5ZUc5SlgyVnM?oc=5",
-      "published": "2026-12-25T19:00:00+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 16.41,
-      "sources": [
-        "Google Economía"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "Dólar termina la semana de Navidad sobre los $1.016: los factores que marcaron el mercado cambiario",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdW9HVXVHVVFNem85UG9Wa3A2ZlFJcEFjQ3NpVjdOMlQtcTloVnM3aUplT3diQVI5ZUgwU255Yi1md01vdDNveEM2UmNvcDdnaFlqRnczZFUzR1NsdjRHZE5vMUxLbTd4Q256UWZMR0ZfaW9yS2tmN2NyN3dycjRuMVNucWxPWjU4dzViOFRNMEtLUFlmQm9tUXFnSzRzdjhmejdDOE9LOTZtNHBNbFZ3ektKSVZWZWV1UGJHNTRhcWdNOFM1Ym1sOXVmUVRLUy1JYy1UUVF2c0d0Zm56TFE?oc=5",
-      "published": "2026-12-25T18:50:51+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 16.36,
-      "sources": [
-        "Google Economía"
+        "Google Noticias",
+        "Vatican News"
       ]
     },
     {
@@ -122,7 +138,7 @@
       "published": "2026-12-25T11:02:00+00:00",
       "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/25/2026-12-25-natale-del-signore--benedizione-urbi-et-orbi/1798199260475.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 2,
-      "relevance": 25.23,
+      "relevance": 21.8,
       "sources": [
         "Aleteia",
         "Vatican News"
@@ -130,44 +146,58 @@
     },
     {
       "category": "iglesia",
-      "source": "Aleteia",
-      "title": "Misa de Navidad: León XIV advierte sobre una tecnología que se olvidaría del ser humano",
-      "summary": "Durante la misa de Navidad que celebró en el Vaticano el 25 de diciembre de 2026, León XIV se pronunció en contra de una sociedad dominada por la «eficiencia» y el «poder», y defendió la lógica «opuesta» de Dios. Desde la basílica vaticana, denunció el «desprecio» del que es objeto la persona...",
-      "url": "https://es.aleteia.org/2026/12/25/misa-de-navidad-leon-xiv-advierte-sobre-una-tecnologia-que-se-olvidaria-del-ser-humano/",
-      "published": "2026-12-25T16:35:10+00:00",
-      "image": null,
+      "source": "Vatican News",
+      "title": "México: Comunidades indígenas de Oaxaca entre desechos tóxicos y abusos",
+      "summary": "Adveniat, que apoya a organizaciones y asociaciones que defienden la dignidad humana, realizó un viaje a México antes de Navidad. Medios de comunicación del Vaticano también estuvieron presentes en Oaxaca y, en sus alrededores, en la montaña de basura donde durante cuarenta años se han acumulado...",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/mexico-indigenas-oaxaca-resisten-desechos-toxicos-abusos-advenia.html",
+      "published": "2026-12-26T13:52:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/img-8142.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 16.71,
+      "relevance": 20.02,
       "sources": [
-        "Aleteia"
+        "Vatican News"
       ]
     },
     {
       "category": "iglesia",
-      "source": "Aleteia",
-      "title": "Pastoral social, la obra de Cristo en medio del mundo",
-      "summary": "Una de las ramas más importantes de la pastoral de la Iglesia es la Pastoral Social. Sin embargo es en la que menos personas quieren apoyar por una sencilla razón: implica compromiso y donación de sí mismo. Y algo más profundo: encarar las necesidades del hermano sufriente. Por supuesto, no quiere...",
-      "url": "https://es.aleteia.org/2026/12/25/pastoral-social-la-obra-de-cristo-en-medio-del-mundo/",
-      "published": "2026-12-25T15:39:00+00:00",
-      "image": null,
+      "source": "Vatican News",
+      "title": "Condolencias de León XIV por el fallecimiento del cardenal Justin Rigali",
+      "summary": "El Papa envió un telegrama al arzobispo de Filadelfia, Nelson Jesús Pérez con motivo del fallecimiento del Purpurado acaecido ayer, 25 de diciembre. Rigali tenía 91 años.Leer todo",
+      "url": "https://www.vaticannews.va/es/papa/news/2026-12/condolencias-de-leon-xiv-por-el-fallecimiento-del-cardenal-justi.html",
+      "published": "2026-12-26T13:00:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/26/06.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 16.36,
+      "relevance": 19.69,
       "sources": [
-        "Aleteia"
+        "Vatican News"
       ]
     },
     {
       "category": "iglesia",
-      "source": "Aleteia",
-      "title": "Vaticano 2027: ¿Qué temas se vislumbran para el próximo año?",
-      "summary": "Al concluir el 2026, analizamos las claves que marcarán la agenda del Vaticano en 2027 y nos aventuramos en lo que el pontificado de León XIV podría traer durante el próximo año. Para sorpresa de todos, León XIV anunció el 13 de diciembre que crearía siete nuevos cardenales el 22 de febrero. Entre...",
-      "url": "https://es.aleteia.org/2026/12/25/vaticano-2027-que-temas-se-vislumbran-para-el-proximo-ano/",
-      "published": "2026-12-25T15:30:00+00:00",
-      "image": null,
+      "source": "Vatican News",
+      "title": "El Papa: Sigan el ejemplo de san Esteban para ser promotores de paz y diálogo",
+      "summary": "Este 26 de diciembre, después de rezar la oración mariana del ángelus en la fiesta de san Esteban, protomártir, el Papa León XIV dirigió sus saludos a los fieles y peregrinos de diversos países que se congregaron en la Plaza de san Pedro. A ellos, el Pontífice, los invitó a seguir el ejemplo de san...",
+      "url": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-sigan-el-ejemplo-de-san-esteban-para-ser-promotores-de.html",
+      "published": "2026-12-26T11:29:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/26/2026-12-26-angelus/1798283814448.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 16.3,
+      "relevance": 19.12,
       "sources": [
-        "Aleteia"
+        "Vatican News"
+      ]
+    },
+    {
+      "category": "iglesia",
+      "source": "Vatican News",
+      "title": "El Papa: La memoria de san Esteban nos enseña que Dios siempre saca el bien del mal",
+      "summary": "Este 26 de diciembre, fiesta de san Esteban, protomártir, el Papa León XIV dirigió la oración del ángelus desde la ventana del Palacio Apostólico. En su comentario al Evangelio del día, el Pontífice indicó que “su memoria nos enseña que Dios siempre saca el bien del mal y vence la culpa mediante el...",
+      "url": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leon-xiv-angelus-fiesta-san-esteban-protomartir-26-diciembr.html",
+      "published": "2026-12-26T11:05:00+00:00",
+      "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/26/12/1798284420577.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "coverage": 1,
+      "relevance": 18.97,
+      "sources": [
+        "Vatican News"
       ]
     },
     {
@@ -179,7 +209,7 @@
       "published": "2026-12-25T10:02:00+00:00",
       "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/25/2026-12-25-natale-del-signore--santa-messa-del-giorno/1798190511987.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 14.85,
+      "relevance": 11.8,
       "sources": [
         "Vatican News"
       ]
@@ -199,43 +229,15 @@
       ]
     },
     {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "Navidad en Ucrania: en tiempos de guerra, la gente se acerca a los sacerdotes",
-      "summary": "En la ciudad ucraniana, duramente castigada por los ataques rusos antes de la tregua navideña, la vida de las comunidades no se detiene. En Nochebuena, el obispo greco-católico Vasyl Tuchapets habla del sufrimiento de la población, a la que el Papa, a través del limosnero apostólico, envía...",
-      "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/navidad-en-ucrania-obispo-en-tiempos-de-guerra-jarkov.html",
-      "published": "2026-12-24T11:02:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "coverage": 1,
-      "relevance": 11.8,
-      "sources": [
-        "Vatican News"
-      ]
-    },
-    {
-      "category": "iglesia",
-      "source": "Vatican News",
-      "title": "Cárceles: en Livorno, el arte de los pesebres que hace sentir libres",
-      "summary": "La iniciativa surgió hace cuatro años cuando trasladaron a la provincia toscana, desde Asti, a un recluso que se había destacado por sus habilidades artísticas. El Garante municipal Solimano: «No es solo un taller de pasatiempo, sino una oportunidad de encuentro y relación para los reclusos».Leer...",
-      "url": "https://www.vaticannews.va/es/mundo/news/2026-12/carceles-livorno-el-arte-de-los-pesebres-que-hace-sentir-libres.html",
-      "published": "2026-12-24T10:53:00+00:00",
-      "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/photo-2026-12-14-12-21-51-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "coverage": 1,
-      "relevance": 11.8,
-      "sources": [
-        "Vatican News"
-      ]
-    },
-    {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
-      "summary": "Cada vez somos padres y madres más tarde. Y eso si llegamos a serlo algún día, claro. El fenómeno está requeteestudiado y afecta a países de todo el globo, desde la lejana Corea del Sur o Japón a buena parte de Europa o Estados Unidos. Sin embargo, los estudios que analizan la edad a la que hombres...",
-      "url": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
-      "published": "2026-12-25T19:00:26+00:00",
-      "image": "https://i.blogs.es/90d82b/ekaterina-shakharova-l4nwl3195u0-unsplash/1024_2000.jpeg",
+      "title": "Motorola Edge 70 Plus, análisis: la batería y la pantalla lo son casi todo, para bien y para mal",
+      "summary": "La gama media es un caramelo envenenado: es la franja de precios favorita de quienes se compran un móvil en España, pero hay tantos modelos que se corre el riesgo de ser uno más. No diferenciarse. A veces, ni siquiera del catálogo de tu propia marca. No obstante, también hay premio para el ganador,...",
+      "url": "https://www.xataka.com/analisis/motorola-edge-70-plus-analisis-caracteristicas-precio-especificaciones",
+      "published": "2026-12-26T15:00:30+00:00",
+      "image": "https://i.blogs.es/fd30ef/img_6924-2/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 17.92,
+      "relevance": 20.14,
       "sources": [
         "Xataka"
       ]
@@ -243,13 +245,13 @@
     {
       "category": "tecnologia",
       "source": "Genbeta",
-      "title": "Calculan cuánto cuesta poner la calefacción cinco horas al día: diferencia de casi 100 euros según el sistema utilizado",
-      "summary": "Dado el frío que está haciendo en diferentes zonas de España este mes de diciembre, hay que pensar en utilizar algún tipo de calefacción. Por ello, el comparador energético Selectra ha realizado una estimación del coste de esta calefacción en una única habitación durante 30 días, entre las 6 y las...",
-      "url": "https://www.genbeta.com/vivienda/calculan-cuanto-cuesta-poner-calefaccion-cinco-horas-al-dia-diferencia-casi-100-euros-sistema-utilizado",
-      "published": "2026-12-25T18:30:32+00:00",
-      "image": "https://i.blogs.es/ba64b4/radiador/1024_2000.jpeg",
+      "title": "Luisa, agricultora en un pueblo de Murcia que gana hasta 1.400 € al mes: “El piso más caro te vale 450 euros y tiene tres o cuatro habitaciones”",
+      "summary": "Luisa abandonó Honduras y llegó a España. Fue un consejo de sus amigos el que hizo que acabase trabajando en el sector agrícola. Le habían comentado que había oportunidades laborales en el campo en Jumilla (Murcia). En una entrevista publicada por Quique Vasquez, calculaba que con trabajar de lunes...",
+      "url": "https://www.genbeta.com/protagonista/luisa-agricultora-pueblo-murcia-que-gana-1-400-eur-al-mes-piso-caro-te-vale-450-euros-tiene-tres-cuatro-habitaciones",
+      "published": "2026-12-26T15:30:28+00:00",
+      "image": "https://i.blogs.es/3586d9/luisa-agricultora/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 17.43,
+      "relevance": 20.03,
       "sources": [
         "Genbeta"
       ]
@@ -257,69 +259,69 @@
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "Aurora Depares, dueña del videoclub más antiguo de España: \"Yo soy una persona muy testaruda y me gusta mucho lo que hago\"",
-      "summary": "Hubo un tiempo en el que los videoclubs se encontraban entre los lugares más visitados de cualquier ciudad o pueblo. Ya no es solamente que para muchos fuesen el único lugar en el que podían conseguir las películas que no podían ver en el cine, es que incluso llegaban a convertirse en un sitio de...",
-      "url": "https://www.xataka.com/cine-y-tv/aurora-depares-duena-videoclub-antiguo-espana-yo-soy-persona-muy-testaruda-me-gusta-mucho-que-hago",
-      "published": "2026-12-25T17:30:24+00:00",
-      "image": "https://i.blogs.es/830ef8/img/1024_2000.jpeg",
+      "title": "China renueva la estación de Nanjing en menos de siete horas: más de 4.000 obreros para repetir su hazaña de 2018",
+      "summary": "Lo de China con la construcción de infraestructuras a veces no son meros trabajos de albañilería sino algo parecido a la natación sincronizada, pero aplicado a la obra. Y para muestra, una que acaba de terminar hace apenas un par de días. Bueno, acaba de terminar y también acaba de empezarla,...",
+      "url": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
+      "published": "2026-12-26T14:30:00+00:00",
+      "image": "https://i.blogs.es/639afb/obras-ferroviarias-con-maquinaria-pesada/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 17.35,
+      "relevance": 19.95,
       "sources": [
         "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Genbeta",
-      "title": "La calefacción por suelo radiante está bien, pero los expertos en climatización coinciden: cada vez más casas están cambiando al sistema de calentar paredes para mantener el calor",
-      "summary": "Uno de los inconvenientes de instalar suelo radiante en una vivienda antigua es que, además de tener que intervenir sobre el pavimento, en ocasiones se pierde altura en las habitaciones. Esto puede obligarnos incluso a modificar las puertas de casa. Hay otra forma de aprovechar el mismo principio...",
-      "url": "https://www.genbeta.com/hogar/calefaccion-suelo-radiante-esta-bien-expertos-climatizacion-coinciden-cada-vez-casas-estan-cambiando-al-sistema-calentar-paredes-para-mantener-calor",
-      "published": "2026-12-25T17:00:30+00:00",
-      "image": "https://i.blogs.es/9778f9/calefaccion/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 16.87,
-      "sources": [
-        "Genbeta"
       ]
     },
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "\"Estábamos abocados al cierre\": las mercerías y ferreterías que han sobrevivido gracias a 700.000 seguidores en Instagram",
-      "summary": "Desde 1942, La Crisálida vende botones, hilos, agujas y todo tipo de artículos de mercería en A Coruña. Esta tienda centenaria tiene hoy un escaparate que va mucho más allá de las calles de Galicia: más de 818.000 personas siguen sus vídeos en redes sociales, donde su propietario, Ramón Santos,...",
-      "url": "https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram",
-      "published": "2026-12-25T16:00:26+00:00",
-      "image": "https://i.blogs.es/518a21/photo-1755857390534-51328c2ff92f/1024_2000.jpeg",
+      "title": "La NASA puso en pausa su estación lunar y Europa se ha cansado de esperar: la ESA han cancelado uno de sus módulos y reubicará lo que ya se había construido",
+      "summary": "Cuando se desarrolló una primera estrategia para llevar a los astronautas del programa Artemis a la Luna, esta incluía una especie de estación de servicio. Igual que cuando realizamos un viaje largo en coche paramos para estirar las piernas, los astronautas iban a hacer escala en una estación...",
+      "url": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
+      "published": "2026-12-26T14:00:29+00:00",
+      "image": "https://i.blogs.es/733082/gateway/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 16.79,
+      "relevance": 19.77,
       "sources": [
         "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Genbeta",
-      "title": "El hijo de Clint Eastwood visita el cementerio Sad Hill de Burgos donde su padre grabó 'El bueno, el feo y el malo'",
-      "summary": "En 1966 se levantaron unas 5.000 tumbas ficticias en un valle de la provincia de Burgos para rodar una de las escenas más recordadas de la historia del western. Sesenta años después, el cementerio de Sad Hill ha recibido una visita muy especial: la de Kyle Eastwood, hijo de uno de los tres...",
-      "url": "https://www.genbeta.com/actualidad/hijo-clint-eastwood-visita-cementerio-sad-hill-burgos-donde-su-padre-grabo-bueno-feo-malo",
-      "published": "2026-12-25T16:00:26+00:00",
-      "image": "https://i.blogs.es/a428b9/clint-eastwood-hijo/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 16.49,
-      "sources": [
-        "Genbeta"
       ]
     },
     {
       "category": "tecnologia",
       "source": "Xataka",
-      "title": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
-      "summary": "Las cenas de empresa, la Nochebuena y la Nochevieja (y alguna tardebuena también) suelen dejar a la mañana siguiente una serie de síntomas muy característicos como el cansancio, el dolor de cabeza o la sed. Sin embargo, hay un síndrome realmente interesante que aparece en estas fechas tan señaladas...",
-      "url": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
-      "published": "2026-12-25T15:00:31+00:00",
-      "image": "https://i.blogs.es/06b156/corazonn/1024_2000.jpeg",
+      "title": "Mientras Aragón se llena de centros de datos, Barcelona los frena en seco: un año para pensar dónde le caben",
+      "summary": "Son una de las construcciones más polémicas y, a la vez, más prolíficas y en el estado español hay unos cuantos y otros tantos que están por llegar en los próximos meses. Pero ni están distribuidos de forma uniforme ni todas las comunidades autónomas tienen tan claro como Aragón que les interesan....",
+      "url": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
+      "published": "2026-12-26T13:30:27+00:00",
+      "image": "https://i.blogs.es/2a81ff/arturo-martinez-milmgfafxvc-unsplash/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 16.42,
+      "relevance": 19.58,
+      "sources": [
+        "Xataka"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
+      "summary": "El acercamiento entre Reino Unido y la Unión Europea tras años de desencuentros por el Brexit se ha encontrado con un obstáculo un tanto inesperado: el coste de cursar estudios universitarios en el país. Y es que, mientras ambos bloques han logrado avances en reuniones recientes en temas como la...",
+      "url": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
+      "published": "2026-12-26T13:00:37+00:00",
+      "image": "https://i.blogs.es/015ab0/europa-ha-encontrado-un-motivo-para-reconciliarse-con-reino-unido-que-los-hijos-de-sus-ricos-estudien-en-oxford-mas-barato/1024_2000.jpeg",
+      "coverage": 1,
+      "relevance": 19.4,
+      "sources": [
+        "Xataka"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "Subirnos al nuevo Lepas L6 Súper Híbrido nos deja una cosa muy clara: sólo la Unión Europea puede frenar a la hermana de Omoda",
+      "summary": "2026 será recordado como un año clave en la expansión de Chery. El grupo chino ha puesto en la calle tantos Omoda y Jaecoo que, junto a BYD y MG, es uno de los principales causantes de que la Unión Europea haya puesto pie en pared y levantara cupos a los híbridos llegados desde el país asiático. A...",
+      "url": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
+      "published": "2026-12-26T12:00:35+00:00",
+      "image": "https://i.blogs.es/d9bce8/img_3504/1024_2000.jpeg",
+      "coverage": 1,
+      "relevance": 19.02,
       "sources": [
         "Xataka"
       ]
@@ -327,13 +329,13 @@
     {
       "category": "tecnologia",
       "source": "Genbeta",
-      "title": "En 2007, los restaurantes de Florida comenzaron a devolver las conchas de ostras al mar en lugar de desecharlas en vertederos: 20 años después, los buceadores encuentran arrecifes repletos de cangrejos y peces",
-      "summary": "En 2005, la Agencia de Protección Ambiental de Estados Unidos detectó uno de los problemas que dificultaban la recuperación de las ostras en la bahía de Pensacola, en Florida. Estos moluscos necesitaban superficies duras a las que adherirse durante sus primeras etapas de desarrollo. Parte de la...",
-      "url": "https://www.genbeta.com/actualidad/2007-restaurantes-florida-comenzaron-a-devolver-conchas-ostras-al-mar-lugar-desecharlas-vertederos-20-anos-despues-buceadores-encuentran-arrecifes-repletos-cangrejos-peces",
-      "published": "2026-12-25T15:00:31+00:00",
-      "image": "https://i.blogs.es/4e0c9c/ostras/1024_2000.jpeg",
+      "title": "Olvídate de poner la calefacción a 19° para ahorrar: los expertos en climatización confirman cómo debes configurar el termostato",
+      "summary": "Si trabajas desde casa en horario de mañana y por la tarde sales de ella, podrías tener tu termostato pidiendo calor cuando esté vacía. ¿Cómo optimizar el uso de la calefacción? A continuación te explicamos algunas recomendaciones para usarla eficientemente. Estas sugerencias vienen de Nick Barber...",
+      "url": "https://www.genbeta.com/vivienda/olvidate-poner-calefaccion-a-19-para-ahorrar-expertos-climatizacion-confirman-como-debes-configurar-termostato",
+      "published": "2026-12-26T12:30:26+00:00",
+      "image": "https://i.blogs.es/ee90a0/termostato/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 16.12,
+      "relevance": 18.91,
       "sources": [
         "Genbeta"
       ]
@@ -341,13 +343,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Un tipo de palabra",
-      "summary": "Así vienen los periódicos deportivos de este sábado 26 de diciembre de 2026.",
-      "url": "https://www.marca.com/futbol/album/2026/12/25/portadas-dia.html",
-      "published": "2026-12-25T22:52:25+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/25/6b2ef35d78f1d.jpeg",
+      "title": "Y en plena crisis mayúscula Pochettino se acuerda... ¡del Espanyol!",
+      "summary": "El técnico argentino recordó cómo se salvaron en su primera experiencia en los banquillos",
+      "url": "https://www.marca.com/futbol/premier-league/2026/12/26/pochettino-apela-espanyol-creer-salvacion-manchester-united.html",
+      "published": "2026-12-26T15:49:34+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fe1e9c9490.jpeg",
       "coverage": 1,
-      "relevance": 19.37,
+      "relevance": 20.45,
       "sources": [
         "Marca"
       ]
@@ -355,13 +357,69 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "La increíble cantidad de gente que rodea a Lamine e Inés en Abu Dhabi",
+      "title": "Van der Poel sangra en Gavere para mantener su dominio sobre el barro",
+      "summary": "El neerlandés, tras caerse a dos vueltas del final, sufrió ante un gran Thibau Nys y solo lo doblegó por pundonor en el último giro para ganar con once segundos de margen",
+      "url": "https://www.marca.com/ciclismo/2026/12/26/der-poel-sangra-gavere-mantener-dominio-sobre-barro.html",
+      "published": "2026-12-26T15:30:23+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fdc6f5eb93.jpeg",
+      "coverage": 1,
+      "relevance": 20.33,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "Llull: \"Antes de cada Clásico, los equipos se resetean\"",
+      "summary": "El capitán del Madrid avisa de la peligrosidad de un Barça herido por los malos resultados",
+      "url": "https://www.marca.com/baloncesto/acb/2026/12/26/llull-casa-clasico-equipos-resetean.html",
+      "published": "2026-12-26T14:31:26+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fcf584f52f.jpeg",
+      "coverage": 1,
+      "relevance": 19.96,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "El estreno de Harry Potter supera al de la primera película: 2,7 millones de espectadores la vieron en Navidad",
+      "summary": "El 87 % de los suscriptores británicos de HBO Max vio el estreno",
+      "url": "https://www.marca.com/tiramillas/series/2026/12/26/estreno-harry-potter-supera-primera-pelicula-total-2-7-millones-espectadores-vieron-navidad.html",
+      "published": "2026-12-26T14:29:02+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fcf0789ccb.jpeg",
+      "coverage": 1,
+      "relevance": 19.95,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "El Boxing Day empieza con el regalo de la temporada",
+      "summary": "Los 'villanos', quintos, encadenan ya 13 partidos sin perder en la Liga inglesa",
+      "url": "https://www.marca.com/futbol/premier-league/cronica/2026/12/26/regalo-envenenado-gruev-brinda-feliz-navidad-aston-villa-emery.html",
+      "published": "2026-12-26T14:24:41+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fce03b54c1.jpeg",
+      "coverage": 1,
+      "relevance": 19.92,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "Amaral y su vínculo con el fútbol de su querida Zaragoza",
       "summary": "",
-      "url": "https://www.marca.com/futbol/barcelona/2026/12/25/increible-multitud-gente-rodea-lamine-e-ines-abu-dhab-video.html",
-      "published": "2026-12-25T22:10:14+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/25/i54LI1hBkNDtmJ2MQ.jpeg",
+      "url": "https://www.marca.com/tiramillas/musica/2026/12/26/amaral-vinculo-futbol-querida-zaragoza-video.html",
+      "published": "2026-12-26T14:20:09+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/i6TfQ1hBykccxdqu5.jpeg",
       "coverage": 1,
-      "relevance": 19.1,
+      "relevance": 19.89,
       "sources": [
         "Marca"
       ]
@@ -369,27 +427,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Los Celtics aniquilan a los Heat y mandan un mensaje a la NBA",
-      "summary": "Tatum lidera una máquina muy bien engrasada que logra la segunda mayor paliza en Navidad",
-      "url": "https://www.marca.com/baloncesto/nba/2026/12/25/celtics-aniquilan-heat-mandan-mensaje-nba.html",
-      "published": "2026-12-25T22:03:33+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/25/6b2ee12a4ed27.jpeg",
-      "coverage": 1,
-      "relevance": 19.06,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "La foto que ha disparado la ilusión del madridismo",
+      "title": "¿Sabías que tu mes de nacimiento puede influir en tu camino hacia el fútbol profesional?",
       "summary": "",
-      "url": "https://www.marca.com/futbol/real-madrid/2026/12/25/foto-disparado-ilusion-madridism-video.html",
-      "published": "2026-12-25T21:18:39+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/25/i52EM1hBjnwE4LpBV.jpeg",
+      "url": "https://www.marca.com/futbol/2026/12/26/sabias-mes-nacimiento-influir-camino-futbol-profesional-video.html",
+      "published": "2026-12-26T14:18:55+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/i6TuA1hByZl0qXYCB.jpeg",
       "coverage": 1,
-      "relevance": 18.78,
+      "relevance": 19.88,
       "sources": [
         "Marca"
       ]
@@ -397,57 +441,30 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "El fútbol tiene un problema con los nacidos en diciembre",
-      "summary": "Las cinco grandes ligas europeas cuentan con 293 futbolistas nacidos en enero y sólo 158 en diciembre: la ciencia explica cómo las canteras pueden estar dejando escapar talento",
-      "url": "https://www.marca.com/futbol/2026/12/25/futbol-problema-nacidos-diciembre.html",
-      "published": "2026-12-25T20:57:11+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/25/6b2e4ceccdac5.png",
-      "coverage": 1,
-      "relevance": 18.65,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "La increíble tradición navideña de un equipo de la NCAA: punto 10... y pasa esta locura",
+      "title": "¿Sabías que el Boxing Day no tiene nada que ver con el boxeo?",
       "summary": "",
-      "url": "https://www.marca.com/baloncesto/2026/12/25/increible-tradicion-navidena-equipo-ncaa-invasion-cancha-pleno-part-video.html",
-      "published": "2026-12-25T20:45:31+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/25/i4_hI1hBj7TKF46f6.jpeg",
+      "url": "https://www.marca.com/futbol/premier-league/2026/12/26/sabias-boxing-day-ver-box-video.html",
+      "published": "2026-12-26T14:18:12+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/YQ5m.jpeg",
       "coverage": 1,
-      "relevance": 18.57,
+      "relevance": 19.88,
       "sources": [
         "Marca"
       ]
     },
     {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "Del dinero de los jeques a los gigantes de Wall Street",
-      "summary": "",
-      "url": "https://www.marca.com/futbol/2026/12/25/dinero-jeques-gigantes-wall-street-video.html",
-      "published": "2026-12-25T20:21:32+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/25/i4_761hBizbZOqd2i.jpeg",
-      "coverage": 1,
-      "relevance": 18.42,
+      "category": "belico",
+      "source": "France 24",
+      "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+      "summary": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla...",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
+      "published": "2026-12-26T03:05:15+00:00",
+      "image": "https://s.france24.com/media/display/c099e066-00d8-11f2-be73-216aed18483f/w:1024/p:16x9/buque-de-guerra-de-Estados-Unidos-frente-a-las-costas-de-Cuba.jpg",
+      "coverage": 2,
+      "relevance": 25.97,
       "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "MadCup, el gigante del deporte base que genera tanto dinero como la NFL en Madrid",
-      "summary": "El proyecto dejó un impacto económico de 89 millones de euros en 2026 y prepara su propio Mundial de fútbol aprovechando la cita de 2030",
-      "url": "https://www.marca.com/sport-business/2026/12/25/madcup-gigante-deporte-base-genera-tanto-dinero-nfl-madrid.html",
-      "published": "2026-12-25T20:00:31+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/25/6b2ecb5a85c48.jpeg",
-      "coverage": 1,
-      "relevance": 18.29,
-      "sources": [
-        "Marca"
+        "France 24",
+        "Google Noticias"
       ]
     },
     {
@@ -459,7 +476,7 @@
       "published": "2026-12-26T01:11:14+00:00",
       "image": "https://s.france24.com/media/display/78eba698-00c7-11f2-a03a-93f4f5b28d02/w:1024/p:16x9/2b87c798971b48e5952ca893aba6c088e30621a0w.jpg",
       "coverage": 2,
-      "relevance": 30.53,
+      "relevance": 25.26,
       "sources": [
         "France 24",
         "Google Noticias"
@@ -468,168 +485,97 @@
     {
       "category": "belico",
       "source": "France 24",
-      "title": "Finlandia: el objeto volador derribado era \"probablemente\" un misil ruso cargado de explosivos",
-      "summary": "El objeto volador derribado el pasado 23 de diciembre en el centro de Finlandia era \"probablemente\" un misil de crucero ruso que transportaba explosivos, declaró este 25 el presidente finlandés, quien añadió que, por el momento, nada indicaba que se tratara de un acto deliberado dirigido contra el...",
-      "url": "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
-      "published": "2026-12-25T20:45:31+00:00",
-      "image": "https://s.france24.com/media/display/157a36be-00a0-11f2-a7ab-b345180e84f4/w:1024/p:16x9/ES-20261225-140853-141043-CS.jpg",
-      "coverage": 2,
-      "relevance": 28.87,
+      "title": "Un buque de guerra de EE. UU. es avistado frente a las costas de Cuba en medio de la presión de Washington",
+      "summary": "El avistamiento del buque de guerra USS Hershel \"Woody\" Williams frente a la provincia cubana de Las Tunas reavivó las especulaciones sobre el despliegue militar de Estados Unidos en el Caribe. El Comando Sur estadounidense confirmó que realiza ejercicios marítimos y anfibios en la región,...",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
+      "published": "2026-12-26T14:25:43+00:00",
+      "image": "https://s.france24.com/media/display/c099e066-00d8-11f2-be73-216aed18483f/w:1024/p:16x9/buque-de-guerra-de-Estados-Unidos-frente-a-las-costas-de-Cuba.jpg",
+      "coverage": 1,
+      "relevance": 20.23,
       "sources": [
-        "France 24",
+        "France 24"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "Google Noticias",
+      "title": "Al menos dos mujeres muertas y 24 heridos por restos de un misil hutí interceptado en Riad",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRi1PeFRidU8tb1UzMzYwSVB6eXBFekVlNExWYjZBWDRZZGI5dDFZV0ZIbC1ZX3pLdDVER3ZwRk5hNFllSUlieS1xM0VyNXNfS2lMd3hmdVBDd3Azb0xQeVQzbGhCLW81bW1pX0hYZllCYW1MajhITXN2M2l5RnF1MnFOUzk0ak84TU1lWXFQRkgwbjJBTHJmcU1mYlpEbk5TV1pKOTdUMHNmUXZVckhZVGJWWdIBswFBVV95cUxObFM2dkdLbk9UdUR6UnZqdEpGWnlfdDl6a1QxTkYwOVpfYi1oNnRnVHRudmN5NjFXQS1PNDBDZzdkV2ZodklxQjFDQUtQU3FXeV9aX2tLaS1hdXRfOHpxN19EWDBiYVhiamZMNFhvWlZGLTBsd1p4eVJ1bnJsSUNsenl0dEFBUFNGcE00aE9YakMtdmU3TUVPTDVvMG8wdlcxaUF1YXhoMDVtXzNITS1aNE1FSQ?oc=5",
+      "published": "2026-12-26T15:35:53+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.87,
+      "sources": [
         "Google Noticias"
       ]
     },
     {
       "category": "belico",
-      "source": "France 24",
-      "title": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
-      "summary": "Los palestinos de Gaza se despertaron este 25 de diciembre ante un panorama de destrucción después de que los ataques aéreos israelíes alcanzaran tres lugares del territorio. Los residentes afirmaron que se les había advertido la noche anterior que evacuaran esas zonas. Los residentes evacuaron las...",
-      "url": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
-      "published": "2026-12-26T01:34:51+00:00",
-      "image": "https://s.france24.com/media/display/7f8539a8-00ca-11f2-82c1-c96e65c7c051/w:1024/p:16x9/Captura-de-pantalla-2026-12-25-a-la-s-8-19-26-p-m.png",
+      "source": "Google Noticias",
+      "title": "Rusia ataca Kiev tras el alto el fuego de Navidad, deja un muerto",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvYng1M25LVlp1OHRFQ1RmUTM3YVF2TGJtcnNFc3N4OVRZVG0xdXFHUXVKZlBmZ0drbDZiWklkQUc1aVRRRXRUbnZlRW5zRHhoQkFkc0ZkN205aVp3LURLVEp6c2ctSVNvUzh4aVBRem5zYzNr0gF0QVVfeXFMTjItdW5YVHJhZVZhbXNiMlhOcE8xOTVWSVdRc3RTZ05DblZVSkM2QW9SN2Rma1BocmxuckdsaTF3WEhHLWRoQ09DcEIwOTJheTBPMVliY2l1Y0xnbUp2RGNvemJrMnMybGZNVURxUWlkbEFyOFM?oc=5",
+      "published": "2026-12-26T14:50:46+00:00",
+      "image": null,
       "coverage": 1,
-      "relevance": 20.68,
+      "relevance": 18.58,
       "sources": [
-        "France 24"
+        "Google Noticias"
       ]
     },
     {
       "category": "belico",
-      "source": "France 24",
-      "title": "Ucrania celebra la Navidad bajo una tregua marcada por la desconfianza",
-      "summary": "Estrellas de colores, trajes tradicionales y villancicos llenaron las calles de Kiev en una Navidad marcada por la tregua de 48 horas entre Rusia y Ucrania, impulsada por Donald Trump, que finalizó a la medianoche del 26 de diciembre, hora local. Pese a la relativa calma del cese al fuego, la...",
-      "url": "https://www.france24.com/es/video/20261226-ucrania-celebra-la-navidad-bajo-una-tregua-marcada-por-la-desconfianza",
-      "published": "2026-12-26T00:26:22+00:00",
-      "image": "https://s.france24.com/media/display/74318050-00bd-11f2-b832-b345180e84f4/w:1024/p:16x9/ES-20261225-183137-183326-CS.jpg",
+      "source": "Google Noticias",
+      "title": "Gaza registra más de 6.500 abortos espontáneos en nueve meses por las consecuencias de la guerra",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdW9NSS1PQU1zMTBTSjlwWmNvR2wtSXZ4N1pWVjhmSWMyRHZDeld1bTBaMFhhTlE2bVJGS1JYQVJ0S19yRGJUenFUZkI3TG1yX2l2YUVha09lNVdONWlxbFVDVnU2M3FVRFY5UV9vOWZzWXVOc0VBTTMxbjhhclBISE5DbXpVYkdsaXBpSlBFbm4zbk1mR3ZidXktU2VfMFVkb2lRXzlpbjNHY3g1TnRCOVRvaHYtOVBla1VTVTZtZjBuWkNuRHQxdnNZQkI2cUtYZDV1XzhGbTMzaFRZ?oc=5",
+      "published": "2026-12-26T14:12:51+00:00",
+      "image": null,
       "coverage": 1,
-      "relevance": 20.25,
+      "relevance": 18.35,
       "sources": [
-        "France 24"
+        "Google Noticias"
       ]
     },
     {
       "category": "belico",
-      "source": "France 24",
-      "title": "Finlandia convoca al embajador ruso tras una violación “grave y anómala” de su espacio aéreo",
-      "summary": "El Ministerio de Asuntos Exteriores de Finlandia convocó este viernes 25 de diciembre al embajador de Rusia para tratar la violación “grave y excepcional” del espacio aéreo del país ocurrida a principios de esta semana, en la que un caza finlandés derribó un objeto que se cree que era un misil de...",
-      "url": "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
-      "published": "2026-12-25T20:56:06+00:00",
-      "image": "https://s.france24.com/media/display/cfdc5b84-009d-11f2-86a1-b345180e84f4/w:1024/p:16x9/2026-12-23T151603Z-1838488064-RC2QDPAITJZ3-RTRMADP-3-FINLAND-SECURITY-DRONE.jpg",
+      "source": "Google Noticias",
+      "title": "Rusia lanza un ataque mortal con misiles balísticos contra Ucrania justo después de que termine el alto el fuego de Navidad",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFNUUlZ2RDJIbm9pSE5tcW1vNFdxRUV4Q25Zd0thOVZXa21lOWczbXV0QVhsUVRrOGFiUk1HNUw0enJCYW9tdklwUWM5TnhDWW85czFxT0xueTRoNUFRTGxkV0hXMDY2aVVJOEpHQmtVWEdQV3QtZGNNOGFaWHRqekt3b0NJSVhE?oc=5",
+      "published": "2026-12-26T13:06:43+00:00",
+      "image": null,
       "coverage": 1,
-      "relevance": 18.94,
+      "relevance": 17.93,
       "sources": [
-        "France 24"
+        "Google Noticias"
       ]
     },
     {
       "category": "belico",
-      "source": "France 24",
-      "title": "Wilmar Roldán: \"León XIV dio un mensaje centrado en exaltar la dignidad humana\"",
-      "summary": "Desde la plaza de San Pedro, el sumo pontífice impartió su tradicional bendición 'urbi et orbi', en la que pidió por la paz y evocó el sufrimiento de las poblaciones inmersas en los conflictos de Gaza, Sudán y Ucrania. Además, hizo énfasis en el cese de la violencia entre los jóvenes del mundo. El...",
-      "url": "https://www.france24.com/es/video/20261225-wilmar-rold%C3%A1n-le%C3%B3n-xiv-dio-un-mensaje-centrado-en-exaltar-la-dignidad-humana",
-      "published": "2026-12-25T20:44:00+00:00",
-      "image": "https://s.france24.com/media/display/f176b220-009e-11f2-95f4-93f4f5b28d02/w:1024/p:16x9/ES-20261225-140410-140813-CS.jpg",
+      "source": "Google Noticias",
+      "title": "Fin de la tregua por Navidad: Rusia retomó los bombardeos letales en Ucrania",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFAtODNjMVpNUUlwWWNZWENwNWxiLVhsOV9lWmg5d1BRbGpyRTFxUWJuWnNEdEkxWmtsSEhHRGNaQ244SC1KbWdwWEV6TTZXdXlaRk5nVXZqX0dWS18wVWNYbE1scE5HbVdESDNpdDhlU1ZvYi1tS29vMmV6QlJuaV9qOXpBb3NINXAzbGdPSG5heHVyeDJhRVZxRklxX1pYQkHSAacBQVVfeXFMUEowckQ1UU94amU3OGdLbTZpVURUSFBiY3VzOVdtdWVzVndudmFrcE9memExUFkxMWZGQUtpalo3U2VnUHZ4cGlGZk9GQkl4bkc0SGJfWVFOUnFObFVydFZpYUNvOFVzRG9nVFBWZy1nSTgyaHJrQ0hmRTZXblI0X0ctdVJwUWdXbTY2b0ZrUERiWlp6bkkzdEk1cHJwQ3pGakNPQWlNakE?oc=5",
+      "published": "2026-12-26T12:59:00+00:00",
+      "image": null,
       "coverage": 1,
-      "relevance": 18.86,
+      "relevance": 17.88,
       "sources": [
-        "France 24"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "Fieles en San Pedro reciben con optimismo el llamado a la paz de León XIV",
-      "summary": "El papa León XIV pronunció su tradicional discurso del día de Navidad en la plaza de San Pedro. Con un llamado a la paz, lamentó el sufrimiento de los niños víctimas de los conflictos en todo el mundo, haciendo énfasis en Gaza, Ucrania y Sudán. En la Plaza, ciudadanos reaccionaron con positivismo...",
-      "url": "https://www.france24.com/es/video/20261225-fieles-en-san-pedro-reciben-con-optimismo-el-llamado-a-la-paz-de-le%C3%B3n-xiv",
-      "published": "2026-12-25T20:43:40+00:00",
-      "image": "https://s.france24.com/media/display/aec3c34c-009d-11f2-ae20-b345180e84f4/w:1024/p:16x9/ES-20261225-140141-140340-CS.jpg",
-      "coverage": 1,
-      "relevance": 18.86,
-      "sources": [
-        "France 24"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "France 24",
-      "title": "Caos aéreo y cortes de luz en EE. UU. por una tormenta invernal en plena Navidad",
-      "summary": "Según el portal FlightAware, a las 14:00 horas del este (19:00 GMT) de este viernes 25 de diciembre, más de 2.000 vuelos en Estados Unidos habían sufrido retrasos y otros 400 habían sido cancelados, con los aeropuertos de Búfalo (Nueva York), Seattle (Washington) y Detroit (Míchigan) entre los más...",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261225-caos-a%C3%A9reo-y-cortes-de-luz-en-ee-uu-por-una-tormenta-invernal-en-plena-navidad",
-      "published": "2026-12-25T20:27:42+00:00",
-      "image": "https://s.france24.com/media/display/68be6f0c-00a0-11f2-b642-c96e65c7c051/w:1024/p:16x9/2026-12-24T223255Z-987966904-RC2MEPAIK8RH-RTRMADP-3-CHRISTMAS-SEASON-USA-TRAVEL.jpg",
-      "coverage": 1,
-      "relevance": 18.76,
-      "sources": [
-        "France 24"
+        "Google Noticias"
       ]
     },
     {
       "category": "uruguay",
       "source": "El País Uy",
-      "title": "La AUF iluminará cinco estadios en 2027: todos las canchas de Primera División contarán con luz artificial",
+      "title": "¿Llega a su techo el boom de la IA? De las megasalidas de SpaceX y Anthropic a la caída de US$ 1 billón en Nvidia",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRUlpb0tsSWowSzNQci1udlU2LVdJVFRaVV9nVjN1ZzZmMjVLd0IxVW5MY1NwN2RtX2dnZTRMVTczV0xmckNvU0NZMXJtRGxDdjhlRjRzU2JzQkpZbTZHaFpTQlNyaFl3WFhZUnRUMDNReExCSUJuZC1qWGExR1ZHb05NeEs2OVdUc3ZrYnZ5dWEwZlQxQ0IzRGw1SW9LM3kwSDZ4SUlNcHJpNWRvd1RjTU9pQkhpUXNmYXFzOGJBMFE0ZUxhR2pVVzhBYnc2b2lCcGZyeG04Nl9xZjFMbEN3?oc=5",
-      "published": "2026-12-25T22:21:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjd5ZFRKekozZXd2bm9xMUhxVDVDMjRJYV9FanFsLVo0cVdlVzRmMkl6dUpHcGZTVDBGSl94QjhoQzA0dWo0cWl4LWdzU0xGTENNNHBKN0tDbi11U2Yzb3RmZmtYcENCNjhXRVFDRWZ4OTVmNW1SUkpGbGtJUjFkaGRVRXBJcDIzTTMxNjYxbUVHTVN3aVRmVzNkajNkb2ZoNHdYTWJKODRNM25mTWt2Vi1PbDNKWmhvS2ZPOF9VR1RHR0UycHhWVFBnRHBCaTYtOTdvc0V5Y3EwSUM4d0FGZTM3T19DTkE4OHc?oc=5",
+      "published": "2026-12-26T14:05:06+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 20.07,
-      "sources": [
-        "El País Uy"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "La Diaria",
-      "title": "Es falso que Blanca Rodríguez dijera que su hija “merece ganar 400.000 pesos”",
-      "summary": "Circula en redes sociales una imagen que atribuye a la senadora del Frente Amplio una declaración sobre el supuesto salario que debería cobrar su hija. Sin embargo, se trata de un montaje.En la última semana, una imagen que simula ser una captura de pantalla del sitio web del semanario Búsqueda se...",
-      "url": "https://ladiaria.com.uy/verifica/articulo/2026/12/es-falso-que-blanca-rodriguez-dijera-que-su-hija-merece-ganar-400000-pesos/",
-      "published": "2026-12-25T23:14:22+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.9,
-      "sources": [
-        "La Diaria"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "La Diaria",
-      "title": "La selección sub 20 retoma la preparación rumbo al Sudamericano con nuevos convocados",
-      "summary": "Otro jugador del extranjero se sumó al plantel que trabajará con Diego Forlán en el Complejo Celeste la última semana del año, en busca de la definitiva lista de buena fe.Desde este viernes 26 y hasta el próximo miércoles 30, Diego Forlán retomará los trabajos con la selección uruguaya sub 20, que...",
-      "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/la-seleccion-sub-20-retoma-la-preparacion-rumbo-al-sudamericano-con-nuevos-convocados/",
-      "published": "2026-12-25T23:04:56+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.84,
-      "sources": [
-        "La Diaria"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "Uruguay: un muerto y dos heridos por disparos en la zona portuaria de Punta del Este al inicio de la temporada",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORllrSUlnM2doVi1ERzFHYnBINHJJMExfV3NfMlJ2M2xfbWFrNzh4VXlkWTVNZHY4NWxBc2NtRHZyU2pXUWFkemJYbzRxakQ0Z1o4LVd4ZGZpUVRZZ3BpclBudGFXTG9EbTI3em15b3E1Y2xlMEh3RVdKVHVvNjZwODZsRUNhanZXcUpUWmM4ZnhJckNkVDhiSjcxN2JqZzl2TjJSeXhfU2U0LUcxam91WTFqRzFnR0FVTkFHeUF1MmRJRU5raFJEelBlT2pIWlp2Rmh6OTQyTnRPUS1QZkpveUlB?oc=5",
-      "published": "2026-12-26T01:20:18+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.79,
-      "sources": [
-        "Google Noticias UY"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "El País Uy",
-      "title": "El balance de fin de año de Orsi: \"Sé que la seguridad es una de las principales preocupaciones de nuestra gente\"",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeXJTbkJ0MGk5OFo3LVlrdDBxUldZUkx2WTFySHpPRjV6WDhXaElVdVBnTTBiYk42SDdTUG1CcW9BNjE1WVU3Q2VwQTdiVGUteUUzUmthaEYzYVRjYUNpbEg2bDJTN2tyZE9oYXNhcDE1Tkx4dHRaWi0zMUtTaEN3bDFLa3Y0VTNnSkNLR3dxMTBxMEZ4OFh2Nm1qQ2JtS3pMdU0xaHNsSG84enE3cllfbDNvLTVETVdHMWtaeFBfN3I1SndzcU96Ry1SbEN1TjViTm1TbzI5QjljSkdDT01sUVBQMlIxZ3F0NmlaNTVR?oc=5",
-      "published": "2026-12-25T17:59:38+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.44,
+      "relevance": 20.7,
       "sources": [
         "El País Uy"
       ]
@@ -637,13 +583,69 @@
     {
       "category": "uruguay",
       "source": "Google Noticias UY",
-      "title": "El 2026 de la Selección Uruguaya: la decepción mundialista, el fin del ciclo Bielsa y el comienzo de la era Diego Forlán",
+      "title": "Los cinco hechos que marcaron al fútbol uruguayo en 2026",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGhya3NJRDg4QTBocHpDSE9KcGJ3UHdhTU9RUXdQZzlycVlrYVdaal9IMjJwNWp6X2ZGamh4a0VteEV2cFY3Zl9fY082Q3FTWWRVNS1iVEFobjRSNVUxSkRTVkFTOXpYZ1M2djZ3eWZKbmZnWWNsbzFpYVhtdC1hdkYwQzFodkxYdE5DaC1IT0RaeVdoc18yeHc3dlZQaDRRU243TjlYcXJkcEY2enFINVdpVHRtRE1Iem5qRlJPVGJOTFRSYVR3RVVB?oc=5",
-      "published": "2026-12-26T00:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlB0UjkxQUFBdG9YZnRoc3VkOUJ5UEhyRUtRYmxYakdVUU4wSDk5VGNaaWhERGlfb3JYLThCQ3p0d05iQzNGdlQyUDFaWlBJZTFBX3lTRkVPT0hsZXFFZFlGMTBtVWVVWDJBREp1MWZyM2RJMURCOGgwR0xXcG8wNllvQ1M1ckdvVlp1anNLcVJnNGZtY3lXTFI1RFV4RWh3ZGJtQ3Z4TFg?oc=5",
+      "published": "2026-12-26T15:06:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.29,
+      "relevance": 18.68,
+      "sources": [
+        "Google Noticias UY"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "Google Noticias UY",
+      "title": "Oficial: El dulce de leche que Argentina y Uruguay se disputaron",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HaXFuWW5iU3BJNFlFNndoU2JqUFk4M2E5dHBVUlNEcDdFSS1ldjhqbkxhSkJXTWZnMUhhd1c5c2p5VUFucEJsVG9xOFpWajcwUm5Gd2FKbDRiM3FxeklheE9KRF9GdDBEWFBRaktLVndCZVA1ckRkbVV3?oc=5",
+      "published": "2026-12-26T14:42:35+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.53,
+      "sources": [
+        "Google Noticias UY"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "Google Noticias UY",
+      "title": "Ciudadanos chinos podrán ingresar a Uruguay sin visa",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkVrWVMxSkY3WXlZTVFDM0ExM0ZZdjVkd0hQRnJCaVBib2dva3FDVGNQVlk4THYzWlJRLXlQeTJpbWFrRlBScUl2cUZmRmZJYkdIS2t6YUZ0ckJpbHBUTjV2VnQweU9Wc3dHMVVWTWU3V2VMd0NDaVZBZmxlUjVPbU4zY0NXSURwaWpqY2FkTmdMbWlTN3Bvb0VMaGpCem_SAboBQVVfeXFMTVJxRkhEN2xrb0ZsamZmb1ZRVERDMDJoSGdxWHFCcFkyNU5sczExQU1fZTJheVEybk1KZFlxNUpWV0o0SmpMOExucEFsZHRZQTlNVWtfVW5TNU9pX2hXWkJPVHZabUI4TExRb0x1R3V4Mmk3M1ZCQklOd0wzcjBzRzI5UjltQnJubW5ha2pydVcwTFhoRFZDWC04dVF1ZmNDbDNnYWxEWHNCVHE4aVRBb3B0NER3S1BxYmFn?oc=5",
+      "published": "2026-12-26T13:59:21+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.26,
+      "sources": [
+        "Google Noticias UY"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "Google Noticias UY",
+      "title": "👕 De Brasil a Uruguay: mira las nuevas camisetas de la semana de Navidad",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORjd1a3hLMTdfVVBhZDlXeFFQSzN2SnFlMm5BbkRMeUZ4RFlxZEUxTTR0OUFFMkVVSWJURmpxU0wwc001SkJKLVQxajdFd0diWHNNaFpDTmYtZHpFOWhpc3hMMms3WDM2WW5uQVdTYmNaYXZtYU56cW4tMGxpUVJob3ktV0xZa1JzamJaYVVneEcxUy0xdnVwcmxDemdTS3pqM3RnYzZhNEZncy1MaWwweDQ5SXY?oc=5",
+      "published": "2026-12-26T12:13:20+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 17.6,
+      "sources": [
+        "Google Noticias UY"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "Google Noticias UY",
+      "title": "Uruguay — «Ahora nos toca a nosotros», el mensaje de Nochebuena del obispo de Mercedes",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVUtSVkN0SUdJNlVzWUlpUHhFdGFkaWZtUjNjWVhXUll4YXhIT2d0TGtLSGFveHp3bHdLbWdPMEwtdzZBcnFUSFZtbUlWa2hkZUJWQWppMVNjWW40QU1FZzBzWTk3UXRzc3BWTmx6dXJBSlFiWlYybmtOVlUyZmFaRUtYb1JZZUc0emlNUVpDcktwM3JPY2p0djNOUUZacjYwYTVkSmx4amw1MW5wbnFPYUhQRU5WMGRlY0hJbA?oc=5",
+      "published": "2026-12-26T11:51:33+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 17.46,
       "sources": [
         "Google Noticias UY"
       ]
@@ -651,13 +653,13 @@
     {
       "category": "uruguay",
       "source": "La Diaria",
-      "title": "Salto registró lluvias superiores a los 300 milímetros en algunas zonas y el gobierno departamental refuerza las acciones",
-      "summary": "El río Uruguay seguirá creciendo y piden a las familias de zonas inundables que se comuniquen con el Cecoed.El intendente de Salto, Carlos Albisu, manifestó su preocupación por la compleja situación climática que atraviesa el departamento, donde las precipitaciones superaron los 220 milímetros en...",
-      "url": "https://ladiaria.com.uy/salto/articulo/2026/12/salto-registro-lluvias-superiores-a-los-300-milimetros-en-algunas-zonas-y-el-gobierno-departamental-refuerza-las-acciones/",
-      "published": "2026-12-25T21:24:34+00:00",
+      "title": "Reforma electoral en Argentina: reglas de juego al paso",
+      "summary": "La reforma impulsada por Javier Milei modifica las condiciones de competencia de cara a 2027.En general, los partidos políticos pueden contar con varias vías para obtener una ventaja electoral. Se puede construir una mayoría social, ampliar una coalición política, mejorar la gestión de gobierno o...",
+      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/reforma-electoral-en-argentina-reglas-de-juego-al-paso/",
+      "published": "2026-12-26T04:25:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.22,
+      "relevance": 15.57,
       "sources": [
         "La Diaria"
       ]
@@ -665,13 +667,13 @@
     {
       "category": "uruguay",
       "source": "La Diaria",
-      "title": "Nochebuena en Punta del Este: un joven murió durante una balacera en la zona portuaria y dos resultaron heridos",
-      "summary": "En Cerro Pelado, un padre fue apuñalado y su hijo baleado al enfrentarse con dos vecinos; en ambos casos hay personas detenidas.La celebración de Nochebuena y Navidad estuvo marcada por hechos de violencia en la rambla de Punta del Este, donde cientos de jóvenes se aglomeraron en horas de la...",
-      "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/nochebuena-en-punta-del-este-un-joven-murio-durante-una-balacera-en-la-zona-portuaria-y-dos-resultaron-heridos/",
-      "published": "2026-12-25T20:50:52+00:00",
+      "title": "Un campo minado: por qué Alemania se plantea ilegalizar a la ultraderechista AfD y qué opciones tiene de lograrlo",
+      "summary": "La cámara regional del Parlamento alemán ha aprobado la creación de una comisión para evaluar una prohibición del partido ultra, que el canciller Merz rechaza; una ilegalización sería un proceso largo, incierto y con riesgos.La política, los medios y la ciudadanía de Alemania llevan años...",
+      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/un-campo-minado-por-que-alemania-se-plantea-ilegalizar-a-la-ultraderechista-afd-y-que-opciones-tiene-de-lograrlo/",
+      "published": "2026-12-26T04:20:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 18.01,
+      "relevance": 15.54,
       "sources": [
         "La Diaria"
       ]
