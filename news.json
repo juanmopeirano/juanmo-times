@@ -1,16 +1,58 @@
 {
-  "updated_at": "2027-01-01T17:48:06.039813+00:00",
+  "updated_at": "2027-01-02T02:18:18.738790+00:00",
   "articles": [
     {
       "category": "economia",
+      "source": "El País Eco",
+      "title": "El servicio universal multiplica por diez la velocidad garantizada de internet y pone fin al monopolio de Telefónica",
+      "summary": "Entra en vigor este 1 de enero la norma que eleva el estándar básico de banda ancha de 10 a 100 Mbps y distribuye la obligación de cobertura entre los operadores con red, manteniendo intacto el abono social",
+      "url": "https://cincodias.elpais.com/companias/2027-01-01/el-servicio-universal-multiplica-por-diez-la-velocidad-garantizada-de-internet-y-pone-fin-al-monopolio-de-telefonica.html",
+      "published": "2027-01-01T13:11:34+00:00",
+      "image": "https://imagenes.elpais.com/resizer/v2/XB77A5ZSTVYY65VAU5EOGGRNZM.jpg?auth=1a1f2c340456eb10938b38f237bf3cef6d5c5d6e95896fcbb35bd86821d13b27",
+      "coverage": 1,
+      "relevance": 16.48,
+      "sources": [
+        "El País Eco"
+      ]
+    },
+    {
+      "category": "economia",
       "source": "Google Economía",
-      "title": "Dólar Mayorista: ¿Hasta dónde puede subir en enero sin intervención del Gobierno según la nueva banda cambiaria?",
+      "title": "Dólar, inflación y empleo: las cinco claves que seguirán los mercados en 2027",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRElvRTRHSkFFSE5GWmZjTEQ3WUVJTVZYeEUySjJnLWZxRDlEMUY1c0N5QjhmLXpWckFjMnhBeElBNlhnUFIwX3JycWFDWWdhMk1pWFRBaXY4bjFtUXczOG1ZZnZtRV9BZF9DQlBrdU9tTUJEUkRWMUNXczk3NDVoVHlLekJFR2NKQ3hMNlRQV1VHRWJZblg4M000NS1LdTFzMnZLSEtFM3o3dFFHNmM1Z1FfMklIVUdQM0pwTW8yekRMUXdYUzBVLXM2YjBLMWZLSzhyRmJiTW1fTHMwVkE?oc=5",
-      "published": "2027-01-01T11:54:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUxWSnpEUlQ4QXl5Q1JRX28wc05reEgwb2J0WnhtNHNISlkwd2k2VlB4ZjNEaG9xenFlN25hOFB1WmVGUkszZFQwYzN1N2RVSjJjSGxrLThvd0VBZTAxSEF3VDZfbjY2azhNbVpRc3N1WHRTbkxSVXhJd0xCRlpUZ2RyNDRvRkJCalFmbW5sZ3dUdEtCdU1NUXcyemQwblZxSUdnRkh3OFdZZzBCUExUQ2JsSmRITEI1TVNoaXc4dzdGdw?oc=5",
+      "published": "2027-01-01T19:17:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.79,
+      "relevance": 16.37,
+      "sources": [
+        "Google Economía"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "Google Economía",
+      "title": "Dólar, inflación, empleo y riesgo país: las cinco variables que marcarán la economía argentina en 2027",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcVl0UDZSSk9XWk5PT05YZ3RIcUxjSmx0OTZuSGxtaUdya09QUHlyRlhhWUcyQnFGeVFrZ25wcU96cWVFekNFTlJVVnY5enRiVW9nREtNMk14M2ZUOXZTSUZJTWdPXy1ZX2VELUtoTUNwNVZxczhLQVh0Uk5uVVZINFJWRElzN2VJYXJHQmFUNVh4MUxIODB2bGhCdFZLX0hSS3RzUEY4dFluNUlfMEt5YWc0V19KY2hFcTJ5TElIOXpYSzdremtiZ0FoVExnY3c?oc=5",
+      "published": "2027-01-01T19:06:49+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 16.3,
+      "sources": [
+        "Google Economía"
+      ]
+    },
+    {
+      "category": "economia",
+      "source": "Google Economía",
+      "title": "Las elecciones, el evento de 2027 para los mercados: por qué preocupa el bolsillo",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM003VlJZNG1sb2ExalpLcUpPaWN3ajBad0ZfWXB1NjJFUzk3THBNQkxTWlI5eURzSUlVSlBjSDBjQ3laMVQ1bk5OUjdhOE5ZTWVOdmViUkNFSVlTNnF2RW5sUC1TZk9rbTlxazBfME1aSjBKa1B1THd1LTJpdlNkaDJFSmlTcGRWNTBFRG13cVFrZGgwLUJvTzgyNG8xQ2VOeTRhSE5Da3RMUFY1bXhLd01BTlZCMHZMZG00SlBlT0YxZnJ6UDRoag?oc=5",
+      "published": "2027-01-01T18:05:00+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 15.92,
       "sources": [
         "Google Economía"
       ]
@@ -24,7 +66,7 @@
       "published": "2027-01-01T11:42:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.71,
+      "relevance": 13.52,
       "sources": [
         "Google Economía"
       ]
@@ -38,7 +80,7 @@
       "published": "2027-01-01T04:45:01+00:00",
       "image": "https://imagenes.elpais.com/resizer/v2/DWODDDTT4RBH3IZ73JWGJBFUQI.jpg?auth=653c0eef14ff476cc70b9fc4f0e6fc09cad78057737ca3c3aa4e8361e2f9b025",
       "coverage": 1,
-      "relevance": 16.51,
+      "relevance": 13.32,
       "sources": [
         "El País Eco"
       ]
@@ -46,13 +88,13 @@
     {
       "category": "economia",
       "source": "El País Eco",
-      "title": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
-      "summary": "CC OO llama a parar a unos 27.000 trabajadores de las plataformas y denuncia que la precariedad persiste pese a la regularización del sector",
+      "title": "CC OO habla de “amplio seguimiento” en la huelga de repartidores a domicilio en Año Nuevo",
+      "summary": "El sindicato no actualizará hasta el sábado los datos del paro, al que estaban llamados 27.000 trabajadores de las plataformas por la precariedad del sector",
       "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
       "published": "2027-01-01T04:45:01+00:00",
       "image": "https://imagenes.elpais.com/resizer/v2/7A4SSSCXZNO65KSZH4RBTKMBGE.jpg?auth=8cd5f4be28bab2fe2fd4fcf47cd0e49774f933182b9a09c5c9d3458ea558997a",
       "coverage": 1,
-      "relevance": 16.51,
+      "relevance": 13.32,
       "sources": [
         "El País Eco"
       ]
@@ -66,51 +108,9 @@
       "published": "2027-01-01T04:45:01+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.51,
+      "relevance": 13.32,
       "sources": [
         "El País Eco"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "El País Eco",
-      "title": "¿Un Estatuto del Contribuyente fuera de la Ley General Tributaria?",
-      "summary": "Reforzar los derechos frente a Hacienda exige reformar la norma común, no crear un texto paralelo",
-      "url": "https://cincodias.elpais.com/opinion/2027-01-01/un-estatuto-del-contribuyente-fuera-de-la-ley-general-tributaria.html",
-      "published": "2027-01-01T04:40:00+00:00",
-      "image": "https://imagenes.elpais.com/resizer/v2/I3IBVPZDC5E3JARTSGP5OQCMRM.jpg?auth=0eececb4e762f33af471ac57906977d3013dbef8b2e5b6d22def39faedbae730",
-      "coverage": 1,
-      "relevance": 16.47,
-      "sources": [
-        "El País Eco"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "El País Eco",
-      "title": "La industria espera enchufe: el cuello de botella de la economía española es la red",
-      "summary": "Fábricas, centros de datos y viviendas no pueden arrancar por falta de acceso eléctrico, pese a que hay energía",
-      "url": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html",
-      "published": "2027-01-01T04:40:00+00:00",
-      "image": "https://imagenes.elpais.com/resizer/v2/LF2MSENGLZMEHBHS4Z5OADZKPY.jpg?auth=50650604d07a6a38e3d777c2d1a3801f7c355c5210f642d44a2b2134f67c78c2",
-      "coverage": 1,
-      "relevance": 16.47,
-      "sources": [
-        "El País Eco"
-      ]
-    },
-    {
-      "category": "economia",
-      "source": "Google Economía",
-      "title": "Dólar por encima de $2.000, inflación del 20% y crecimiento moderado: las proyecciones económicas para el año electoral",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbDhhOFNpdEFqLVZQY2x4WWszcUFYTG5sM3o4eUdaMjJYWWloSk8tUGJBTzRQLWV6aEdEZEF6Sk5vNnYxQ2RhUFJXMzJaR2VuVWtaTEMtZG10OTBwZ0hDUEdkaWEtYUJZQ1RRdHBmc0NGekI0YXVhbWpteUdQT0ZuLVRSRl9WZmgydl83cGJQNnhlNWYwVnppX29NcnloTXlHdi1qUVlzaFhEME81dEhPeDY3Qnl2YnJ0WmtsR2RneGgxZE1fMXdQbGFCNVlKSkpHa2ZUWFRrcU56TGI2NndF?oc=5",
-      "published": "2027-01-01T11:01:43+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 16.46,
-      "sources": [
-        "Google Economía"
       ]
     },
     {
@@ -122,7 +122,7 @@
       "published": "2027-01-01T15:46:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 19.44,
+      "relevance": 16.25,
       "sources": [
         "Aleteia"
       ]
@@ -136,7 +136,7 @@
       "published": "2027-01-01T15:40:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 19.4,
+      "relevance": 16.21,
       "sources": [
         "Aleteia"
       ]
@@ -150,7 +150,7 @@
       "published": "2027-01-01T15:30:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 19.34,
+      "relevance": 16.15,
       "sources": [
         "Aleteia"
       ]
@@ -164,7 +164,7 @@
       "published": "2027-01-01T15:21:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 19.28,
+      "relevance": 16.09,
       "sources": [
         "Aleteia"
       ]
@@ -178,7 +178,7 @@
       "published": "2027-01-01T11:44:00+00:00",
       "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/31/11/1798713710239.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 18.52,
+      "relevance": 15.34,
       "sources": [
         "Vatican News"
       ]
@@ -192,7 +192,7 @@
       "published": "2027-01-01T11:30:00+00:00",
       "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/monumento-da-paz-na-cidade-do-luenaaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 18.44,
+      "relevance": 15.25,
       "sources": [
         "Vatican News"
       ]
@@ -206,7 +206,7 @@
       "published": "2027-01-01T11:07:00+00:00",
       "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2027/01/01/12/1798802513715.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 18.29,
+      "relevance": 15.1,
       "sources": [
         "Vatican News"
       ]
@@ -220,9 +220,65 @@
       "published": "2027-01-01T09:35:00+00:00",
       "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2027/01/01/2027-01-01-santa-messa/1798797114495.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "coverage": 1,
-      "relevance": 17.72,
+      "relevance": 14.53,
       "sources": [
         "Vatican News"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "\"Hice la mejor tipografía del mundo\": Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada",
+      "summary": "Corría el año 1994. Vincent Connare, que había estudiado Bellas Artes en Nueva York, traía al mundo Comic Sans, una tipografía con más de 30 años de historia y que a día de hoy llega preinstalada en la inmensa mayoría de ordenadores de todo el mundo. Odiada y amada a partes iguales, Comic Sans no...",
+      "url": "https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada",
+      "published": "2027-01-01T20:00:47+00:00",
+      "image": "https://i.blogs.es/9ece34/comic-sans/1024_2000.jpeg",
+      "coverage": 1,
+      "relevance": 18.14,
+      "sources": [
+        "Xataka"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
+      "summary": "Alemania lleva mucho tiempo tratando de transformar su sistema energético. Su primera gran apuesta fue el cierre de sus centrales nucleares, que culminó en 2023. También, su apuesta sin ambages por las renovables, concretamente por la eólica y la solar, donde es líder europeo. Ahora quiere...",
+      "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
+      "published": "2027-01-01T19:00:48+00:00",
+      "image": "https://i.blogs.es/cefb3f/barbara-horn-qu9plyvocsm-unsplash/1024_2000.jpeg",
+      "coverage": 1,
+      "relevance": 17.77,
+      "sources": [
+        "Xataka"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Xataka",
+      "title": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
+      "summary": "Decir \"no\" a un niño pequeño suele activar dos miedos opuestos en cualquier padre o madre. Por un lado está el temor a resultar demasiado autoritario y por otro, el vértigo de desatar una rabieta en mitad del pasillo de un supermercado. Sin embargo, desde el campo de la psiquiatría nos recuerdan...",
+      "url": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
+      "published": "2027-01-01T18:00:49+00:00",
+      "image": "https://i.blogs.es/802d92/criar-ninos/1024_2000.jpeg",
+      "coverage": 1,
+      "relevance": 17.39,
+      "sources": [
+        "Xataka"
+      ]
+    },
+    {
+      "category": "tecnologia",
+      "source": "Genbeta",
+      "title": "Una moneda con un elefante apareció en una granja de hace 2.300 años. Remite a un rey que desencadenó una revuelta",
+      "summary": "Se ha encontrado en la localidad israelí de Ness Ziona una granja del período helenístico. En esta construcción, de hace unos 2.300 años, se ha encontrado una moneda muy antigua cuya acuñación se ha podido datar. Está relacionada con un rey seléucida gracias a una inscripción y también a la imagen...",
+      "url": "https://www.genbeta.com/ciencia-1/moneda-elefante-aparecio-granja-hace-2-300-anos-remite-a-rey-que-desencadeno-revuelta",
+      "published": "2027-01-01T18:30:49+00:00",
+      "image": "https://i.blogs.es/9422c0/moneda/1024_2000.jpeg",
+      "coverage": 1,
+      "relevance": 17.28,
+      "sources": [
+        "Genbeta"
       ]
     },
     {
@@ -234,7 +290,7 @@
       "published": "2027-01-01T17:00:47+00:00",
       "image": "https://i.blogs.es/23790d/los-ingleses-llevan-600-anos-utilizando-un-sendero.-la-primera-regla-es-saber-cuando-salir-corriendo-equivocarse-de-hora-puede-salir-muy-caro/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 20.2,
+      "relevance": 17.02,
       "sources": [
         "Xataka"
       ]
@@ -248,7 +304,7 @@
       "published": "2027-01-01T16:02:47+00:00",
       "image": "https://i.blogs.es/cc494f/tim-van-der-kuip-8gvj_nyycww-unsplash-1-/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 19.84,
+      "relevance": 16.65,
       "sources": [
         "Xataka"
       ]
@@ -262,7 +318,7 @@
       "published": "2027-01-01T15:30:48+00:00",
       "image": "https://i.blogs.es/20c40a/img20261231163724/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 19.64,
+      "relevance": 16.45,
       "sources": [
         "Xataka"
       ]
@@ -276,77 +332,21 @@
       "published": "2027-01-01T15:00:55+00:00",
       "image": "https://i.blogs.es/c28f86/prefijo-400-empresas/1024_2000.jpeg",
       "coverage": 1,
-      "relevance": 19.46,
+      "relevance": 16.27,
       "sources": [
         "Xataka"
       ]
     },
     {
-      "category": "tecnologia",
-      "source": "Genbeta",
-      "title": "Richard Gere: “En España hay un respeto por las personas que no veo en Estados Unidos”",
-      "summary": "Richard Gere y su esposa Alejandra Silva decidieron instalarse en Madrid. Lo hicieron en noviembre del 2024. El actor había estado viajando por muchos países del mundo, pero esta fue su primera experiencia de mudanza fuera de Estados Unidos. Uno de los aspectos de este país que más llamó su...",
-      "url": "https://www.genbeta.com/celebrities/richard-gere-espana-hay-respeto-personas-que-no-veo-estados-unidos",
-      "published": "2027-01-01T15:30:48+00:00",
-      "image": "https://i.blogs.es/6c25b2/richard-gere/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 19.34,
-      "sources": [
-        "Genbeta"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Xataka",
-      "title": "Hay quien paga para que le saquen al perro. En China también hay gente ahora que paga para sacarle el perro a otro",
-      "summary": "Seguro que estás familiarizado con la figura del paseador de perros. Es toda una profesión y en España existen incluso plataformas que conectan a estos trabajadores con los dueños de las mascotas, permitiendo a estos últimos saber muy bien en manos de quién las dejan. Al fin y al cabo, no todo el...",
-      "url": "https://www.xataka.com/magnet/hay-quien-paga-le-saquen-al-perro-china-tambien-hay-gente-paga-para-sacarle-perro-a-otro",
-      "published": "2027-01-01T14:00:55+00:00",
-      "image": "https://i.blogs.es/5e07dd/hay-quien-paga-para-que-le-saquen-al-perro.-en-china-tambien-hay-gente-ahora-que-paga-para-sacarle-el-perro-a-otro/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 19.08,
-      "sources": [
-        "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Xataka",
-      "title": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
-      "summary": "Parece que la IA puede ser nuestro psicólogo, darnos la receta perfecta para Nochebuena o generar casi cualquier tipo de imagen que le pidamos. Puede facilitarnos muchas tareas, pero parece que hay algo que todavía no ha podido sustituir, la nostalgia de cuidar una mascota virtual conformada por un...",
-      "url": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando",
-      "published": "2027-01-01T13:00:52+00:00",
-      "image": "https://i.blogs.es/a17eff/photo-1781409701110-18cad955a0a1/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 18.7,
-      "sources": [
-        "Xataka"
-      ]
-    },
-    {
-      "category": "tecnologia",
-      "source": "Genbeta",
-      "title": "Una copa romana apareció en Soria. Los arqueólogos creen que era un souvenir del muro de Adriano",
-      "summary": "Se ha encontrado en el municipio soriano de Berlanga de Duero una copa que los arqueólogos han analizado y han detectado en su decoración algunos elementos conocidos que hacen suponer que puede pertenecer a una serie similar a otra que se encontró en Inglaterra. Publicado el pasado día 23 de abril...",
-      "url": "https://www.genbeta.com/ciencia-1/copa-romana-aparecio-soria-arqueologos-creen-que-era-souvenir-muro-adriano",
-      "published": "2027-01-01T13:00:53+00:00",
-      "image": "https://i.blogs.es/d12b6d/copa-antigua/1024_2000.jpeg",
-      "coverage": 1,
-      "relevance": 18.4,
-      "sources": [
-        "Genbeta"
-      ]
-    },
-    {
       "category": "deportes",
       "source": "Marca",
-      "title": "\"Bienvenido sea lo que pueda venir\"",
-      "summary": "El Cholo no oculta la necesidad de fichajes, pero entiende que el que llegue debe elevar el nivel de la actual plantilla",
-      "url": "https://www.marca.com/futbol/atletico/2027/01/01/simeone-nunca-reforzarse-mal-mejor-reforzarse.html",
-      "published": "2027-01-01T17:23:20+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b37c164589dc.jpeg",
+      "title": "Las portadas del día",
+      "summary": "Así vienen las primeras páginas de este sábado 2 de enero de 2027.",
+      "url": "https://www.marca.com/futbol/album/2027/01/02/portadas-dia.html",
+      "published": "2027-01-01T23:21:46+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/02/6b38350351174.jpeg",
       "coverage": 1,
-      "relevance": 20.35,
+      "relevance": 19.4,
       "sources": [
         "Marca"
       ]
@@ -354,13 +354,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Homenaje a los 41 fallecidos en la tragedia de Crans-Montana a unas semanas de albergar el Mundial de esquí alpino",
-      "summary": "Este viernes el deporte se ha detenido en la estación de esquí de Crans-Montana para rendir homenaje a los 41 fallecidos del incendio del bar 'Le Constellation', situado en dicha población del cantón suizo de Valais. La tragedia, que tuvo lugar durante la fiesta de Nochevieja de hace un año, dejó...",
-      "url": "https://www.marca.com/deportes-invierno/album/2027/01/01/homenaje-41-fallecidos-tragedia-crans-montana-semanas-albergar-mundial-esqui-alpino.html",
-      "published": "2027-01-01T17:11:52+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b37d9df327e9.jpeg",
+      "title": "Rodrygo se topa con otro Madrid",
+      "summary": "Diez meses después de su lesión, el brasileño encara su regreso a un Real Madrid muy diferente, con nuevas jerarquías y un escenario que puede abrirle otra oportunidad",
+      "url": "https://www.marca.com/futbol/real-madrid/2027/01/01/rodrygo-vuelve-madrid-suyo.html",
+      "published": "2027-01-01T22:20:32+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b37fdb316b2d.jpeg",
       "coverage": 1,
-      "relevance": 20.27,
+      "relevance": 19.01,
       "sources": [
         "Marca"
       ]
@@ -368,13 +368,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Lookman y Sorloth se 'apuntan' a Vallecas",
-      "summary": "Aunque completaron su primer entrenamiento íntegro junto a sus compañeros, su presencia ante el Rayo se antoja aún precipitada",
-      "url": "https://www.marca.com/futbol/atletico/2027/01/01/lookman-sorloth-apuntan-vallecas.html",
-      "published": "2027-01-01T16:56:10+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/iIInQ1hDzcDuC8Oni.jpeg",
+      "title": "El Leeds continúa de fiesta",
+      "summary": "Golea al Everton y asciende a puestos Champions",
+      "url": "https://www.marca.com/futbol/premier-league/cronica/2027/01/01/leeds-continua-fiesta.html",
+      "published": "2027-01-01T21:55:35+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b381f8297495.jpeg",
       "coverage": 1,
-      "relevance": 20.18,
+      "relevance": 18.86,
       "sources": [
         "Marca"
       ]
@@ -382,13 +382,41 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Deschwanden gana una deslucida prueba del Cuatro Trampolines de Año Nuevo",
-      "summary": "Sólo pudo celebrarse la primera manga en Garmisch-Partenkirchen por el viento",
-      "url": "https://www.marca.com/deportes-invierno/2027/01/01/deschwanden-gana-deslucida-prueba-cuatro-trampolines-ano-nuevo.html",
-      "published": "2027-01-01T16:50:13+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b37d92b60a84.jpeg",
+      "title": "¡Suspendido el famoso Rose Bowl por primera vez en más de 100 años!",
+      "summary": "Las inundaciones que asolan Pasadena (California) han obligado a posponer el duelo más famoso del fútbol americano universitario, que se disputa desde 1902",
+      "url": "https://www.marca.com/nfl/2027/01/01/suspendido-famoso-rose-bowl-primera-vez-cien-anos.html",
+      "published": "2027-01-01T20:59:19+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b3812f952b67.jpeg",
       "coverage": 1,
-      "relevance": 20.14,
+      "relevance": 18.51,
+      "sources": [
+        "Marca"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Google Deportes",
+      "title": "Patrick Beverley deja el Boulazac Basket Dordogne: aficionados dicen \"es una excelente noticia\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBublFrR0s2dTkwV3ZudXB5dHBNVkI1UWNraEN3MExzNjJ1eW10OHBPS2JrRmlreHJKaFVlaFFseXB4ZnVUNU5EWkZ4dTlnMU0?oc=5",
+      "published": "2027-01-02T00:47:37+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.43,
+      "sources": [
+        "Google Deportes"
+      ]
+    },
+    {
+      "category": "deportes",
+      "source": "Marca",
+      "title": "'Vídeo-dardo' del Espanyol para encender el derbi",
+      "summary": "El Espanyol publica un vídeo de reafirmación ante el derbi... con dardos al Barça",
+      "url": "https://www.marca.com/futbol/espanyol/2027/01/01/video-perico-encender-derbi-negreira-mano-messi-tamudazo.html",
+      "published": "2027-01-01T20:32:15+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b380a45e3b1f.jpeg",
+      "coverage": 1,
+      "relevance": 18.34,
       "sources": [
         "Marca"
       ]
@@ -396,13 +424,13 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Alberola pitará el derbi catalán",
-      "summary": "El colegiado manchego dirigirá el partido más caliente de la jornada",
-      "url": "https://www.marca.com/futbol/barcelona/2027/01/01/alberola-pitara-derbi-catalan.html",
-      "published": "2027-01-01T16:32:31+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b37d4a1d9a7e.jpeg",
+      "title": "Aleksandre Topuria se opera del hombro izquierdo y no volverá hasta al menos el verano",
+      "summary": "'El Conquistador' arranca el 2027 pensando en su cuarta pelea en UFC",
+      "url": "https://www.marca.com/combates-ufc/2027/01/01/aleksandre-topuria-opera-hombro-izquierdo-volvera-proximo-verano.html",
+      "published": "2027-01-01T20:19:56+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b38095629d13.jpeg",
       "coverage": 1,
-      "relevance": 20.03,
+      "relevance": 18.26,
       "sources": [
         "Marca"
       ]
@@ -410,55 +438,42 @@
     {
       "category": "deportes",
       "source": "Marca",
-      "title": "Hurkacz falla ante el desconocido Kym y arrastra a la derrota a Polonia ante Suiza en la United Cup",
-      "summary": "La serie, perteneciente al grupo A, se decide en el súper 'tie break' del punto del dobles mixto",
-      "url": "https://www.marca.com/tenis/2027/01/01/hurkacz-falla-desconocido-kym-arrastra-derrota-polonia-suiza-united-cup.html",
-      "published": "2027-01-01T16:28:27+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b37d342512cd.jpeg",
+      "title": "Mayweather llega a Bangkok para enfrentarse al antiguo líder de una banda motera",
+      "summary": "'Money' protagoniza una pelea de exhibición contra el desconocido Matty ‘The Jedi’ Floyd, quien fue encarcelado hace años por tomarse la justicia por su mano",
+      "url": "https://www.marca.com/boxeo/2027/01/01/mayweather-llega-bangkok-enfrentarse-antiguo-lider-banda-motera.html",
+      "published": "2027-01-01T19:38:25+00:00",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/iITxI1hD__mTOPcTk.jpeg",
       "coverage": 1,
-      "relevance": 20.0,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "Muere Arthur Sales 15 días después de jugar la final ante el PSG",
-      "summary": "Jugó la final de la Intercontinental contra el PSG",
-      "url": "https://www.marca.com/futbol/2027/01/01/mamelodi-confirma-muerte-arthur-sales.html",
-      "published": "2027-01-01T16:27:46+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2027/01/01/6b37d3d5d23dd.jpeg",
-      "coverage": 1,
-      "relevance": 20.0,
-      "sources": [
-        "Marca"
-      ]
-    },
-    {
-      "category": "deportes",
-      "source": "Marca",
-      "title": "Detenidos cuatro menores de edad y un joven de 23 años por una presunta agresión sexual grupal a una menor",
-      "summary": "La Guardia Civil investiga los hechos, que habrían ocurrido durante una reunión de jóvenes en una vivienda de Sineu la noche del 26 al 27 de diciembre",
-      "url": "https://www.marca.com/tiramillas/sucesos/2027/01/01/cinco-jovenes-detenidos-presunta-agresion-sexual-grupal-menor-mallorca-cuatro-menores-edad.html",
-      "published": "2027-01-01T16:23:08+00:00",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/01/6b0f34fdce75e.jpeg",
-      "coverage": 1,
-      "relevance": 19.97,
+      "relevance": 18.0,
       "sources": [
         "Marca"
       ]
     },
     {
       "category": "belico",
-      "source": "France 24",
-      "title": "Por quinto año consecutivo Ucrania inicia un Año Nuevo en guerra",
-      "summary": "Con una tregua de 48 horas y múltiples acusaciones cruzadas de violaciones al cese el fuego, así llegó el Año Nuevo a Ucrania, donde la guerra desencadenada por la incursión rusa en su territorio ya se aproxima a su quinto año consecutivo.",
-      "url": "https://www.france24.com/es/video/20270101-por-quinto-a%C3%B1o-consecutivo-ucrania-inicia-un-a%C3%B1o-nuevo-en-guerra",
-      "published": "2027-01-01T15:04:13+00:00",
-      "image": "https://s.france24.com/media/display/1bd76ca8-05f4-11f2-9719-dda51d11c6f2/w:1024/p:16x9/capture-350cba28.jpg",
+      "source": "BBC Mundo",
+      "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+      "summary": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares.",
+      "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T23:31:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd76/live/6a80dfc0-0639-11f2-ada5-3501e4b0fefc.jpg",
       "coverage": 2,
-      "relevance": 29.78,
+      "relevance": 30.66,
+      "sources": [
+        "BBC Mundo",
+        "Google Noticias"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "France 24",
+      "title": "EE. UU. e Israel lanzan ofensiva contra Irán: ¿Trump da por agotada la vía diplomática?",
+      "summary": "La nueva ofensiva de Estados Unidos e Israel contra Irán se produce en un momento político decisivo para Donald Trump, a pocos días de la llegada de un Congreso de mayoría demócrata que promete aumentar el escrutinio sobre sus decisiones. A través de Truth Social, el mandatario estadounidense acusó...",
+      "url": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-lanzan-ofensiva-contra-ir%C3%A1n-trump-da-por-agotada-la-v%C3%ADa-diplom%C3%A1tica",
+      "published": "2027-01-02T00:44:41+00:00",
+      "image": "https://s.france24.com/media/display/1b30d17c-0644-11f2-87fe-dda51d11c6f2/w:1024/p:16x9/ES-20270101-191127-191422-CS.jpg",
+      "coverage": 2,
+      "relevance": 30.21,
       "sources": [
         "France 24",
         "Google Noticias"
@@ -467,13 +482,43 @@
     {
       "category": "belico",
       "source": "France 24",
-      "title": "A un año de la intervención de Estados Unidos en Venezuela, ¿qué cambió para los venezolanos?",
-      "summary": "Doce meses después del operativo militar estadounidense que sacó a Nicolás Maduro del poder, el 81,6% de los venezolanos califica de \"mala o muy mala\" la situación financiera de su hogar, según una encuesta de Meganálisis. Para los ciudadanos consultados por France 24, los convenios millonarios...",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-a-un-a%C3%B1o-de-la-intervenci%C3%B3n-de-estados-unidos-en-venezuela-qu%C3%A9-cambi%C3%B3-para-los-venezolanos",
-      "published": "2027-01-01T16:56:50+00:00",
-      "image": "https://s.france24.com/media/display/d372f294-c72c-11f1-9a97-e362370cce2e/w:1024/p:16x9/2026-10-10T175105Z-270164830-RC2A0OAARYM5-RTRMADP-3-VENEZUELA-POLITICS.jpg",
+      "title": "EE. UU. e Israel atacan Irán: ¿hasta dónde llegará la ofensiva?",
+      "summary": "Estados Unidos e Israel lanzaron nuevos ataques contra varios puntos de Irán, incluidos Teherán y Mashhad, en una operación que, según los reportes, habría tenido como objetivo al líder supremo Mojtaba Jamenei. De acuerdo con el diario israelí Haaretz, la decisión de atacar se habría tomado durante...",
+      "url": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-atacan-ir%C3%A1n-hasta-d%C3%B3nde-llegar%C3%A1-la-ofensiva",
+      "published": "2027-01-02T00:41:33+00:00",
+      "image": "https://s.france24.com/media/display/84d6c1b0-0642-11f2-85eb-595a5dbdf734/w:1024/p:16x9/ES-20270101-190322-190457-CS.jpg",
+      "coverage": 2,
+      "relevance": 30.2,
+      "sources": [
+        "France 24",
+        "Google Noticias"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "France 24",
+      "title": "Se escuchan explosiones en Irán; defensas aéreas activadas bajo la sospecha de un ataque conjunto de Israel y EE. UU.",
+      "summary": "",
+      "url": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
+      "published": "2027-01-01T23:08:31+00:00",
+      "image": null,
+      "coverage": 2,
+      "relevance": 29.61,
+      "sources": [
+        "France 24",
+        "Google Noticias"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "France 24",
+      "title": "¿Los nuevos ataques contra Irán podrían ampliar el conflicto e involucrar a otros países?",
+      "summary": "La nueva ofensiva de Estados Unidos e Israel contra Irán podría marcar el inicio de una escalada militar por etapas en Medio Oriente. Una posible respuesta iraní contra bases estadounidenses en Irak y Jordania amenaza con ampliar el conflicto y afectar los procesos de desarme de milicias vinculadas...",
+      "url": "https://www.france24.com/es/video/20270102-los-nuevos-ataques-contra-ir%C3%A1n-podr%C3%ADan-ampliar-el-conflicto-e-involucrar-a-otros-pa%C3%ADses",
+      "published": "2027-01-02T01:47:56+00:00",
+      "image": "https://s.france24.com/media/display/acaecad8-064d-11f2-80cd-595a5dbdf734/w:1024/p:16x9/ES-20270101-194251-194459-CS.jpg",
       "coverage": 1,
-      "relevance": 20.48,
+      "relevance": 20.61,
       "sources": [
         "France 24"
       ]
@@ -481,13 +526,27 @@
     {
       "category": "belico",
       "source": "France 24",
-      "title": "Israel mata a 18 palestinos en Gaza y Hamás acusa a Eisenkot de \"intensificar el genocidio\"",
-      "summary": "En el primer día del año, los ataques israelíes, en vulneración del alto el fuego que rige, causaron al menos 18 muertos, entre ellos dos niños, en distintos puntos de la Franja de Gaza. Se trata de la jornada más mortífera en el enclave palestino desde la asunción del nuevo primer ministro israelí...",
-      "url": "https://www.france24.com/es/medio-oriente/20270101-israel-mata-a-18-palestinos-en-gaza-y-ham%C3%A1s-acusa-a-eisenkot-de-intensificar-el-genocidio",
-      "published": "2027-01-01T16:09:10+00:00",
-      "image": "https://s.france24.com/media/display/731d24a0-05f7-11f2-8a3e-595a5dbdf734/w:1024/p:16x9/FOTO-PORTADA-GAZA-FUNERAL-KHALILI-GAZA-1-ENERO.jpg",
+      "title": "Ignacio Montes de Oca: \"Irán está desesperado, no tiene más alternativas que escalar el conflicto\"",
+      "summary": "La nueva ofensiva de EE. UU. e Israel contra Irán reaviva las tensiones en Medio Oriente. Aunque los ataques habrían alcanzado instalaciones militares, no hay confirmación de daños en las instalaciones nucleares subterráneas iraníes. La escalada coincide con un momento político clave para Donald...",
+      "url": "https://www.france24.com/es/video/20270102-ignacio-montes-de-oca-ir%C3%A1n-est%C3%A1-desesperado-no-tiene-m%C3%A1s-alternativas-que-escalar-el-conflicto",
+      "published": "2027-01-02T01:46:28+00:00",
+      "image": "https://s.france24.com/media/display/8a1ed7ee-064b-11f2-950e-59ec80bf33d0/w:1024/p:16x9/ES-20270101-192144-192845-CS.jpg",
       "coverage": 1,
-      "relevance": 20.18,
+      "relevance": 20.6,
+      "sources": [
+        "France 24"
+      ]
+    },
+    {
+      "category": "belico",
+      "source": "France 24",
+      "title": "Eisenkot habla tras los ataques contra Irán y habla de crear una \"nueva realidad\" en Medio Oriente",
+      "summary": "El primer ministro israelí, Gadi Eisenkot, se pronunció por primera vez tras la ofensiva militar conjunta de Israel y Estados Unidos contra Irán. En su mensaje, aseguró que el objetivo es debilitar a largo plazo las capacidades nucleares y militares iraníes y afirmó que la vía diplomática se había...",
+      "url": "https://www.france24.com/es/video/20270102-eisenkot-habla-tras-los-ataques-contra-ir%C3%A1n-y-habla-de-crear-una-nueva-realidad-en-medio-oriente",
+      "published": "2027-01-02T01:44:55+00:00",
+      "image": "https://s.france24.com/media/display/5917caf6-064c-11f2-a163-595a5dbdf734/w:1024/p:16x9/ES-20270101-193034-193601-CS.jpg",
+      "coverage": 1,
+      "relevance": 20.59,
       "sources": [
         "France 24"
       ]
@@ -495,183 +554,128 @@
     {
       "category": "belico",
       "source": "BBC Mundo",
-      "title": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
-      "summary": "El 1 de enero los cubanos cumplen dos hitos. Entrarle a un nuevo año y vivir un año más del triunfo de la revolución, del que este enero se cumplen 68.",
-      "url": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T12:31:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09f2/live/29bd6e10-05b0-11f2-b03f-5522e3439497.jpg",
+      "title": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
+      "summary": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira.",
+      "url": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T22:19:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5158/live/8c8bdd80-0630-11f2-8aea-8981566a1aef.jpg",
       "coverage": 1,
-      "relevance": 19.72,
+      "relevance": 20.21,
       "sources": [
         "BBC Mundo"
       ]
     },
     {
-      "category": "belico",
-      "source": "BBC Mundo",
-      "title": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
-      "summary": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana.",
-      "url": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T09:12:11+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8518/live/eb05f590-05c1-11f2-a0fd-d55129ceb920.jpg",
-      "coverage": 1,
-      "relevance": 18.48,
-      "sources": [
-        "BBC Mundo"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "Google Noticias",
-      "title": "Trump asegura que no hay planes inminentes de ataque militar contra Irán",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclRzR3p6ZWNkcFhQVEQwRjRPZ3BSMVN3RGs0NGQ3bDhlbm5hd1hsS21kSlhFa3llRTVlTEhpRWFoYk84N0NpeDZ1bGs5dTVmeTVuLUdtSGxuSDRKSXRIa3RLa21xWTdJVVdObDA1bWVOa19NX3A2YkhFcVAxVl9fdVpPYVVLS2ZrUDB2UFRocUZTa1duOGI4cUZCUWhCUWlBRkZOTUp3SkpzeTFpSFNuUFF1cmQwWkt30gG-AUFVX3lxTE1JOHZQOVlQTERmeUZjTTZ2bzlSQzhIREZLR0NKSkFyZjRIVUtsdmR5RXpMR3libjdvVHhHNnEybDdfYmNuQURxZ3hsOUVoYTlwMjNPTnJBQWFJTFpiTDkzbVZCQVp5LWtYRGJTYnpTVjVHWkhWR254M3ZUZy1WYWVCYlAzd3NIa2l2XzBfVnBTY3d1d2VqWWV1UkwzMFAtU1RlVHpxbGxINnJLSFpXcnAzbEVHRTdfRjZyTEEtb2c?oc=5",
-      "published": "2027-01-01T16:13:32+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.41,
-      "sources": [
-        "Google Noticias"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "Google Noticias",
-      "title": "Del reclutamiento forzado del narco al envío a la guerra entre Rusia y Ucrania: la captación de mexicanos para el combate que se destapó en 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNThfRGdUZGlscXU1SHpNV3RCd1h3SmQ0UmJtNERZX3hPdXZnRFhaLVZPUkhnYkpoY1FndFJ1ZHFZMmpXcW4ycFp5QTFZNXRLc0VrYks2Q1RqVVJrblV1YmJOblVHeDFQbkkyUWpCeXl3ZlhsazkwaDd0ZlUzdnBKcmxwR0R2RGdISjZ1WTQ5X0lzWV8wXzFqb1NKOC1mVDE2YVdING5BaGo3STI3QU9vaWxFTnBYbGF0YnNKSV8zaVljWjU0LWZrUWxjVldYa0pfSGh6dDIwSmI3cmE5NlZLM0RsclJRYkRFbWhKbDNrU211S3lhY2p5N3dVaVZ6bmg3dlFlaWkydVFEbEowcUQ3ekpTLUjSAa8CQVVfeXFMTnUxTldCUmpvNGxWYXZjMDlrMTlwUGczZEVFQVYyRkZRVUJhZUhJbTB2N291UGFaQVh2RFRJTklNcFd0SGVwNDJBaFg0dGxIMGsxaTlibnlnazZWUXRwcnBpSHVoRGp2SnZVOEx6ZHZXeXRSbjBhOXdfNkhBSDIybFVwbVY3ZzMyNTE5SGxZWEFxRUdTQ01NN2Rlb1lFdWlvRnRHbi1zdU15R1RSbnNQdGw1YmpLcFdxVVUwUTVkR0tYZ1NHZFpqMUp6OEJWOVdDMERUaHE5dDBWejhEaGtZT2ZkZzRaOHg2MS1QME83OXVSZk50ZmpzS245eEFRMG1QdEc1VTNpWFJqelZTRlFCLTR2VFJxQ0ZsV1VJSlgwcjZhT1FzUmxfZHM4cjFsR004?oc=5",
-      "published": "2027-01-01T16:06:00+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.36,
-      "sources": [
-        "Google Noticias"
-      ]
-    },
-    {
-      "category": "belico",
-      "source": "Google Noticias",
-      "title": "Gaza cierra el 2026 con ataque israelí que mató al menos 14 palestinos",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWdjS0MxSFdmRzFqTDFvZllESW1iNjNYVjFKbEhveWxnSWJJYzBWc1hNYTA3VmRKRVNHUlA1SVFDZ2NfQUp1U25XX3dGakJjNW9ENEFiM00yMHBqTGxNMldfaF9xR2t4TVlVQlVtempGYnFHRm5ZVDQ3YkdXeU0taEhERE1HSmlIc19famtfdU82ZEhCYzZhdmRoTlhDQjhxcEdhWkhfLXhNWTBWMG5wYVYtNXowNlE?oc=5",
-      "published": "2027-01-01T14:47:59+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 17.87,
-      "sources": [
-        "Google Noticias"
-      ]
-    },
-    {
       "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "Fundación Mario Benedetti de Uruguay expresa apoyo a Cuba",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmpTT2ZvV2xaUk1ZaDNheENZU0xCRjJuOW5UelVWeVVCeGpHUjdjbVFiRkZoekRlY1l3QVlkZ1F4NVBqZlJQbXNYSXhQSmw3NXRnOUpmM29xSDZwcEIxc3pfQ2RmSnpYN2ZXVFUwTjlHcXpMMFlrN0d1MkdzMDI5TmxySjRmVExLVUlJMVlEckF5U0NpSlFxOFk2UXhZWkU?oc=5",
-      "published": "2027-01-01T16:46:00+00:00",
+      "source": "La Diaria",
+      "title": "Los primeros refuerzos de 2027 en el fútbol uruguayo",
+      "summary": "Albion, Boston River, Cerro, Colón y Torque confirmaron incorporaciones en el arranque del año.En unos días, los planteles del fútbol uruguayo retornarán a la actividad tras su merecido descanso de fin de año, y varios lo harán con los nuevos nombres que ya empiezan a poblar los equipos de cara a...",
+      "url": "https://ladiaria.com.uy/deporte/articulo/2027/1/los-primeros-refuerzos-de-2027-en-el-futbol-uruguayo/",
+      "published": "2027-01-01T23:52:32+00:00",
       "image": null,
-      "coverage": 1,
-      "relevance": 18.61,
+      "coverage": 2,
+      "relevance": 28.99,
       "sources": [
-        "Google Noticias UY"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "Uruguay — Bolivia: embajadora en Uruguay deberá medir demoras y costos de la carga hacia Nueva Palmira",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcHFDeGZtM3hfQlE2dGktTkJicGc1cDRocWV6M0VYQ1lvMnZZMURiUWRla29UeThCRHNRbXh1V1FBTkhLeUNSMWk3dlNCMlNockMxQTUyQ29NODVrYVJ0TEF0Q05neFJrQzdGeV92WlgwNUFxR0Q3Wi1EMHFkOHUxU3NLdFV4Z19ma3paRXZzTXp2dngzQ0F5VE4zbTlCMUNZNFE4SHFRV2dRSW1ZTThzaGZ3NUZ4LW1wWmdyc1hUY3BrMzBMbmU3THMzaHE0LVNWYnpqTA?oc=5",
-      "published": "2027-01-01T16:35:20+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 18.55,
-      "sources": [
-        "Google Noticias UY"
-      ]
-    },
-    {
-      "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "La agenda del fútbol uruguayo para el 2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1Q1YzFSbF9RMG15aC14aDRFQXFBVmU4QWJUTUVlVlVJSGRuMWItWmwtRnp5bmVsaFE3ZTlIRGpFSDVTanJpcV9zWXp6Tkoxb21CY1FvRWNfQ1RNaTNkeVpaWGEyOU81bHBOMmJ3ZXZnNkxYc0tRY3FZY0hfS2FHUm1Vd09wdDBVaV94elFUM1VHMUxIRWVwRTlESzg2aWYtc2VoNE1YOFYwRV9weERRVQ?oc=5",
-      "published": "2027-01-01T13:52:00+00:00",
-      "image": null,
-      "coverage": 1,
-      "relevance": 17.52,
-      "sources": [
-        "Google Noticias UY"
+        "Google Noticias UY",
+        "La Diaria"
       ]
     },
     {
       "category": "uruguay",
       "source": "El País Uy",
-      "title": "SCJ desestima recurso de ahorristas del BROU que reclamaban devolución de dinero robado en ciberestafas",
+      "title": "Batalla campal en Punta del Este: sillas, mesas y una agresión con botella tras un operativo de limpieza",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdWRIUDNFcWNNRkNLMVlfRk1WQ0tKYmpvb2wwemMxcjg4cVUzdm0zd2ZaNE1CN0dVaUVjNXJkOXRhanY3aUEwMUlHUi12U2ZUVmpiT2FPZFVveVVMTm9nMFloYTJWQk9mMWJ4V2lfQWR0T2Y3M21sVjFSNGpIdE5sXy1jRXRVVUV1Q213WWlhOUpBM2NwT08tdGpTMHljcFI0MXp5ZG50Z0hTYXFDZUM2VWVTNjNRMHpaR3Rrd04yMjRPVzBPVW9ieGU4MGQ5QlBRZ2NmNW9fNEpIZmNTQVl5S2IwcFduM0E?oc=5",
-      "published": "2027-01-01T07:04:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS2I1WUt0ZHVjcG5xVWF0cHRmQlF2M1pweWRzWDJHM3R2MXpNUlZBc295cEExeEpKNVZLaW5MdnBMOFJWM1lfNDBjUWhlQ1l4bXN2dExldG1mV3RYQjVvRTUwc1A0eEM2V2JZaUJodDRpN2pIUld4cG5QVk1KUTNmQ04xTEVRZms2UDRSd0ZPdWhSdkFlVjVUN0cwbVVUN1QtVktnN1hGdmI5MWlUZjFlM0dXY3F0d1dhY2ktN2laWTlKRnBlYTRyUWJZdVZRZGxCVGk4T0ctWnVTaWZSc1p4bi1mWm9KQQ?oc=5",
+      "published": "2027-01-01T23:15:51+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.38,
+      "relevance": 20.26,
       "sources": [
         "El País Uy"
       ]
     },
     {
       "category": "uruguay",
-      "source": "El País Uy",
-      "title": "Nacional: los juveniles preferidos por Daniel Carreño en 2026 y los que pueden tener su oportunidad en 2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQem9XbWhQWFpDSTJFajktYkZuQnMtTThqYnhELTlJTUpmVldxcXpyRVVUUXRFeGlxbDVEY05FS2E1dHdmYXJ0UF9IcWsyRUJzNzN4QWNjb3hyVTE4QmI4WWdwVXRialgxTS0zLVAyVE5nd2VtUGJMb1UxTnRfWHBzR2lsdlM5UmdBSFhlc05uXzc0NHJqakFvWjdtR3gwbFNqNU1fbGR2UEg2UWFrS2N0cXMtbHRMUi1Mb1dWR04xZlRJbjV6Z1ExTVZtYm1OOVdxM3ZuSUZDaDdkcW5LNTQ0Rg?oc=5",
-      "published": "2027-01-01T06:31:46+00:00",
+      "source": "La Diaria",
+      "title": "Una mujer fue encontrada sin vida este viernes en su casa con varios impactos de bala",
+      "summary": "La víctima, de 32 años, fue hallada por su hermana en su vivienda del barrio Borro; no había casquillos en la escena.Este viernes en la tarde fue hallada sin vida una mujer de 32 años en su vivienda del barrio Borro, ubicada entre Senda 21 y Gustavo Volpe en Montevideo. Según informó Subrayado, el...",
+      "url": "https://ladiaria.com.uy/justicia/articulo/2027/1/una-mujer-fue-encontrada-sin-vida-este-viernes-en-su-casa-con-varios-impactos-de-bala/",
+      "published": "2027-01-01T23:47:14+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 17.17,
+      "relevance": 18.96,
       "sources": [
-        "El País Uy"
+        "La Diaria"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "La Diaria",
+      "title": "Estados Unidos e Israel bombardearon Teherán y otras ciudades iraníes, escalando la guerra contra la nación persa",
+      "summary": "La capital, Teherán, y las principales ciudades de Irán, Mashhad, Qom, Isfahán y Karaj, fueron blancos de ataques estadounidenses e israelíes en las primeras horas del sábado en la nación persa.Estados Unidos e Israel retomaron los ataques contra Irán, en las primeras horas del sábado. Los medios...",
+      "url": "https://ladiaria.com.uy/mundo/articulo/2027/1/estados-unidos-e-israel-bombardearon-teheran-y-otras-ciudades-iranies-escalando-la-guerra-contra-la-nacion-persa/",
+      "published": "2027-01-01T23:32:46+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.87,
+      "sources": [
+        "La Diaria"
       ]
     },
     {
       "category": "uruguay",
       "source": "Google Noticias UY",
-      "title": "Euro hoy en Uruguay: cotización de apertura del 1 de enero",
+      "title": "Diego Forlán y sus desafíos con la Celeste en 2027",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFBYTkVvNnYyTGtiSGw5RGhqUF9kaHM5SXNSUktCbDFOcVZTdmhkVFlkb3MxZ0lNWExiZkVEMjBaMUpvNjhuS1F3d2xDZ2xDNDBLN1pEcWVmMzJWS3BxVjdCa3Z0VnFESUtBTGl1c0ZEWHA1Wkk1c2dzOWZKYWVVNHZBUFZKR1IzakhIVC1oQ2N0UUpSWUNRTDBfbHFDWEttUGZaV9IBvwFBVV95cUxNQUYwSWxMZ0F6SHZBTzVjUFNIUTBqdzRyZVphS1pSM3BOQlNneC1sQm0xb2dGMm9QeE5sb0lRVzQ1Ukg5QUhJT08zb0xPQjduSGx4cmF0RmxnOW9jcnNSUlYzb3VEQ3ljZElacXpzTG9UcHkwWUZVQ3BrU1RoaWFjOXh1dzN1NXliQUxIVFp4elJjamdKOXVLR0ROUWFFZHZWRHBpbDFyNDBvVmFILVRUdEozaFRxaS1IVXFfWGtqNA?oc=5",
-      "published": "2027-01-01T11:16:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzQ4YmxydjNJNjU1QnhYcmRMSDNDS3FYbHFUd3lRSW5MdERGMFBzS3RoZHVUUk9jQnlDZmxTLVZRQk12MHdjaXVmV0RxaF9ZLWsxMkJfWlUzTmwyRlkwMUp6NHZaSldLZWFkak03WUlpamlnZkJCX2dEM1JVMGxUSEpOakFMS1VIeDJZUzBieGpkd2libWtnLUIzS2QyaTBlblZ0aE5EMGo3YnVHSGJBWlFnM1VNY041Ri1HSTdqRzJ2Y1U?oc=5",
+      "published": "2027-01-02T01:44:00+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.55,
+      "relevance": 18.79,
       "sources": [
         "Google Noticias UY"
       ]
     },
     {
       "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "Uruguay Abraza entra en vigencia y unifica cuatro prestaciones sociales para la infancia",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTEVhRG1YTnVDd1BoUklubk0tLTN4ZVBpSEZ0VTRsa2Vjdm1FZmNxNnlpN2h5T3JIeGIyRTdPUE93N2plY0p4b1o2a21LVXctR0J3VEcteEZNamNhNXE0RUZEbGNaWTc1VzNaS3VQcXdTak5VcHZuX2xpLUkxQ3ZNZFZXRUtWTG1qeXh5aW52MUFUQzc5WDRqZC1jVXVYeFJtVlNIN0FxNzZrRHd6cW5CWnRScTBlNDVwOEZMUktiNnFZZw?oc=5",
-      "published": "2027-01-01T10:31:40+00:00",
+      "source": "La Diaria",
+      "title": "Ganadores de las “Buenas prácticas 2025” de la Junta Nacional de Drogas fueron premiados con un total 2.123.600 pesos",
+      "summary": "El primer premio lo obtuvo la Intendencia de Paysandú, con 410.000 pesos uruguayos; hubo tres menciones especiales.El 28 de octubre de 2026, la Prosecretaría de Presidencia de la República aprobó la Convocatoria Premios Concursables 2026. La iniciativa tomó como base la edición Buenas Prácticas...",
+      "url": "https://ladiaria.com.uy/politica/articulo/2027/1/ganadores-de-las-buenas-practicas-2025-de-la-junta-nacional-de-drogas-fueron-premiados-con-un-total-2123600-pesos/",
+      "published": "2027-01-01T22:38:55+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 16.27,
+      "relevance": 18.53,
       "sources": [
-        "Google Noticias UY"
+        "La Diaria"
       ]
     },
     {
       "category": "uruguay",
-      "source": "Google Noticias UY",
-      "title": "Evento de despedida del año 2026 en Uruguay",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NRkxsODhCTklPNHdHTE9JVEUzYzkxUWdyYUhrQXA3c0pYZzZKSGJXRzlJQ0VBcXAxRWJ1X3ZXdTJfaTZtU1RnWVh0dlVjX0dEQUN0NTlMWG1GbjhtcUt1dVVUWDlTbFlySVd1VHdUYXhjM3ZWcHdmb2M5ZWI?oc=5",
-      "published": "2027-01-01T03:18:42+00:00",
+      "source": "La Diaria",
+      "title": "Una serie de ataques israelíes dejó 20 muertos este viernes en la Franja de Gaza",
+      "summary": "Varios medios internacionales coinciden en que fue la jornada con mayor número de muertes desde que asumió el nuevo primer ministro de Israel, Gadi Eisenkot.Varios ataques israelíes sobre la Franja de Gaza causaron la muerte de 20 palestinos en el enclave. Así, el primer día de 2027 se convirtió en...",
+      "url": "https://ladiaria.com.uy/mundo/articulo/2027/1/una-serie-de-ataques-israelies-dejo-20-muertos-este-viernes-en-la-franja-de-gaza/",
+      "published": "2027-01-01T22:34:09+00:00",
       "image": null,
       "coverage": 1,
-      "relevance": 13.57,
+      "relevance": 18.5,
       "sources": [
-        "Google Noticias UY"
+        "La Diaria"
+      ]
+    },
+    {
+      "category": "uruguay",
+      "source": "La Diaria",
+      "title": "La producción de electricidad estuvo 13% por encima de la registrada en 2025, informó la Dirección Nacional de Energía",
+      "summary": "Además, la unidad del MIEM destaca que 96% de la generación provino de fuentes renovables.La Dirección Nacional de Energía del Ministerio de Industria, Energía y Minería (MIEM) compartió los resultados preliminares de la producción de energía eléctrica en 2026. Según el informe, la producción de...",
+      "url": "https://ladiaria.com.uy/politica/articulo/2027/1/la-produccion-de-electricidad-estuvo-13-por-encima-de-la-registrada-en-2025-informo-la-direccion-nacional-de-energia/",
+      "published": "2027-01-01T22:05:01+00:00",
+      "image": null,
+      "coverage": 1,
+      "relevance": 18.32,
+      "sources": [
+        "La Diaria"
       ]
     }
   ]
